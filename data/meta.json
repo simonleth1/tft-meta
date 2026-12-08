@@ -1,0 +1,10380 @@
+{
+ "set": 19,
+ "setName": "Prismatic Tour",
+ "patch": "19.1b",
+ "updated": "2026-12-08T18:27Z",
+ "source": "https://tft.ninja",
+ "champions": [
+  {
+   "slug": "elise",
+   "name": "Elise",
+   "cost": 1,
+   "traits": [
+    "Ionic Spark",
+    "Frontman"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.86,
+   "play": "1.2%",
+   "best": {
+    "items": [
+     "Hand of Justice",
+     "Jeweled Gauntlet",
+     "Striker's Flail"
+    ],
+    "games": 17000,
+    "avp": 4.17,
+    "top4": "58.7%",
+    "win": "7.5%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Hand of Justice",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "games": 17000,
+     "avp": 4.17,
+     "top4": "58.7%",
+     "win": "7.5%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 10000,
+     "avp": 4.93,
+     "top4": "42.0%",
+     "win": "4.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "gnar",
+   "name": "Gnar",
+   "cost": 1,
+   "traits": [
+    "Pentakill",
+    "Trickshot"
+   ],
+   "role": "Hybrid Specialist",
+   "unlock": "",
+   "avp": 4.43,
+   "play": "6.0%",
+   "best": {
+    "items": [
+     "Giant Slayer",
+     "Guinsoo's Rageblade",
+     "Infinity Edge"
+    ],
+    "games": 7500,
+    "avp": 4.01,
+    "top4": "61.7%",
+    "win": "9.6%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 7500,
+     "avp": 4.01,
+     "top4": "61.7%",
+     "win": "9.6%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Kraken's Fury"
+     ],
+     "games": 7400,
+     "avp": 4.82,
+     "top4": "46.2%",
+     "win": "8.0%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 4500,
+     "avp": 4.06,
+     "top4": "60.3%",
+     "win": "9.8%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 4200,
+     "avp": 4.38,
+     "top4": "54.3%",
+     "win": "10.0%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 3900,
+     "avp": 4.33,
+     "top4": "54.7%",
+     "win": "7.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "katarina",
+   "name": "Katarina",
+   "cost": 1,
+   "traits": [
+    "Classical",
+    "Slayer"
+   ],
+   "role": "Magic Fighter",
+   "unlock": "",
+   "avp": 5.41,
+   "play": "0.1%",
+   "best": {
+    "items": [
+     "Edge of Night",
+     "Hand of Justice",
+     "Jeweled Gauntlet"
+    ],
+    "games": 9700,
+    "avp": 4.26,
+    "top4": "57.5%",
+    "win": "6.5%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Jeweled Gauntlet"
+     ],
+     "games": 9700,
+     "avp": 4.26,
+     "top4": "57.5%",
+     "win": "6.5%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "kayn",
+   "name": "Kayn",
+   "cost": 1,
+   "traits": [
+    "Heartsteel",
+    "Slayer"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "",
+   "avp": 4.85,
+   "play": "1.9%",
+   "best": {
+    "items": [
+     "Hand of Justice",
+     "Infinity Edge",
+     "Sterak's Gage"
+    ],
+    "games": 9900,
+    "avp": 4.32,
+    "top4": "56.5%",
+    "win": "4.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 12000,
+     "avp": 4.81,
+     "top4": "44.5%",
+     "win": "4.3%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Infinity Edge",
+      "Sterak's Gage"
+     ],
+     "games": 9900,
+     "avp": 4.32,
+     "top4": "56.5%",
+     "win": "4.7%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Titan's Resolve"
+     ],
+     "games": 6500,
+     "avp": 4.83,
+     "top4": "44.3%",
+     "win": "4.4%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "kennen",
+   "name": "Kennen",
+   "cost": 1,
+   "traits": [
+    "True Damage",
+    "Bodyguard"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 5.03,
+   "play": "1.2%",
+   "best": {
+    "items": [
+     "Hand of Justice",
+     "Jeweled Gauntlet",
+     "Striker's Flail"
+    ],
+    "games": 8000,
+    "avp": 4.19,
+    "top4": "56.1%",
+    "win": "13.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Jeweled Gauntlet"
+     ],
+     "games": 17000,
+     "avp": 4.48,
+     "top4": "50.8%",
+     "win": "8.5%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "games": 8000,
+     "avp": 4.19,
+     "top4": "56.1%",
+     "win": "13.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "kobuko",
+   "name": "Kobuko",
+   "cost": 1,
+   "traits": [
+    "Hyperpop",
+    "Frontman"
+   ],
+   "role": "Magic Tank",
+   "unlock": "2-star Ziggs with 1 item",
+   "avp": 4.22,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Gargoyle Stoneplate",
+     "Spirit Visage"
+    ],
+    "games": 273000,
+    "avp": 3.43,
+    "top4": "68.2%",
+    "win": "27.9%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 273000,
+     "avp": 3.43,
+     "top4": "68.2%",
+     "win": "27.9%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 227000,
+     "avp": 3.56,
+     "top4": "66.2%",
+     "win": "26.0%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 142000,
+     "avp": 3.75,
+     "top4": "63.5%",
+     "win": "20.6%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 43000,
+     "avp": 3.93,
+     "top4": "60.1%",
+     "win": "18.3%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 42000,
+     "avp": 3.61,
+     "top4": "65.7%",
+     "win": "23.6%"
+    },
+    {
+     "items": [
+      "Dragon's Claw",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 36000,
+     "avp": 3.83,
+     "top4": "62.1%",
+     "win": "19.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "lillia",
+   "name": "Lillia",
+   "cost": 1,
+   "traits": [
+    "K/DA",
+    "Bodyguard"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.63,
+   "play": "1.0%",
+   "best": {
+    "items": [
+     "Archangel's Staff",
+     "Bloodthirster",
+     "Titan's Resolve"
+    ],
+    "games": 35000,
+    "avp": 4.05,
+    "top4": "59.1%",
+    "win": "14.5%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Archangel's Staff",
+      "Bloodthirster",
+      "Titan's Resolve"
+     ],
+     "games": 35000,
+     "avp": 4.05,
+     "top4": "59.1%",
+     "win": "14.5%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "neeko",
+   "name": "Neeko",
+   "cost": 1,
+   "traits": [
+    "K/DA",
+    "Encore",
+    "Prodigy"
+   ],
+   "role": "Magic Caster",
+   "unlock": "",
+   "avp": 4.63,
+   "play": "3.6%",
+   "best": {
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ],
+    "games": 432000,
+    "avp": 3.99,
+    "top4": "58.3%",
+    "win": "20.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 432000,
+     "avp": 3.99,
+     "top4": "58.3%",
+     "win": "20.7%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 65000,
+     "avp": 4.16,
+     "top4": "55.5%",
+     "win": "17.7%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Nashor's Tooth",
+      "Spear of Shojin"
+     ],
+     "games": 32000,
+     "avp": 4.29,
+     "top4": "53.5%",
+     "win": "15.4%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 30000,
+     "avp": 4.6,
+     "top4": "47.7%",
+     "win": "12.1%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "games": 25000,
+     "avp": 3.95,
+     "top4": "59.5%",
+     "win": "21.0%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Jeweled Gauntlet",
+      "Spear of Shojin"
+     ],
+     "games": 24000,
+     "avp": 4.13,
+     "top4": "56.3%",
+     "win": "16.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "olaf",
+   "name": "Olaf",
+   "cost": 1,
+   "traits": [
+    "Pentakill",
+    "Rock",
+    "Juggernaut"
+   ],
+   "role": "Attack Tank",
+   "unlock": "",
+   "avp": 4.42,
+   "play": "6.0%",
+   "best": {
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Kraken's Fury"
+    ],
+    "games": 54000,
+    "avp": 4.04,
+    "top4": "61.0%",
+    "win": "8.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Kraken's Fury"
+     ],
+     "games": 54000,
+     "avp": 4.04,
+     "top4": "61.0%",
+     "win": "8.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "sett",
+   "name": "Sett",
+   "cost": 1,
+   "traits": [
+    "Heartsteel",
+    "Frontman"
+   ],
+   "role": "Attack Tank",
+   "unlock": "",
+   "avp": 5.24,
+   "play": "1.6%",
+   "best": {
+    "items": [
+     "Hand of Justice",
+     "Infinity Edge",
+     "Striker's Flail"
+    ],
+    "games": 34000,
+    "avp": 4.06,
+    "top4": "59.7%",
+    "win": "12.6%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Hand of Justice",
+      "Infinity Edge",
+      "Striker's Flail"
+     ],
+     "games": 34000,
+     "avp": 4.06,
+     "top4": "59.7%",
+     "win": "12.6%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 15000,
+     "avp": 4.86,
+     "top4": "43.4%",
+     "win": "4.3%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "taric",
+   "name": "Taric",
+   "cost": 1,
+   "traits": [
+    "Beach Pop",
+    "Juggernaut"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.48,
+   "play": "1.0%",
+   "best": {
+    "items": [
+     "Crownguard",
+     "Evenshroud",
+     "Protector's Vow"
+    ],
+    "games": 9400,
+    "avp": 3.83,
+    "top4": "65.6%",
+    "win": "9.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 11000,
+     "avp": 4.37,
+     "top4": "53.2%",
+     "win": "9.3%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Evenshroud",
+      "Protector's Vow"
+     ],
+     "games": 9400,
+     "avp": 3.83,
+     "top4": "65.6%",
+     "win": "9.7%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 6400,
+     "avp": 4.15,
+     "top4": "58.7%",
+     "win": "11.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "varus",
+   "name": "Varus",
+   "cost": 1,
+   "traits": [
+    "Rock",
+    "Encore"
+   ],
+   "role": "Attack Caster",
+   "unlock": "",
+   "avp": 4.77,
+   "play": "3.6%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Infinity Edge",
+     "Spear of Shojin"
+    ],
+    "games": 2800,
+    "avp": 4.15,
+    "top4": "59.8%",
+    "win": "8.0%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 3400,
+     "avp": 4.36,
+     "top4": "54.7%",
+     "win": "7.1%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 2800,
+     "avp": 4.15,
+     "top4": "59.8%",
+     "win": "8.0%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ],
+     "games": 1800,
+     "avp": 4.64,
+     "top4": "48.4%",
+     "win": "7.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "yunara",
+   "name": "Yunara",
+   "cost": 1,
+   "traits": [
+    "Ionic Spark",
+    "Swiftstriker"
+   ],
+   "role": "Attack Marksman",
+   "unlock": "",
+   "avp": 5.3,
+   "play": "0.2%",
+   "best": {
+    "items": [
+     "Deathblade",
+     "Guinsoo's Rageblade",
+     "Kraken's Fury"
+    ],
+    "games": 8100,
+    "avp": 4.21,
+    "top4": "57.9%",
+    "win": "8.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Kraken's Fury"
+     ],
+     "games": 11000,
+     "avp": 4.36,
+     "top4": "54.6%",
+     "win": "7.6%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Kraken's Fury"
+     ],
+     "games": 8100,
+     "avp": 4.21,
+     "top4": "57.9%",
+     "win": "8.1%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 7300,
+     "avp": 4.66,
+     "top4": "48.9%",
+     "win": "6.9%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 6600,
+     "avp": 4.35,
+     "top4": "55.0%",
+     "win": "7.1%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 5900,
+     "avp": 4.37,
+     "top4": "55.1%",
+     "win": "6.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "ziggs",
+   "name": "Ziggs",
+   "cost": 1,
+   "traits": [
+    "Hyperpop",
+    "Arcanist",
+    "Swiftstriker"
+   ],
+   "role": "Magic Marksman",
+   "unlock": "",
+   "avp": 4.36,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Guinsoo's Rageblade",
+     "Jeweled Gauntlet",
+     "Striker's Flail"
+    ],
+    "games": 500000,
+    "avp": 3.7,
+    "top4": "63.5%",
+    "win": "25.0%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "games": 500000,
+     "avp": 3.7,
+     "top4": "63.5%",
+     "win": "25.0%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Hextech Gunblade",
+      "Jeweled Gauntlet"
+     ],
+     "games": 77000,
+     "avp": 3.95,
+     "top4": "59.4%",
+     "win": "19.9%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 62000,
+     "avp": 3.72,
+     "top4": "63.8%",
+     "win": "22.8%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet"
+     ],
+     "games": 59000,
+     "avp": 3.91,
+     "top4": "60.0%",
+     "win": "20.2%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Spear of Shojin"
+     ],
+     "games": 39000,
+     "avp": 4.64,
+     "top4": "46.2%",
+     "win": "14.4%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Void Staff"
+     ],
+     "games": 38000,
+     "avp": 4.24,
+     "top4": "54.2%",
+     "win": "15.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "zoe",
+   "name": "Zoe",
+   "cost": 1,
+   "traits": [
+    "Beach Pop",
+    "Arcanist"
+   ],
+   "role": "Magic Caster",
+   "unlock": "",
+   "avp": 5.02,
+   "play": "2.6%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap"
+    ],
+    "games": 4800,
+    "avp": 4.51,
+    "top4": "51.7%",
+    "win": "6.5%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 7500,
+     "avp": 5.38,
+     "top4": "33.9%",
+     "win": "3.6%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 4800,
+     "avp": 4.51,
+     "top4": "51.7%",
+     "win": "6.5%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "annie",
+   "name": "Annie",
+   "cost": 2,
+   "traits": [
+    "Ionic Spark",
+    "Arcanist",
+    "Juggernaut"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.75,
+   "play": "1.0%",
+   "best": {
+    "items": [
+     "Crownguard",
+     "Gargoyle Stoneplate",
+     "Gargoyle Stoneplate"
+    ],
+    "games": 28000,
+    "avp": 3.35,
+    "top4": "73.9%",
+    "win": "17.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 50000,
+     "avp": 3.83,
+     "top4": "65.0%",
+     "win": "10.9%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 34000,
+     "avp": 4.39,
+     "top4": "52.7%",
+     "win": "8.8%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 31000,
+     "avp": 3.85,
+     "top4": "64.1%",
+     "win": "12.2%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate"
+     ],
+     "games": 28000,
+     "avp": 3.35,
+     "top4": "73.9%",
+     "win": "17.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "ashe",
+   "name": "Ashe",
+   "cost": 2,
+   "traits": [
+    "Beach Pop",
+    "Swiftstriker"
+   ],
+   "role": "Attack Marksman",
+   "unlock": "A Beach Pop champion with 2 items.",
+   "avp": 4.34,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Deathblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ],
+    "games": 48000,
+    "avp": 3.61,
+    "top4": "68.5%",
+    "win": "15.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Deathblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 48000,
+     "avp": 3.61,
+     "top4": "68.5%",
+     "win": "15.3%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 31000,
+     "avp": 4.02,
+     "top4": "61.1%",
+     "win": "9.6%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Last Whisper"
+     ],
+     "games": 29000,
+     "avp": 4.17,
+     "top4": "59.5%",
+     "win": "7.7%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Kraken's Fury"
+     ],
+     "games": 27000,
+     "avp": 3.97,
+     "top4": "62.4%",
+     "win": "9.1%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Last Whisper",
+      "Red Buff"
+     ],
+     "games": 24000,
+     "avp": 3.69,
+     "top4": "68.7%",
+     "win": "11.8%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 21000,
+     "avp": 4.04,
+     "top4": "61.3%",
+     "win": "7.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "camille",
+   "name": "Camille",
+   "cost": 2,
+   "traits": [
+    "Rock",
+    "Slayer"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "",
+   "avp": 4.49,
+   "play": "1.9%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Titan's Resolve"
+    ],
+    "games": 5700,
+    "avp": 4.35,
+    "top4": "53.6%",
+    "win": "7.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 5700,
+     "avp": 4.35,
+     "top4": "53.6%",
+     "win": "7.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "ezreal",
+   "name": "Ezreal",
+   "cost": 2,
+   "traits": [
+    "Heartsteel",
+    "Encore"
+   ],
+   "role": "Attack Caster",
+   "unlock": "",
+   "avp": 5.41,
+   "play": "1.6%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Infinity Edge",
+     "Striker's Flail"
+    ],
+    "games": 33000,
+    "avp": 4.24,
+    "top4": "56.4%",
+    "win": "7.5%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Blue Buff",
+      "Infinity Edge",
+      "Striker's Flail"
+     ],
+     "games": 33000,
+     "avp": 4.24,
+     "top4": "56.4%",
+     "win": "7.5%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ],
+     "games": 23000,
+     "avp": 6.26,
+     "top4": "16.3%",
+     "win": "1.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "gragas",
+   "name": "Gragas",
+   "cost": 2,
+   "traits": [
+    "K/DA",
+    "Juggernaut"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.73,
+   "play": "3.6%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Steadfast Heart",
+     "Warmog's Armor"
+    ],
+    "games": 48000,
+    "avp": 3.66,
+    "top4": "64.4%",
+    "win": "23.5%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 131000,
+     "avp": 3.73,
+     "top4": "63.6%",
+     "win": "21.4%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 105000,
+     "avp": 3.81,
+     "top4": "62.1%",
+     "win": "20.6%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 89000,
+     "avp": 3.88,
+     "top4": "61.4%",
+     "win": "18.3%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 53000,
+     "avp": 3.81,
+     "top4": "61.9%",
+     "win": "21.4%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Steadfast Heart",
+      "Warmog's Armor"
+     ],
+     "games": 48000,
+     "avp": 3.66,
+     "top4": "64.4%",
+     "win": "23.5%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 36000,
+     "avp": 3.94,
+     "top4": "59.7%",
+     "win": "19.3%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "illaoi",
+   "name": "Illaoi",
+   "cost": 2,
+   "traits": [
+    "Illbeats",
+    "Frontman"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.96,
+   "play": "2.6%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ],
+    "games": 11000,
+    "avp": 4.59,
+    "top4": "47.9%",
+    "win": "10.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 11000,
+     "avp": 4.59,
+     "top4": "47.9%",
+     "win": "10.7%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 5700,
+     "avp": 4.62,
+     "top4": "47.8%",
+     "win": "11.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "jax",
+   "name": "Jax",
+   "cost": 2,
+   "traits": [
+    "EDM",
+    "Bodyguard",
+    "Swiftstriker"
+   ],
+   "role": "Magic Fighter",
+   "unlock": "",
+   "avp": 4.81,
+   "play": "1.0%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Spear of Shojin",
+     "Titan's Resolve"
+    ],
+    "games": 167000,
+    "avp": 3.66,
+    "top4": "65.4%",
+    "win": "21.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Spear of Shojin",
+      "Titan's Resolve"
+     ],
+     "games": 167000,
+     "avp": 3.66,
+     "top4": "65.4%",
+     "win": "21.3%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "karthus",
+   "name": "Karthus",
+   "cost": 2,
+   "traits": [
+    "Pentakill",
+    "Arcanist"
+   ],
+   "role": "Magic Caster",
+   "unlock": "",
+   "avp": 4.79,
+   "play": "0.6%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap"
+    ],
+    "games": 16000,
+    "avp": 4.1,
+    "top4": "59.9%",
+    "win": "9.0%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 16000,
+     "avp": 4.1,
+     "top4": "59.9%",
+     "win": "9.0%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 12000,
+     "avp": 4.15,
+     "top4": "57.5%",
+     "win": "12.2%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Blue Buff",
+      "Jeweled Gauntlet"
+     ],
+     "games": 11000,
+     "avp": 4.12,
+     "top4": "59.2%",
+     "win": "8.8%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 8000,
+     "avp": 4.32,
+     "top4": "55.2%",
+     "win": "8.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "lucian",
+   "name": "Lucian",
+   "cost": 2,
+   "traits": [
+    "Jazz",
+    "Hitmaker",
+    "Encore"
+   ],
+   "role": "Attack Caster",
+   "unlock": "",
+   "avp": 4.49,
+   "play": "8.0%",
+   "best": {
+    "items": [
+     "Last Whisper",
+     "Red Buff",
+     "Spear of Shojin"
+    ],
+    "games": 16000,
+    "avp": 3.89,
+    "top4": "64.2%",
+    "win": "9.6%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Last Whisper",
+      "Red Buff",
+      "Spear of Shojin"
+     ],
+     "games": 16000,
+     "avp": 3.89,
+     "top4": "64.2%",
+     "win": "9.6%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ],
+     "games": 15000,
+     "avp": 5.61,
+     "top4": "28.6%",
+     "win": "5.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "lulu",
+   "name": "Lulu",
+   "cost": 2,
+   "traits": [
+    "Hyperpop",
+    "Choreographer"
+   ],
+   "role": "Magic Caster",
+   "unlock": "Have your Hyperpop champions cast 10 times with the trait active.",
+   "avp": 4.13,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Archangel's Staff",
+     "Blue Buff",
+     "Spear of Shojin"
+    ],
+    "games": 34000,
+    "avp": 3.47,
+    "top4": "71.2%",
+    "win": "16.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Archangel's Staff",
+      "Blue Buff",
+      "Spear of Shojin"
+     ],
+     "games": 34000,
+     "avp": 3.47,
+     "top4": "71.2%",
+     "win": "16.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "lux",
+   "name": "Lux",
+   "cost": 2,
+   "traits": [
+    "Ionic Spark",
+    "Prodigy"
+   ],
+   "role": "Magic Caster",
+   "unlock": "",
+   "avp": 4.89,
+   "play": "2.3%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap"
+    ],
+    "games": 4100,
+    "avp": 4.29,
+    "top4": "55.5%",
+    "win": "8.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 4100,
+     "avp": 4.29,
+     "top4": "55.5%",
+     "win": "8.8%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 2800,
+     "avp": 4.4,
+     "top4": "54.1%",
+     "win": "9.1%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Blue Buff",
+      "Jeweled Gauntlet"
+     ],
+     "games": 2600,
+     "avp": 4.36,
+     "top4": "54.4%",
+     "win": "7.8%"
+    },
+    {
+     "items": [
+      "Adaptive Helm",
+      "Blue Buff",
+      "Jeweled Gauntlet"
+     ],
+     "games": 2400,
+     "avp": 4.7,
+     "top4": "46.5%",
+     "win": "6.1%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Hextech Gunblade",
+      "Jeweled Gauntlet"
+     ],
+     "games": 2200,
+     "avp": 4.37,
+     "top4": "54.8%",
+     "win": "7.7%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Jeweled Gauntlet",
+      "Spear of Shojin"
+     ],
+     "games": 2100,
+     "avp": 4.37,
+     "top4": "54.8%",
+     "win": "7.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "nasus",
+   "name": "Nasus",
+   "cost": 2,
+   "traits": [
+    "Classical",
+    "Bodyguard"
+   ],
+   "role": "Magic Tank",
+   "unlock": "Equip the required number of items to a Classical champion.",
+   "avp": 4.44,
+   "play": "1.0%",
+   "best": {
+    "items": [
+     "Ionic Spark",
+     "Spirit Visage",
+     "Sunfire Cape"
+    ],
+    "games": 21000,
+    "avp": 3.34,
+    "top4": "72.7%",
+    "win": "21.6%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 29000,
+     "avp": 4.09,
+     "top4": "59.0%",
+     "win": "11.0%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 24000,
+     "avp": 4.16,
+     "top4": "57.1%",
+     "win": "12.3%"
+    },
+    {
+     "items": [
+      "Ionic Spark",
+      "Spirit Visage",
+      "Sunfire Cape"
+     ],
+     "games": 21000,
+     "avp": 3.34,
+     "top4": "72.7%",
+     "win": "21.6%"
+    },
+    {
+     "items": [
+      "Ionic Spark",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 17000,
+     "avp": 3.39,
+     "top4": "72.0%",
+     "win": "21.0%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 16000,
+     "avp": 4.16,
+     "top4": "57.2%",
+     "win": "14.3%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 15000,
+     "avp": 3.49,
+     "top4": "68.2%",
+     "win": "25.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "qiyana",
+   "name": "Qiyana",
+   "cost": 2,
+   "traits": [
+    "True Damage",
+    "Renegade"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "",
+   "avp": 5.01,
+   "play": "1.2%",
+   "best": {
+    "items": [
+     "Edge of Night",
+     "Hand of Justice",
+     "Hand of Justice"
+    ],
+    "games": 29000,
+    "avp": 3.69,
+    "top4": "65.9%",
+    "win": "18.5%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Deathblade",
+      "Edge of Night",
+      "Hand of Justice"
+     ],
+     "games": 83000,
+     "avp": 3.98,
+     "top4": "60.5%",
+     "win": "13.9%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Hand of Justice"
+     ],
+     "games": 29000,
+     "avp": 3.69,
+     "top4": "65.9%",
+     "win": "18.5%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Striker's Flail"
+     ],
+     "games": 13000,
+     "avp": 3.89,
+     "top4": "62.7%",
+     "win": "15.6%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Infinity Edge"
+     ],
+     "games": 13000,
+     "avp": 3.96,
+     "top4": "61.2%",
+     "win": "15.0%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Giant Slayer",
+      "Hand of Justice"
+     ],
+     "games": 11000,
+     "avp": 4.06,
+     "top4": "59.6%",
+     "win": "14.2%"
+    },
+    {
+     "items": [
+      "Gold Collector",
+      "Edge of Night",
+      "Hand of Justice"
+     ],
+     "games": 9700,
+     "avp": 3.52,
+     "top4": "69.8%",
+     "win": "19.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "renata-glasc",
+   "name": "Renata Glasc",
+   "cost": 2,
+   "traits": [
+    "Classical",
+    "Choreographer"
+   ],
+   "role": "Magic Caster",
+   "unlock": "Equip the required number of items to a Classical or Choreographer champion.",
+   "avp": 5.16,
+   "play": "1.0%",
+   "best": {
+    "items": [
+     "Archangel's Staff",
+     "Blue Buff",
+     "Hextech Gunblade"
+    ],
+    "games": 80000,
+    "avp": 3.66,
+    "top4": "66.6%",
+    "win": "18.2%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Archangel's Staff",
+      "Blue Buff",
+      "Hextech Gunblade"
+     ],
+     "games": 80000,
+     "avp": 3.66,
+     "top4": "66.6%",
+     "win": "18.2%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Archangel's Staff",
+      "Hextech Gunblade"
+     ],
+     "games": 42000,
+     "avp": 3.9,
+     "top4": "62.7%",
+     "win": "14.6%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Hextech Gunblade",
+      "Spear of Shojin"
+     ],
+     "games": 15000,
+     "avp": 4.0,
+     "top4": "60.9%",
+     "win": "14.0%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "renekton",
+   "name": "Renekton",
+   "cost": 2,
+   "traits": [
+    "Beach Pop",
+    "Frontman"
+   ],
+   "role": "Attack Tank",
+   "unlock": "",
+   "avp": 4.73,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Deathblade",
+     "Hand of Justice",
+     "Infinity Edge"
+    ],
+    "games": 24000,
+    "avp": 3.75,
+    "top4": "66.2%",
+    "win": "13.2%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Hand of Justice",
+      "Infinity Edge",
+      "Sterak's Gage"
+     ],
+     "games": 108000,
+     "avp": 3.92,
+     "top4": "63.0%",
+     "win": "10.0%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Hand of Justice",
+      "Infinity Edge"
+     ],
+     "games": 24000,
+     "avp": 3.75,
+     "top4": "66.2%",
+     "win": "13.2%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 14000,
+     "avp": 4.07,
+     "top4": "60.5%",
+     "win": "8.2%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "samira",
+   "name": "Samira",
+   "cost": 2,
+   "traits": [
+    "Classical",
+    "Renegade",
+    "Trickshot"
+   ],
+   "role": "Attack Caster",
+   "unlock": "2 items on a Classical, Renegade, or Trickshot champion.",
+   "avp": 4.97,
+   "play": "0.8%",
+   "best": {
+    "items": [
+     "Deathblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ],
+    "games": 9900,
+    "avp": 6.12,
+    "top4": "21.5%",
+    "win": "3.6%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Deathblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 9900,
+     "avp": 6.12,
+     "top4": "21.5%",
+     "win": "3.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "seraphine",
+   "name": "Seraphine",
+   "cost": 2,
+   "traits": [
+    "Indie"
+   ],
+   "role": "Magic Caster",
+   "unlock": "Reroll 4 times before Stage 2 Carousel.",
+   "avp": 4.15,
+   "play": "5.1%",
+   "best": {
+    "items": [
+     "Morellonomicon",
+     "Spear of Shojin",
+     "Void Staff"
+    ],
+    "games": 372000,
+    "avp": 3.01,
+    "top4": "75.5%",
+    "win": "35.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Morellonomicon",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 372000,
+     "avp": 3.01,
+     "top4": "75.5%",
+     "win": "35.3%"
+    },
+    {
+     "items": [
+      "K/DA Emblem",
+      "Morellonomicon",
+      "Void Staff"
+     ],
+     "games": 61000,
+     "avp": 3.24,
+     "top4": "71.8%",
+     "win": "31.6%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 48000,
+     "avp": 3.63,
+     "top4": "65.1%",
+     "win": "24.5%"
+    },
+    {
+     "items": [
+      "Red Buff",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 44000,
+     "avp": 2.97,
+     "top4": "76.4%",
+     "win": "35.6%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Morellonomicon",
+      "Void Staff"
+     ],
+     "games": 44000,
+     "avp": 2.88,
+     "top4": "78.2%",
+     "win": "36.7%"
+    },
+    {
+     "items": [
+      "K/DA Emblem",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 34000,
+     "avp": 3.5,
+     "top4": "67.3%",
+     "win": "27.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "tristana",
+   "name": "Tristana",
+   "cost": 2,
+   "traits": [
+    "Hyperpop",
+    "Hitmaker"
+   ],
+   "role": "Attack Caster",
+   "unlock": "Get 5 kills with Hyperpop active.",
+   "avp": 4.14,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Deathblade",
+     "Infinity Edge",
+     "Spear of Shojin"
+    ],
+    "games": 6600,
+    "avp": 3.42,
+    "top4": "70.9%",
+    "win": "22.2%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Deathblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 6600,
+     "avp": 3.42,
+     "top4": "70.9%",
+     "win": "22.2%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 5900,
+     "avp": 3.69,
+     "top4": "66.1%",
+     "win": "18.6%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 5400,
+     "avp": 3.69,
+     "top4": "65.7%",
+     "win": "18.9%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 5200,
+     "avp": 3.94,
+     "top4": "61.6%",
+     "win": "14.1%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 5200,
+     "avp": 4.35,
+     "top4": "52.7%",
+     "win": "11.4%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ],
+     "games": 4600,
+     "avp": 3.81,
+     "top4": "64.1%",
+     "win": "18.0%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "amumu",
+   "name": "Amumu",
+   "cost": 3,
+   "traits": [
+    "Emo"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.31,
+   "play": "1.9%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Prodigy Emblem"
+    ],
+    "games": 16000,
+    "avp": 3.06,
+    "top4": "75.2%",
+    "win": "33.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 66000,
+     "avp": 3.7,
+     "top4": "65.8%",
+     "win": "16.6%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 65000,
+     "avp": 3.62,
+     "top4": "66.7%",
+     "win": "18.7%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 46000,
+     "avp": 3.64,
+     "top4": "66.3%",
+     "win": "18.7%"
+    },
+    {
+     "items": [
+      "Evenshroud",
+      "Gargoyle Stoneplate",
+      "Sunfire Cape"
+     ],
+     "games": 41000,
+     "avp": 3.27,
+     "top4": "73.8%",
+     "win": "22.3%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 29000,
+     "avp": 3.82,
+     "top4": "62.8%",
+     "win": "16.6%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 26000,
+     "avp": 3.62,
+     "top4": "67.5%",
+     "win": "17.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "bard",
+   "name": "Bard",
+   "cost": 3,
+   "traits": [
+    "Jazz",
+    "Swiftstriker"
+   ],
+   "role": "Magic Marksman",
+   "unlock": "",
+   "avp": 4.96,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Guinsoo's Rageblade",
+     "Jeweled Gauntlet",
+     "Striker's Flail"
+    ],
+    "games": 20000,
+    "avp": 3.99,
+    "top4": "60.0%",
+    "win": "15.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bard's Horn of the Traveler",
+      "Guinsoo's Rageblade",
+      "Spear of Shojin"
+     ],
+     "games": 29000,
+     "avp": 6.51,
+     "top4": "14.1%",
+     "win": "1.9%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "games": 20000,
+     "avp": 3.99,
+     "top4": "60.0%",
+     "win": "15.3%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "braum",
+   "name": "Braum",
+   "cost": 3,
+   "traits": [
+    "Illbeats",
+    "Juggernaut"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.4,
+   "play": "2.3%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Steadfast Heart",
+     "Warmog's Armor"
+    ],
+    "games": 33000,
+    "avp": 3.43,
+    "top4": "69.9%",
+    "win": "23.0%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 66000,
+     "avp": 3.95,
+     "top4": "59.8%",
+     "win": "16.5%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 62000,
+     "avp": 3.8,
+     "top4": "61.9%",
+     "win": "19.7%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 35000,
+     "avp": 3.98,
+     "top4": "58.8%",
+     "win": "17.9%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Steadfast Heart",
+      "Warmog's Armor"
+     ],
+     "games": 33000,
+     "avp": 3.43,
+     "top4": "69.9%",
+     "win": "23.0%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 28000,
+     "avp": 3.94,
+     "top4": "60.2%",
+     "win": "15.6%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 26000,
+     "avp": 4.06,
+     "top4": "57.4%",
+     "win": "16.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "briar",
+   "name": "Briar",
+   "cost": 3,
+   "traits": [
+    "Ionic Spark",
+    "Slayer"
+   ],
+   "role": "Attack Assassin",
+   "unlock": "",
+   "avp": 4.57,
+   "play": "1.9%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Titan's Resolve"
+    ],
+    "games": 105000,
+    "avp": 3.68,
+    "top4": "65.9%",
+    "win": "16.9%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 105000,
+     "avp": 3.68,
+     "top4": "65.9%",
+     "win": "16.9%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Titan's Resolve"
+     ],
+     "games": 20000,
+     "avp": 3.84,
+     "top4": "63.2%",
+     "win": "13.5%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Titan's Resolve"
+     ],
+     "games": 13000,
+     "avp": 3.98,
+     "top4": "60.6%",
+     "win": "12.8%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Guinsoo's Rageblade",
+      "Titan's Resolve"
+     ],
+     "games": 11000,
+     "avp": 4.02,
+     "top4": "60.0%",
+     "win": "12.1%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 10000,
+     "avp": 3.67,
+     "top4": "66.8%",
+     "win": "17.0%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "draven",
+   "name": "Draven",
+   "cost": 3,
+   "traits": [
+    "Illbeats",
+    "Trickshot"
+   ],
+   "role": "Attack Caster",
+   "unlock": "",
+   "avp": 4.39,
+   "play": "1.4%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Infinity Edge",
+     "Striker's Flail"
+    ],
+    "games": 79000,
+    "avp": 3.51,
+    "top4": "67.8%",
+    "win": "22.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Blue Buff",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 81000,
+     "avp": 3.89,
+     "top4": "60.4%",
+     "win": "18.6%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Infinity Edge",
+      "Striker's Flail"
+     ],
+     "games": 79000,
+     "avp": 3.51,
+     "top4": "67.8%",
+     "win": "22.8%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ],
+     "games": 53000,
+     "avp": 4.02,
+     "top4": "58.7%",
+     "win": "17.0%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 43000,
+     "avp": 3.79,
+     "top4": "62.8%",
+     "win": "19.0%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 33000,
+     "avp": 3.89,
+     "top4": "61.2%",
+     "win": "17.0%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Deathblade",
+      "Infinity Edge"
+     ],
+     "games": 24000,
+     "avp": 3.81,
+     "top4": "62.5%",
+     "win": "18.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "ekko",
+   "name": "Ekko",
+   "cost": 3,
+   "traits": [
+    "True Damage",
+    "Juggernaut",
+    "Prodigy"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.47,
+   "play": "3.6%",
+   "best": {
+    "items": [
+     "Crownguard",
+     "Gargoyle Stoneplate",
+     "Spirit Visage"
+    ],
+    "games": 50000,
+    "avp": 3.8,
+    "top4": "63.8%",
+    "win": "15.6%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 50000,
+     "avp": 3.8,
+     "top4": "63.8%",
+     "win": "15.6%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 45000,
+     "avp": 4.31,
+     "top4": "53.6%",
+     "win": "10.8%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 24000,
+     "avp": 4.06,
+     "top4": "58.5%",
+     "win": "13.6%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 19000,
+     "avp": 4.17,
+     "top4": "56.2%",
+     "win": "12.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "evelynn",
+   "name": "Evelynn",
+   "cost": 3,
+   "traits": [
+    "K/DA",
+    "Renegade"
+   ],
+   "role": "Magic Fighter",
+   "unlock": "3 unique K/DA or Renegade champions.",
+   "avp": 4.5,
+   "play": "3.6%",
+   "best": {
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ],
+    "games": 33000,
+    "avp": 3.16,
+    "top4": "73.4%",
+    "win": "32.0%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 33000,
+     "avp": 3.16,
+     "top4": "73.4%",
+     "win": "32.0%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 26000,
+     "avp": 3.87,
+     "top4": "62.6%",
+     "win": "14.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "galio",
+   "name": "Galio",
+   "cost": 3,
+   "traits": [
+    "Jazz",
+    "Frontman"
+   ],
+   "role": "Magic Tank",
+   "unlock": "Have the required number of Bodyguard, Juggernaut, or Frontman traits active.",
+   "avp": 4.45,
+   "play": "0.4%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ],
+    "games": 37000,
+    "avp": 5.22,
+    "top4": "35.5%",
+    "win": "6.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 37000,
+     "avp": 5.22,
+     "top4": "35.5%",
+     "win": "6.3%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 22000,
+     "avp": 5.57,
+     "top4": "28.3%",
+     "win": "4.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "k-sante",
+   "name": "K'Sante",
+   "cost": 3,
+   "traits": [
+    "Heartsteel",
+    "Bodyguard"
+   ],
+   "role": "Attack Tank",
+   "unlock": "",
+   "avp": 4.39,
+   "play": "0.4%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ],
+    "games": 50000,
+    "avp": 4.55,
+    "top4": "49.3%",
+    "win": "8.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 50000,
+     "avp": 4.55,
+     "top4": "49.3%",
+     "win": "8.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "kai-sa",
+   "name": "Kai'Sa",
+   "cost": 3,
+   "traits": [
+    "K/DA",
+    "Trickshot"
+   ],
+   "role": "Attack Marksman",
+   "unlock": "",
+   "avp": 4.71,
+   "play": "3.6%",
+   "best": {
+    "items": [
+     "Guinsoo's Rageblade",
+     "Last Whisper",
+     "Red Buff"
+    ],
+    "games": 44000,
+    "avp": 3.1,
+    "top4": "75.7%",
+    "win": "27.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Last Whisper",
+      "Red Buff"
+     ],
+     "games": 44000,
+     "avp": 3.1,
+     "top4": "75.7%",
+     "win": "27.8%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Kraken's Fury"
+     ],
+     "games": 41000,
+     "avp": 4.36,
+     "top4": "52.9%",
+     "win": "10.9%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Kraken's Fury"
+     ],
+     "games": 32000,
+     "avp": 4.13,
+     "top4": "57.6%",
+     "win": "12.0%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 24000,
+     "avp": 4.19,
+     "top4": "56.0%",
+     "win": "13.2%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Last Whisper"
+     ],
+     "games": 24000,
+     "avp": 3.78,
+     "top4": "63.7%",
+     "win": "18.0%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 24000,
+     "avp": 4.36,
+     "top4": "53.0%",
+     "win": "9.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "malzahar",
+   "name": "Malzahar",
+   "cost": 3,
+   "traits": [
+    "Composer",
+    "Prodigy"
+   ],
+   "role": "Magic Caster",
+   "unlock": "",
+   "avp": 4.22,
+   "play": "5.0%",
+   "best": {
+    "items": [
+     "Hextech Gunblade",
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap"
+    ],
+    "games": 23000,
+    "avp": 3.74,
+    "top4": "64.3%",
+    "win": "17.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Hextech Gunblade",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "games": 129000,
+     "avp": 3.78,
+     "top4": "63.7%",
+     "win": "16.4%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Striker's Flail"
+     ],
+     "games": 76000,
+     "avp": 3.75,
+     "top4": "63.8%",
+     "win": "18.4%"
+    },
+    {
+     "items": [
+      "Hextech Gunblade",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 23000,
+     "avp": 3.74,
+     "top4": "64.3%",
+     "win": "17.3%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 19000,
+     "avp": 3.9,
+     "top4": "61.1%",
+     "win": "15.8%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Hextech Gunblade",
+      "Jeweled Gauntlet"
+     ],
+     "games": 19000,
+     "avp": 3.9,
+     "top4": "61.0%",
+     "win": "15.4%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 16000,
+     "avp": 4.0,
+     "top4": "59.5%",
+     "win": "13.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "senna",
+   "name": "Senna",
+   "cost": 3,
+   "traits": [
+    "True Damage",
+    "Hitmaker"
+   ],
+   "role": "Attack Caster",
+   "unlock": "",
+   "avp": 5.09,
+   "play": "0.3%",
+   "best": {
+    "items": [
+     "Infinity Edge",
+     "Spear of Shojin",
+     "Spear of Shojin"
+    ],
+    "games": 8600,
+    "avp": 4.04,
+    "top4": "59.1%",
+    "win": "15.9%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ],
+     "games": 18000,
+     "avp": 5.13,
+     "top4": "37.2%",
+     "win": "7.3%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 14000,
+     "avp": 4.42,
+     "top4": "52.0%",
+     "win": "9.8%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 11000,
+     "avp": 4.7,
+     "top4": "46.2%",
+     "win": "8.2%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 11000,
+     "avp": 4.73,
+     "top4": "45.1%",
+     "win": "8.6%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Red Buff"
+     ],
+     "games": 9200,
+     "avp": 4.85,
+     "top4": "42.7%",
+     "win": "7.2%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Spear of Shojin",
+      "Spear of Shojin"
+     ],
+     "games": 8600,
+     "avp": 4.04,
+     "top4": "59.1%",
+     "win": "15.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "swain",
+   "name": "Swain",
+   "cost": 3,
+   "traits": [
+    "Rock",
+    "Arcanist",
+    "Frontman"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.53,
+   "play": "5.1%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ],
+    "games": 75000,
+    "avp": 4.46,
+    "top4": "51.0%",
+    "win": "8.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 75000,
+     "avp": 4.46,
+     "top4": "51.0%",
+     "win": "8.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "syndra",
+   "name": "Syndra",
+   "cost": 3,
+   "traits": [
+    "Beach Pop",
+    "Choreographer"
+   ],
+   "role": "Magic Caster",
+   "unlock": "Field the required number of unique star levels of Beach Pop or Choreographer.",
+   "avp": 4.46,
+   "play": "1.0%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap"
+    ],
+    "games": 7300,
+    "avp": 3.98,
+    "top4": "62.2%",
+    "win": "10.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 9500,
+     "avp": 4.89,
+     "top4": "42.3%",
+     "win": "6.0%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 7300,
+     "avp": 3.98,
+     "top4": "62.2%",
+     "win": "10.3%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "tibbers",
+   "name": "Tibbers",
+   "cost": 3,
+   "traits": [
+    "Ionic Spark",
+    "Bodyguard"
+   ],
+   "role": "Attack Tank",
+   "unlock": "2-star Annie holding 1 item.",
+   "avp": 4.24,
+   "play": "1.0%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Sunfire Cape",
+     "Warmog's Armor"
+    ],
+    "games": 8800,
+    "avp": 4.04,
+    "top4": "60.5%",
+    "win": "8.9%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 22000,
+     "avp": 4.12,
+     "top4": "58.9%",
+     "win": "8.2%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 9000,
+     "avp": 4.29,
+     "top4": "55.3%",
+     "win": "7.0%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 8800,
+     "avp": 4.04,
+     "top4": "60.5%",
+     "win": "8.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "viego",
+   "name": "Viego",
+   "cost": 3,
+   "traits": [
+    "Pentakill",
+    "Choreographer",
+    "Slayer"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "",
+   "avp": 4.4,
+   "play": "5.0%",
+   "best": {
+    "items": [
+     "Hand of Justice",
+     "Infinity Edge",
+     "Striker's Flail"
+    ],
+    "games": 57000,
+    "avp": 3.41,
+    "top4": "70.2%",
+    "win": "22.5%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Infinity Edge"
+     ],
+     "games": 214000,
+     "avp": 3.78,
+     "top4": "63.3%",
+     "win": "17.5%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Infinity Edge",
+      "Striker's Flail"
+     ],
+     "games": 57000,
+     "avp": 3.41,
+     "top4": "70.2%",
+     "win": "22.5%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 25000,
+     "avp": 4.21,
+     "top4": "56.9%",
+     "win": "9.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "ahri",
+   "name": "Ahri",
+   "cost": 4,
+   "traits": [
+    "K/DA",
+    "Choreographer"
+   ],
+   "role": "Magic Caster",
+   "unlock": "",
+   "avp": 4.18,
+   "play": "5.0%",
+   "best": {
+    "items": [
+     "Archangel's Staff",
+     "Jeweled Gauntlet",
+     "Spear of Shojin"
+    ],
+    "games": 62000,
+    "avp": 3.7,
+    "top4": "65.4%",
+    "win": "19.2%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 381000,
+     "avp": 3.84,
+     "top4": "62.5%",
+     "win": "18.5%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 335000,
+     "avp": 3.73,
+     "top4": "65.1%",
+     "win": "18.7%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Nashor's Tooth",
+      "Spear of Shojin"
+     ],
+     "games": 110000,
+     "avp": 3.79,
+     "top4": "63.5%",
+     "win": "19.2%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 66000,
+     "avp": 3.93,
+     "top4": "61.3%",
+     "win": "15.8%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Jeweled Gauntlet",
+      "Spear of Shojin"
+     ],
+     "games": 62000,
+     "avp": 3.7,
+     "top4": "65.4%",
+     "win": "19.2%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 54000,
+     "avp": 4.13,
+     "top4": "56.6%",
+     "win": "16.3%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "alistar",
+   "name": "Alistar",
+   "cost": 4,
+   "traits": [
+    "Country"
+   ],
+   "role": "Magic Tank",
+   "unlock": "A Chain Vest equipped to a Caster or Marksman.",
+   "avp": 4.56,
+   "play": "0.9%",
+   "best": {
+    "items": [
+     "Protector's Vow",
+     "Protector's Vow",
+     "Protector's Vow"
+    ],
+    "games": 28000,
+    "avp": 3.93,
+    "top4": "61.3%",
+    "win": "17.4%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Protector's Vow",
+      "Protector's Vow",
+      "Protector's Vow"
+     ],
+     "games": 28000,
+     "avp": 3.93,
+     "top4": "61.3%",
+     "win": "17.4%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Protector's Vow",
+      "Protector's Vow"
+     ],
+     "games": 15000,
+     "avp": 4.38,
+     "top4": "53.1%",
+     "win": "11.7%"
+    },
+    {
+     "items": [
+      "Protector's Vow",
+      "Protector's Vow",
+      "Spirit Visage"
+     ],
+     "games": 15000,
+     "avp": 4.15,
+     "top4": "58.4%",
+     "win": "13.7%"
+    },
+    {
+     "items": [
+      "Protector's Vow",
+      "Protector's Vow",
+      "Warmog's Armor"
+     ],
+     "games": 14000,
+     "avp": 4.1,
+     "top4": "58.7%",
+     "win": "14.4%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Protector's Vow",
+      "Warmog's Armor"
+     ],
+     "games": 13000,
+     "avp": 4.35,
+     "top4": "53.6%",
+     "win": "11.2%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 9100,
+     "avp": 4.33,
+     "top4": "53.4%",
+     "win": "11.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "alune",
+   "name": "Alune",
+   "cost": 4,
+   "traits": [
+    "Heartsteel",
+    "Manager",
+    "Prodigy"
+   ],
+   "role": "Magic Caster",
+   "unlock": "4 unique Heartsteel or Prodigy champions.",
+   "avp": 4.22,
+   "play": "5.0%",
+   "best": {
+    "items": [
+     "Red Buff",
+     "Spear of Shojin",
+     "Void Staff"
+    ],
+    "games": 24000,
+    "avp": 3.2,
+    "top4": "75.5%",
+    "win": "23.4%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Morellonomicon",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 145000,
+     "avp": 3.46,
+     "top4": "70.3%",
+     "win": "20.5%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Morellonomicon",
+      "Spear of Shojin"
+     ],
+     "games": 70000,
+     "avp": 3.58,
+     "top4": "68.1%",
+     "win": "19.6%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 37000,
+     "avp": 4.05,
+     "top4": "58.9%",
+     "win": "14.4%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Morellonomicon",
+      "Void Staff"
+     ],
+     "games": 33000,
+     "avp": 3.32,
+     "top4": "73.0%",
+     "win": "22.6%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 32000,
+     "avp": 4.4,
+     "top4": "52.3%",
+     "win": "11.5%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Morellonomicon",
+      "Void Staff"
+     ],
+     "games": 24000,
+     "avp": 3.44,
+     "top4": "71.1%",
+     "win": "20.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "aurora",
+   "name": "Aurora",
+   "cost": 4,
+   "traits": [
+    "Ionic Spark",
+    "Renegade"
+   ],
+   "role": "Magic Caster",
+   "unlock": "",
+   "avp": 4.33,
+   "play": "1.2%",
+   "best": {
+    "items": [
+     "Morellonomicon",
+     "Spear of Shojin",
+     "Void Staff"
+    ],
+    "games": 39000,
+    "avp": 3.95,
+    "top4": "61.0%",
+    "win": "15.4%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Morellonomicon",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 39000,
+     "avp": 3.95,
+     "top4": "61.0%",
+     "win": "15.4%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 38000,
+     "avp": 4.27,
+     "top4": "55.4%",
+     "win": "12.7%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 27000,
+     "avp": 4.19,
+     "top4": "56.6%",
+     "win": "13.4%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 18000,
+     "avp": 4.49,
+     "top4": "50.2%",
+     "win": "11.3%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Nashor's Tooth",
+      "Spear of Shojin"
+     ],
+     "games": 16000,
+     "avp": 4.4,
+     "top4": "52.5%",
+     "win": "12.0%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Morellonomicon",
+      "Spear of Shojin"
+     ],
+     "games": 14000,
+     "avp": 4.12,
+     "top4": "57.5%",
+     "win": "14.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "garen",
+   "name": "Garen",
+   "cost": 4,
+   "traits": [
+    "Synthwave",
+    "Choreographer"
+   ],
+   "role": "Attack Tank",
+   "unlock": "",
+   "avp": 3.87,
+   "play": "5.1%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Sterak's Gage",
+     "Sterak's Gage"
+    ],
+    "games": 208000,
+    "avp": 3.41,
+    "top4": "71.0%",
+    "win": "22.2%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sterak's Gage",
+      "Sterak's Gage"
+     ],
+     "games": 208000,
+     "avp": 3.41,
+     "top4": "71.0%",
+     "win": "22.2%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Sterak's Gage"
+     ],
+     "games": 57000,
+     "avp": 3.64,
+     "top4": "66.7%",
+     "win": "19.7%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sterak's Gage",
+      "Warmog's Armor"
+     ],
+     "games": 56000,
+     "avp": 3.42,
+     "top4": "71.0%",
+     "win": "21.9%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Sterak's Gage"
+     ],
+     "games": 46000,
+     "avp": 3.52,
+     "top4": "69.2%",
+     "win": "20.8%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Sterak's Gage"
+     ],
+     "games": 42000,
+     "avp": 3.54,
+     "top4": "68.5%",
+     "win": "20.8%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 38000,
+     "avp": 3.85,
+     "top4": "62.5%",
+     "win": "17.0%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "graves",
+   "name": "Graves",
+   "cost": 4,
+   "traits": [
+    "Beach Pop",
+    "Renegade"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "",
+   "avp": 4.13,
+   "play": "2.6%",
+   "best": {
+    "items": [
+     "Giant Slayer",
+     "Hand of Justice",
+     "Sterak's Gage"
+    ],
+    "games": 18000,
+    "avp": 3.58,
+    "top4": "68.9%",
+    "win": "17.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Hand of Justice",
+      "Sterak's Gage",
+      "Striker's Flail"
+     ],
+     "games": 114000,
+     "avp": 3.65,
+     "top4": "67.3%",
+     "win": "17.2%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 43000,
+     "avp": 3.9,
+     "top4": "62.5%",
+     "win": "13.9%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Quicksilver",
+      "Sterak's Gage"
+     ],
+     "games": 37000,
+     "avp": 3.98,
+     "top4": "60.9%",
+     "win": "13.9%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Sterak's Gage"
+     ],
+     "games": 32000,
+     "avp": 3.9,
+     "top4": "62.7%",
+     "win": "13.7%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Last Whisper"
+     ],
+     "games": 31000,
+     "avp": 3.77,
+     "top4": "64.5%",
+     "win": "16.4%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Last Whisper",
+      "Sterak's Gage"
+     ],
+     "games": 28000,
+     "avp": 3.78,
+     "top4": "65.1%",
+     "win": "14.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "jhin",
+   "name": "Jhin",
+   "cost": 4,
+   "traits": [
+    "Classical",
+    "Encore"
+   ],
+   "role": "Attack Specialist",
+   "unlock": "",
+   "avp": 4.11,
+   "play": "8.0%",
+   "best": {
+    "items": [
+     "Deathblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ],
+    "games": 630000,
+    "avp": 3.63,
+    "top4": "65.5%",
+    "win": "22.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Deathblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 630000,
+     "avp": 3.63,
+     "top4": "65.5%",
+     "win": "22.3%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 110000,
+     "avp": 3.9,
+     "top4": "60.7%",
+     "win": "17.9%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 101000,
+     "avp": 3.82,
+     "top4": "62.1%",
+     "win": "19.7%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Striker's Flail"
+     ],
+     "games": 78000,
+     "avp": 3.69,
+     "top4": "64.7%",
+     "win": "20.4%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Slayer Emblem"
+     ],
+     "games": 70000,
+     "avp": 3.01,
+     "top4": "75.6%",
+     "win": "35.0%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 57000,
+     "avp": 4.03,
+     "top4": "58.4%",
+     "win": "16.4%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "jinx",
+   "name": "Jinx",
+   "cost": 4,
+   "traits": [
+    "Ionic Spark",
+    "Hitmaker"
+   ],
+   "role": "Attack Marksman",
+   "unlock": "3 items on an Ionic Spark or Hitmaker champion.",
+   "avp": 4.31,
+   "play": "4.4%",
+   "best": {
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ],
+    "games": 732000,
+    "avp": 3.93,
+    "top4": "60.6%",
+    "win": "15.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 732000,
+     "avp": 3.93,
+     "top4": "60.6%",
+     "win": "15.8%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Kraken's Fury"
+     ],
+     "games": 146000,
+     "avp": 4.07,
+     "top4": "58.2%",
+     "win": "13.1%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 122000,
+     "avp": 4.13,
+     "top4": "57.1%",
+     "win": "12.5%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 112000,
+     "avp": 4.1,
+     "top4": "57.8%",
+     "win": "12.7%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Striker's Flail"
+     ],
+     "games": 65000,
+     "avp": 3.98,
+     "top4": "59.8%",
+     "win": "14.7%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Last Whisper"
+     ],
+     "games": 64000,
+     "avp": 3.95,
+     "top4": "60.7%",
+     "win": "14.5%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "kayle",
+   "name": "Kayle",
+   "cost": 4,
+   "traits": [
+    "Pentakill",
+    "Swiftstriker"
+   ],
+   "role": "Magic Marksman",
+   "unlock": "4 unique Pentakill or Swiftstriker champions.",
+   "avp": 4.22,
+   "play": "0.6%",
+   "best": {
+    "items": [
+     "Guinsoo's Rageblade",
+     "Jeweled Gauntlet",
+     "Red Buff"
+    ],
+    "games": 28000,
+    "avp": 3.92,
+    "top4": "62.0%",
+    "win": "12.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Void Staff"
+     ],
+     "games": 155000,
+     "avp": 3.93,
+     "top4": "61.4%",
+     "win": "14.0%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "games": 153000,
+     "avp": 3.93,
+     "top4": "61.7%",
+     "win": "14.0%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet"
+     ],
+     "games": 48000,
+     "avp": 4.01,
+     "top4": "60.2%",
+     "win": "11.8%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Hextech Gunblade",
+      "Jeweled Gauntlet"
+     ],
+     "games": 41000,
+     "avp": 4.13,
+     "top4": "57.6%",
+     "win": "10.8%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 37000,
+     "avp": 3.96,
+     "top4": "61.5%",
+     "win": "12.1%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Red Buff"
+     ],
+     "games": 28000,
+     "avp": 3.92,
+     "top4": "62.0%",
+     "win": "12.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "leona",
+   "name": "Leona",
+   "cost": 4,
+   "traits": [
+    "K/DA",
+    "Bodyguard",
+    "Manager"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.23,
+   "play": "0.4%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Sunfire Cape",
+     "Warmog's Armor"
+    ],
+    "games": 51000,
+    "avp": 4.0,
+    "top4": "59.6%",
+    "win": "15.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 129000,
+     "avp": 4.16,
+     "top4": "56.6%",
+     "win": "13.8%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 68000,
+     "avp": 4.16,
+     "top4": "55.9%",
+     "win": "16.0%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 56000,
+     "avp": 4.23,
+     "top4": "54.8%",
+     "win": "15.2%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 56000,
+     "avp": 4.31,
+     "top4": "53.5%",
+     "win": "12.9%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 51000,
+     "avp": 4.0,
+     "top4": "59.6%",
+     "win": "15.1%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Protector's Vow",
+      "Warmog's Armor"
+     ],
+     "games": 45000,
+     "avp": 4.04,
+     "top4": "59.0%",
+     "win": "15.2%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "locke",
+   "name": "Locke",
+   "cost": 4,
+   "traits": [
+    "Rock",
+    "Swiftstriker"
+   ],
+   "role": "Magic Assassin",
+   "unlock": "",
+   "avp": 4.24,
+   "play": "1.3%",
+   "best": {
+    "items": [
+     "Edge of Night",
+     "Hand of Justice",
+     "Jeweled Gauntlet"
+    ],
+    "games": 62000,
+    "avp": 4.14,
+    "top4": "58.3%",
+    "win": "10.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Jeweled Gauntlet"
+     ],
+     "games": 62000,
+     "avp": 4.14,
+     "top4": "58.3%",
+     "win": "10.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "mel",
+   "name": "Mel",
+   "cost": 4,
+   "traits": [
+    "R&B",
+    "Arcanist"
+   ],
+   "role": "Magic Caster",
+   "unlock": "",
+   "avp": 4.1,
+   "play": "0.4%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Morellonomicon",
+     "Void Staff"
+    ],
+    "games": 84000,
+    "avp": 3.29,
+    "top4": "73.4%",
+    "win": "22.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Morellonomicon",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 145000,
+     "avp": 3.38,
+     "top4": "71.3%",
+     "win": "22.8%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Morellonomicon",
+      "Void Staff"
+     ],
+     "games": 84000,
+     "avp": 3.29,
+     "top4": "73.4%",
+     "win": "22.7%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 37000,
+     "avp": 3.91,
+     "top4": "61.1%",
+     "win": "17.4%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Morellonomicon",
+      "Void Staff"
+     ],
+     "games": 32000,
+     "avp": 3.52,
+     "top4": "69.4%",
+     "win": "20.3%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "shyvana",
+   "name": "Shyvana",
+   "cost": 4,
+   "traits": [
+    "Ionic Spark",
+    "Frontman"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.21,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ],
+    "games": 302000,
+    "avp": 3.69,
+    "top4": "65.9%",
+    "win": "16.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 302000,
+     "avp": 3.69,
+     "top4": "65.9%",
+     "win": "16.8%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 101000,
+     "avp": 3.75,
+     "top4": "64.7%",
+     "win": "16.5%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 67000,
+     "avp": 3.82,
+     "top4": "63.0%",
+     "win": "16.3%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 63000,
+     "avp": 3.78,
+     "top4": "64.3%",
+     "win": "15.9%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 60000,
+     "avp": 3.88,
+     "top4": "61.8%",
+     "win": "15.2%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Sunfire Cape"
+     ],
+     "games": 56000,
+     "avp": 3.77,
+     "top4": "64.1%",
+     "win": "16.2%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "thresh",
+   "name": "Thresh",
+   "cost": 4,
+   "traits": [
+    "Classical",
+    "Frontman"
+   ],
+   "role": "Magic Tank",
+   "unlock": "Enemies spend 275 seconds Captivated by Classical.",
+   "avp": 4.08,
+   "play": "8.0%",
+   "best": {
+    "items": [
+     "Crownguard",
+     "Gargoyle Stoneplate",
+     "Spirit Visage"
+    ],
+    "games": 532000,
+    "avp": 3.57,
+    "top4": "66.7%",
+    "win": "23.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 532000,
+     "avp": 3.57,
+     "top4": "66.7%",
+     "win": "23.1%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 148000,
+     "avp": 3.63,
+     "top4": "65.3%",
+     "win": "22.7%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 146000,
+     "avp": 3.63,
+     "top4": "66.0%",
+     "win": "21.5%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 71000,
+     "avp": 3.66,
+     "top4": "65.0%",
+     "win": "22.2%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 46000,
+     "avp": 3.85,
+     "top4": "61.3%",
+     "win": "19.6%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 38000,
+     "avp": 3.72,
+     "top4": "64.1%",
+     "win": "20.4%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "vayne",
+   "name": "Vayne",
+   "cost": 4,
+   "traits": [
+    "Rock",
+    "Trickshot"
+   ],
+   "role": "Attack Marksman",
+   "unlock": "5 unique star levels of Rock or Trickshot.",
+   "avp": 4.12,
+   "play": "6.0%",
+   "best": {
+    "items": [
+     "Guinsoo's Rageblade",
+     "Kraken's Fury",
+     "Last Whisper"
+    ],
+    "games": 428000,
+    "avp": 3.91,
+    "top4": "62.3%",
+    "win": "13.9%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Kraken's Fury"
+     ],
+     "games": 479000,
+     "avp": 4.02,
+     "top4": "59.9%",
+     "win": "13.0%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Last Whisper"
+     ],
+     "games": 428000,
+     "avp": 3.91,
+     "top4": "62.3%",
+     "win": "13.9%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 203000,
+     "avp": 4.08,
+     "top4": "58.2%",
+     "win": "14.2%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Kraken's Fury"
+     ],
+     "games": 118000,
+     "avp": 3.95,
+     "top4": "61.7%",
+     "win": "12.6%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 70000,
+     "avp": 4.0,
+     "top4": "60.7%",
+     "win": "12.2%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Kraken's Fury"
+     ],
+     "games": 70000,
+     "avp": 3.81,
+     "top4": "64.6%",
+     "win": "13.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "wukong",
+   "name": "Wukong",
+   "cost": 4,
+   "traits": [
+    "Gu Feng"
+   ],
+   "role": "Attack Tank",
+   "unlock": "Allies deal 25000 damage while fielding Xayah.",
+   "avp": 4.48,
+   "play": "2.5%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ],
+    "games": 52000,
+    "avp": 4.0,
+    "top4": "57.7%",
+    "win": "19.2%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 52000,
+     "avp": 4.0,
+     "top4": "57.7%",
+     "win": "19.2%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 17000,
+     "avp": 4.33,
+     "top4": "51.2%",
+     "win": "15.6%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 16000,
+     "avp": 4.19,
+     "top4": "53.8%",
+     "win": "18.1%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 14000,
+     "avp": 4.17,
+     "top4": "53.5%",
+     "win": "18.7%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 14000,
+     "avp": 4.17,
+     "top4": "54.4%",
+     "win": "16.7%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 13000,
+     "avp": 4.28,
+     "top4": "51.9%",
+     "win": "16.5%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "xayah",
+   "name": "Xayah",
+   "cost": 4,
+   "traits": [
+    "Gu Feng",
+    "Hitmaker"
+   ],
+   "role": "Attack Caster",
+   "unlock": "",
+   "avp": 4.65,
+   "play": "2.5%",
+   "best": {
+    "items": [
+     "Infinity Edge",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ],
+    "games": 30000,
+    "avp": 4.36,
+    "top4": "50.7%",
+    "win": "17.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ],
+     "games": 127000,
+     "avp": 4.52,
+     "top4": "47.1%",
+     "win": "16.6%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 37000,
+     "avp": 4.73,
+     "top4": "43.6%",
+     "win": "12.8%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 30000,
+     "avp": 4.36,
+     "top4": "50.7%",
+     "win": "17.1%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 27000,
+     "avp": 4.45,
+     "top4": "48.9%",
+     "win": "15.0%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 26000,
+     "avp": 4.47,
+     "top4": "48.9%",
+     "win": "14.3%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 21000,
+     "avp": 4.51,
+     "top4": "47.9%",
+     "win": "15.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "yasuo",
+   "name": "Yasuo",
+   "cost": 4,
+   "traits": [
+    "True Damage",
+    "Slayer"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "6 unique star levels of True Damage or Slayer champions.",
+   "avp": 4.31,
+   "play": "1.9%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Titan's Resolve"
+    ],
+    "games": 33000,
+    "avp": 4.16,
+    "top4": "56.8%",
+    "win": "12.0%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 33000,
+     "avp": 4.16,
+     "top4": "56.8%",
+     "win": "12.0%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Titan's Resolve"
+     ],
+     "games": 14000,
+     "avp": 4.45,
+     "top4": "51.2%",
+     "win": "8.6%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Titan's Resolve"
+     ],
+     "games": 8900,
+     "avp": 4.23,
+     "top4": "55.4%",
+     "win": "11.4%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Infinity Edge"
+     ],
+     "games": 8900,
+     "avp": 4.33,
+     "top4": "52.8%",
+     "win": "10.6%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Infinity Edge",
+      "Sterak's Gage"
+     ],
+     "games": 8900,
+     "avp": 4.61,
+     "top4": "46.9%",
+     "win": "11.2%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Infinity Edge",
+      "Titan's Resolve"
+     ],
+     "games": 8800,
+     "avp": 4.43,
+     "top4": "51.2%",
+     "win": "10.4%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "yone",
+   "name": "Yone",
+   "cost": 4,
+   "traits": [
+    "Heartsteel",
+    "Slayer"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "",
+   "avp": 4.18,
+   "play": "5.0%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Titan's Resolve"
+    ],
+    "games": 49000,
+    "avp": 4.22,
+    "top4": "56.0%",
+    "win": "10.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 49000,
+     "avp": 4.22,
+     "top4": "56.0%",
+     "win": "10.3%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Titan's Resolve"
+     ],
+     "games": 22000,
+     "avp": 4.22,
+     "top4": "56.3%",
+     "win": "9.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "yorick",
+   "name": "Yorick",
+   "cost": 4,
+   "traits": [
+    "Pentakill",
+    "Juggernaut"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 4.16,
+   "play": "6.0%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Sunfire Cape",
+     "Warmog's Armor"
+    ],
+    "games": 74000,
+    "avp": 3.58,
+    "top4": "69.1%",
+    "win": "15.9%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 226000,
+     "avp": 3.78,
+     "top4": "65.0%",
+     "win": "13.7%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 74000,
+     "avp": 3.58,
+     "top4": "69.1%",
+     "win": "15.9%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Sunfire Cape"
+     ],
+     "games": 62000,
+     "avp": 3.71,
+     "top4": "66.4%",
+     "win": "14.3%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Protector's Vow",
+      "Warmog's Armor"
+     ],
+     "games": 48000,
+     "avp": 3.73,
+     "top4": "65.6%",
+     "win": "15.0%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 47000,
+     "avp": 3.89,
+     "top4": "62.4%",
+     "win": "13.2%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 44000,
+     "avp": 3.95,
+     "top4": "61.2%",
+     "win": "12.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "yuumi",
+   "name": "Yuumi",
+   "cost": 4,
+   "traits": [
+    "Illbeats",
+    "Encore"
+   ],
+   "role": "Magic Caster",
+   "unlock": "",
+   "avp": 4.09,
+   "play": "2.6%",
+   "best": {
+    "items": [
+     "Morellonomicon",
+     "Beach Pop Emblem",
+     "Void Staff"
+    ],
+    "games": 41000,
+    "avp": 3.09,
+    "top4": "76.4%",
+    "win": "26.6%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Morellonomicon",
+      "Beach Pop Emblem",
+      "Void Staff"
+     ],
+     "games": 41000,
+     "avp": 3.09,
+     "top4": "76.4%",
+     "win": "26.6%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "games": 24000,
+     "avp": 3.69,
+     "top4": "66.6%",
+     "win": "17.3%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 14000,
+     "avp": 3.65,
+     "top4": "67.0%",
+     "win": "17.3%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "zac",
+   "name": "Zac",
+   "cost": 4,
+   "traits": [
+    "Beach Pop",
+    "Juggernaut"
+   ],
+   "role": "Magic Tank",
+   "unlock": "5 unique Beach Pop or Juggernaut champions.",
+   "avp": 4.06,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Protector's Vow",
+     "Sunfire Cape"
+    ],
+    "games": 48000,
+    "avp": 3.53,
+    "top4": "70.4%",
+    "win": "16.2%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 196000,
+     "avp": 3.71,
+     "top4": "66.5%",
+     "win": "14.8%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 120000,
+     "avp": 3.85,
+     "top4": "64.1%",
+     "win": "12.8%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 111000,
+     "avp": 3.71,
+     "top4": "66.5%",
+     "win": "14.8%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Protector's Vow",
+      "Spirit Visage"
+     ],
+     "games": 66000,
+     "avp": 3.76,
+     "top4": "65.8%",
+     "win": "14.1%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Protector's Vow",
+      "Warmog's Armor"
+     ],
+     "games": 58000,
+     "avp": 3.67,
+     "top4": "67.3%",
+     "win": "15.0%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 56000,
+     "avp": 3.65,
+     "top4": "67.9%",
+     "win": "15.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "akali-k-da",
+   "name": "Akali (K/DA)",
+   "cost": 5,
+   "traits": [
+    "K/DA"
+   ],
+   "role": "Attack Assassin",
+   "unlock": "12 unique star levels of K/DA without True Damage Akali unlocked.",
+   "avp": 3.73,
+   "play": "3.6%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Edge of Night",
+     "Infinity Edge"
+    ],
+    "games": 8400,
+    "avp": 3.38,
+    "top4": "72.0%",
+    "win": "20.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Red Buff"
+     ],
+     "games": 45000,
+     "avp": 3.52,
+     "top4": "68.3%",
+     "win": "20.5%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Infinity Edge"
+     ],
+     "games": 22000,
+     "avp": 3.44,
+     "top4": "70.1%",
+     "win": "20.7%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Red Buff"
+     ],
+     "games": 11000,
+     "avp": 3.45,
+     "top4": "70.5%",
+     "win": "20.6%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Hand of Justice"
+     ],
+     "games": 11000,
+     "avp": 3.53,
+     "top4": "69.2%",
+     "win": "18.1%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Infinity Edge"
+     ],
+     "games": 8400,
+     "avp": 3.38,
+     "top4": "72.0%",
+     "win": "20.7%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Infinity Edge"
+     ],
+     "games": 8400,
+     "avp": 3.45,
+     "top4": "71.3%",
+     "win": "18.2%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "akali-true-damage",
+   "name": "Akali (True Damage)",
+   "cost": 5,
+   "traits": [
+    "True Damage",
+    "Freestyle"
+   ],
+   "role": "Magic Fighter",
+   "unlock": "Earn 320 True Damage Bling without K/DA Akali unlocked.",
+   "avp": 3.7,
+   "play": "0.3%",
+   "best": {
+    "items": [
+     "Hand of Justice",
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap"
+    ],
+    "games": 4800,
+    "avp": 3.71,
+    "top4": "65.7%",
+    "win": "20.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Jeweled Gauntlet"
+     ],
+     "games": 16000,
+     "avp": 4.06,
+     "top4": "58.8%",
+     "win": "16.4%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 4800,
+     "avp": 3.71,
+     "top4": "65.7%",
+     "win": "20.1%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Jeweled Gauntlet"
+     ],
+     "games": 3700,
+     "avp": 3.84,
+     "top4": "64.0%",
+     "win": "16.8%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Jeweled Gauntlet",
+      "Titan's Resolve"
+     ],
+     "games": 3200,
+     "avp": 3.73,
+     "top4": "65.5%",
+     "win": "19.4%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Jeweled Gauntlet"
+     ],
+     "games": 2800,
+     "avp": 3.9,
+     "top4": "62.1%",
+     "win": "16.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "aphelios",
+   "name": "Aphelios",
+   "cost": 5,
+   "traits": [
+    "Heartsteel"
+   ],
+   "role": "Attack Marksman",
+   "unlock": "2-star Alune or Yone.",
+   "avp": 3.92,
+   "play": "1.6%",
+   "best": {
+    "items": [
+     "Guinsoo's Rageblade",
+     "Last Whisper",
+     "Red Buff"
+    ],
+    "games": 9200,
+    "avp": 3.36,
+    "top4": "74.0%",
+    "win": "17.4%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "games": 49000,
+     "avp": 3.85,
+     "top4": "63.0%",
+     "win": "13.7%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Kraken's Fury"
+     ],
+     "games": 45000,
+     "avp": 3.93,
+     "top4": "61.6%",
+     "win": "12.8%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Last Whisper"
+     ],
+     "games": 25000,
+     "avp": 4.1,
+     "top4": "58.5%",
+     "win": "10.7%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 23000,
+     "avp": 3.78,
+     "top4": "64.9%",
+     "win": "13.2%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Infinity Edge"
+     ],
+     "games": 21000,
+     "avp": 3.75,
+     "top4": "65.5%",
+     "win": "13.9%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Guinsoo's Rageblade",
+      "Kraken's Fury"
+     ],
+     "games": 14000,
+     "avp": 3.67,
+     "top4": "67.1%",
+     "win": "14.7%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "dr-mundo",
+   "name": "Dr. Mundo",
+   "cost": 5,
+   "traits": [
+    "Record Mogul",
+    "Manager"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 3.94,
+   "play": "0.4%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Warmog's Armor"
+    ],
+    "games": 29000,
+    "avp": 3.22,
+    "top4": "72.4%",
+    "win": "29.7%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 140000,
+     "avp": 3.4,
+     "top4": "69.0%",
+     "win": "28.2%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 90000,
+     "avp": 3.57,
+     "top4": "65.3%",
+     "win": "27.5%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 60000,
+     "avp": 3.6,
+     "top4": "64.8%",
+     "win": "26.9%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 42000,
+     "avp": 3.52,
+     "top4": "66.8%",
+     "win": "26.6%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 35000,
+     "avp": 3.4,
+     "top4": "69.2%",
+     "win": "27.0%"
+    },
+    {
+     "items": [
+      "Dragon's Claw",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 31000,
+     "avp": 3.42,
+     "top4": "69.1%",
+     "win": "27.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "gwen",
+   "name": "Gwen",
+   "cost": 5,
+   "traits": [
+    "Ionic Spark",
+    "Melodic Heart"
+   ],
+   "role": "Magic Fighter",
+   "unlock": "Ionic Spark fans cheer 250 times.",
+   "avp": 4.07,
+   "play": "1.2%",
+   "best": {
+    "items": [
+     "Hand of Justice",
+     "Ionic Spark",
+     "Jeweled Gauntlet"
+    ],
+    "games": 9700,
+    "avp": 3.61,
+    "top4": "68.3%",
+    "win": "15.9%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Hand of Justice",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 26000,
+     "avp": 3.62,
+     "top4": "67.4%",
+     "win": "16.6%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Jeweled Gauntlet"
+     ],
+     "games": 24000,
+     "avp": 3.73,
+     "top4": "65.2%",
+     "win": "15.7%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Jeweled Gauntlet"
+     ],
+     "games": 12000,
+     "avp": 3.81,
+     "top4": "64.5%",
+     "win": "13.6%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Rabadon's Deathcap",
+      "Void Staff"
+     ],
+     "games": 10000,
+     "avp": 3.68,
+     "top4": "65.6%",
+     "win": "17.8%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Jeweled Gauntlet",
+      "Titan's Resolve"
+     ],
+     "games": 10000,
+     "avp": 3.71,
+     "top4": "66.5%",
+     "win": "14.4%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Ionic Spark",
+      "Jeweled Gauntlet"
+     ],
+     "games": 9700,
+     "avp": 3.61,
+     "top4": "68.3%",
+     "win": "15.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "janna",
+   "name": "Janna",
+   "cost": 5,
+   "traits": [
+    "Windblessed",
+    "Gu Feng",
+    "Prodigy"
+   ],
+   "role": "Magic Caster",
+   "unlock": "Earn 25 interest while fielding Xayah.",
+   "avp": 4.14,
+   "play": "2.5%",
+   "best": {
+    "items": [
+     "Morellonomicon",
+     "Spear of Shojin",
+     "Void Staff"
+    ],
+    "games": 8100,
+    "avp": 3.43,
+    "top4": "68.7%",
+    "win": "27.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Morellonomicon",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 8100,
+     "avp": 3.43,
+     "top4": "68.7%",
+     "win": "27.1%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Morellonomicon",
+      "Spear of Shojin"
+     ],
+     "games": 5100,
+     "avp": 3.63,
+     "top4": "64.7%",
+     "win": "25.2%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "lee-sin",
+   "name": "Lee Sin",
+   "cost": 5,
+   "traits": [
+    "Gu Feng"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "Deal 40 player damage while fielding Xayah.",
+   "avp": 3.59,
+   "play": "2.5%",
+   "best": {
+    "items": [
+     "Edge of Night",
+     "Scroll of the Beast",
+     "Sterak's Gage"
+    ],
+    "games": 12000,
+    "avp": 2.86,
+    "top4": "77.6%",
+    "win": "38.5%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Scroll of the Beast",
+      "Titan's Resolve"
+     ],
+     "games": 13000,
+     "avp": 3.2,
+     "top4": "72.1%",
+     "win": "32.3%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Scroll of the Beast",
+      "Sterak's Gage"
+     ],
+     "games": 12000,
+     "avp": 2.86,
+     "top4": "77.6%",
+     "win": "38.5%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Scroll of the Beast",
+      "Sterak's Gage"
+     ],
+     "games": 11000,
+     "avp": 3.01,
+     "top4": "75.2%",
+     "win": "35.8%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Scroll of the Beast"
+     ],
+     "games": 9300,
+     "avp": 2.91,
+     "top4": "76.8%",
+     "win": "37.5%"
+    },
+    {
+     "items": [
+      "Scroll of the Beast",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 7100,
+     "avp": 3.08,
+     "top4": "74.3%",
+     "win": "34.1%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Scroll of the Beast"
+     ],
+     "games": 5900,
+     "avp": 3.26,
+     "top4": "71.4%",
+     "win": "30.4%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "miss-fortune",
+   "name": "Miss Fortune",
+   "cost": 5,
+   "traits": [
+    "8-Bit",
+    "Hitmaker"
+   ],
+   "role": "Attack Caster",
+   "unlock": "",
+   "avp": 3.94,
+   "play": "3.7%",
+   "best": {
+    "items": [
+     "Infinity Edge",
+     "Red Buff",
+     "Spear of Shojin"
+    ],
+    "games": 13000,
+    "avp": 3.67,
+    "top4": "64.3%",
+    "win": "23.6%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ],
+     "games": 32000,
+     "avp": 4.46,
+     "top4": "49.0%",
+     "win": "19.5%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 14000,
+     "avp": 3.85,
+     "top4": "61.0%",
+     "win": "21.4%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 13000,
+     "avp": 3.93,
+     "top4": "59.8%",
+     "win": "21.4%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 13000,
+     "avp": 4.42,
+     "top4": "50.1%",
+     "win": "15.7%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Red Buff",
+      "Spear of Shojin"
+     ],
+     "games": 13000,
+     "avp": 3.67,
+     "top4": "64.3%",
+     "win": "23.6%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 12000,
+     "avp": 3.94,
+     "top4": "59.3%",
+     "win": "20.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "mordekaiser",
+   "name": "Mordekaiser",
+   "cost": 5,
+   "traits": [
+    "Pentakill"
+   ],
+   "role": "Magic Fighter",
+   "unlock": "9 unique star levels of Pentakill.",
+   "avp": 3.94,
+   "play": "0.6%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Edge of Night",
+     "Guinsoo's Rageblade"
+    ],
+    "games": 102000,
+    "avp": 3.47,
+    "top4": "70.4%",
+    "win": "18.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Guinsoo's Rageblade"
+     ],
+     "games": 102000,
+     "avp": 3.47,
+     "top4": "70.4%",
+     "win": "18.3%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Guinsoo's Rageblade",
+      "Titan's Resolve"
+     ],
+     "games": 17000,
+     "avp": 3.55,
+     "top4": "69.0%",
+     "win": "16.9%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Guinsoo's Rageblade",
+      "Hand of Justice"
+     ],
+     "games": 15000,
+     "avp": 3.73,
+     "top4": "65.8%",
+     "win": "14.2%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Titan's Resolve"
+     ],
+     "games": 12000,
+     "avp": 3.84,
+     "top4": "64.6%",
+     "win": "10.3%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Hand of Justice"
+     ],
+     "games": 10000,
+     "avp": 3.81,
+     "top4": "65.1%",
+     "win": "10.9%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Jeweled Gauntlet"
+     ],
+     "games": 9600,
+     "avp": 3.62,
+     "top4": "69.0%",
+     "win": "13.0%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "nidalee",
+   "name": "Nidalee",
+   "cost": 5,
+   "traits": [
+    "Mariachi",
+    "Choreographer"
+   ],
+   "role": "Magic Fighter",
+   "unlock": "",
+   "avp": 3.25,
+   "play": "0.3%",
+   "best": {
+    "items": [
+     "Hextech Gunblade",
+     "Rabadon's Deathcap",
+     "Thief's Gloves"
+    ],
+    "games": 2900,
+    "avp": 2.62,
+    "top4": "83.5%",
+    "win": "39.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 4900,
+     "avp": 3.2,
+     "top4": "74.0%",
+     "win": "26.2%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 4800,
+     "avp": 3.2,
+     "top4": "75.2%",
+     "win": "26.3%"
+    },
+    {
+     "items": [
+      "Hand of Justice",
+      "Jeweled Gauntlet",
+      "Spear of Shojin"
+     ],
+     "games": 3000,
+     "avp": 3.24,
+     "top4": "73.4%",
+     "win": "26.6%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Kraken's Fury",
+      "Thief's Gloves"
+     ],
+     "games": 2900,
+     "avp": 2.96,
+     "top4": "80.0%",
+     "win": "28.9%"
+    },
+    {
+     "items": [
+      "Hextech Gunblade",
+      "Rabadon's Deathcap",
+      "Thief's Gloves"
+     ],
+     "games": 2900,
+     "avp": 2.62,
+     "top4": "83.5%",
+     "win": "39.3%"
+    },
+    {
+     "items": [
+      "Adaptive Helm",
+      "Striker's Flail",
+      "Thief's Gloves"
+     ],
+     "games": 2800,
+     "avp": 2.84,
+     "top4": "81.1%",
+     "win": "32.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "nunu-and-willump",
+   "name": "Nunu & Willump",
+   "cost": 5,
+   "traits": [
+    "Disco",
+    "Frontman"
+   ],
+   "role": "Magic Specialist",
+   "unlock": "",
+   "avp": 3.86,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Adaptive Helm",
+     "Ionic Spark",
+     "Morellonomicon"
+    ],
+    "games": 16000,
+    "avp": 3.29,
+    "top4": "70.5%",
+    "win": "30.9%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Adaptive Helm",
+      "Ionic Spark",
+      "Morellonomicon"
+     ],
+     "games": 16000,
+     "avp": 3.29,
+     "top4": "70.5%",
+     "win": "30.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "pyke",
+   "name": "Pyke",
+   "cost": 5,
+   "traits": [
+    "Rock",
+    "Renegade"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "Have 85 or more gold at the end of combat.",
+   "avp": 3.93,
+   "play": "6.0%",
+   "best": {
+    "items": [
+     "Edge of Night",
+     "Hand of Justice",
+     "Sterak's Gage"
+    ],
+    "games": 32000,
+    "avp": 3.34,
+    "top4": "73.6%",
+    "win": "18.6%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Infinity Edge"
+     ],
+     "games": 41000,
+     "avp": 3.5,
+     "top4": "70.5%",
+     "win": "16.5%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Sterak's Gage"
+     ],
+     "games": 32000,
+     "avp": 3.43,
+     "top4": "72.2%",
+     "win": "17.6%"
+    },
+    {
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Sterak's Gage"
+     ],
+     "games": 32000,
+     "avp": 3.34,
+     "top4": "73.6%",
+     "win": "18.6%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Infinity Edge"
+     ],
+     "games": 25000,
+     "avp": 3.52,
+     "top4": "71.0%",
+     "win": "14.7%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Hand of Justice"
+     ],
+     "games": 25000,
+     "avp": 3.45,
+     "top4": "71.9%",
+     "win": "16.9%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 21000,
+     "avp": 3.49,
+     "top4": "70.8%",
+     "win": "16.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "rell",
+   "name": "Rell",
+   "cost": 5,
+   "traits": [
+    "R&B",
+    "Beat Master"
+   ],
+   "role": "Magic Tank",
+   "unlock": "",
+   "avp": 3.85,
+   "play": "0.4%",
+   "best": {
+    "items": [
+     "Gargoyle Stoneplate",
+     "Sunfire Cape",
+     "Warmog's Armor"
+    ],
+    "games": 15000,
+    "avp": 3.63,
+    "top4": "66.3%",
+    "win": "20.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "games": 43000,
+     "avp": 3.78,
+     "top4": "63.3%",
+     "win": "18.3%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 30000,
+     "avp": 3.8,
+     "top4": "61.6%",
+     "win": "22.1%"
+    },
+    {
+     "items": [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ],
+     "games": 24000,
+     "avp": 3.73,
+     "top4": "63.3%",
+     "win": "21.8%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "games": 19000,
+     "avp": 3.75,
+     "top4": "63.4%",
+     "win": "20.8%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "games": 15000,
+     "avp": 3.63,
+     "top4": "66.3%",
+     "win": "20.3%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Protector's Vow",
+      "Warmog's Armor"
+     ],
+     "games": 14000,
+     "avp": 3.69,
+     "top4": "65.0%",
+     "win": "19.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "taliyah",
+   "name": "Taliyah",
+   "cost": 5,
+   "traits": [
+    "Beach Pop",
+    "Encore"
+   ],
+   "role": "Magic Caster",
+   "unlock": "A champion of each cost starts in a Beach Pop hex.",
+   "avp": 3.79,
+   "play": "2.6%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap"
+    ],
+    "games": 23000,
+    "avp": 3.42,
+    "top4": "72.2%",
+    "win": "17.0%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 106000,
+     "avp": 3.57,
+     "top4": "68.3%",
+     "win": "18.5%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 23000,
+     "avp": 3.42,
+     "top4": "72.2%",
+     "win": "17.0%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 18000,
+     "avp": 3.91,
+     "top4": "62.1%",
+     "win": "14.0%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Jeweled Gauntlet",
+      "Spear of Shojin"
+     ],
+     "games": 17000,
+     "avp": 3.53,
+     "top4": "69.5%",
+     "win": "18.0%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 17000,
+     "avp": 3.64,
+     "top4": "67.4%",
+     "win": "16.3%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Nashor's Tooth",
+      "Spear of Shojin"
+     ],
+     "games": 14000,
+     "avp": 3.82,
+     "top4": "64.1%",
+     "win": "13.4%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "teemo",
+   "name": "Teemo",
+   "cost": 5,
+   "traits": [
+    "Hyperpop",
+    "Hype Man"
+   ],
+   "role": "Magic Caster",
+   "unlock": "Collect 900 Hyperpop Hype.",
+   "avp": 3.2,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Jeweled Gauntlet",
+     "Nashor's Tooth",
+     "Striker's Flail"
+    ],
+    "games": 14000,
+    "avp": 2.19,
+    "top4": "90.5%",
+    "win": "46.8%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 62000,
+     "avp": 2.34,
+     "top4": "88.1%",
+     "win": "43.6%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ],
+     "games": 25000,
+     "avp": 2.31,
+     "top4": "89.1%",
+     "win": "43.1%"
+    },
+    {
+     "items": [
+      "Morellonomicon",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 16000,
+     "avp": 2.78,
+     "top4": "82.1%",
+     "win": "32.6%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Void Staff"
+     ],
+     "games": 16000,
+     "avp": 2.77,
+     "top4": "82.1%",
+     "win": "33.1%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Nashor's Tooth",
+      "Spear of Shojin"
+     ],
+     "games": 14000,
+     "avp": 2.54,
+     "top4": "85.7%",
+     "win": "37.7%"
+    },
+    {
+     "items": [
+      "Jeweled Gauntlet",
+      "Nashor's Tooth",
+      "Striker's Flail"
+     ],
+     "games": 14000,
+     "avp": 2.19,
+     "top4": "90.5%",
+     "win": "46.8%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "twisted-fate",
+   "name": "Twisted Fate",
+   "cost": 5,
+   "traits": [
+    "Tango",
+    "Trickshot"
+   ],
+   "role": "Magic Marksman",
+   "unlock": "",
+   "avp": 3.57,
+   "play": "6.0%",
+   "best": {
+    "items": [
+     "Guinsoo's Rageblade",
+     "Hextech Gunblade",
+     "Jeweled Gauntlet"
+    ],
+    "games": 35000,
+    "avp": 3.07,
+    "top4": "77.9%",
+    "win": "24.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Hextech Gunblade",
+      "Jeweled Gauntlet"
+     ],
+     "games": 35000,
+     "avp": 3.07,
+     "top4": "77.9%",
+     "win": "24.3%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Void Staff"
+     ],
+     "games": 15000,
+     "avp": 3.2,
+     "top4": "74.3%",
+     "win": "25.7%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Hextech Gunblade",
+      "Void Staff"
+     ],
+     "games": 15000,
+     "avp": 3.14,
+     "top4": "76.1%",
+     "win": "26.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "vi",
+   "name": "Vi",
+   "cost": 5,
+   "traits": [
+    "EDM",
+    "Juggernaut"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "",
+   "avp": 3.92,
+   "play": "0.7%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Titan's Resolve"
+    ],
+    "games": 51000,
+    "avp": 3.52,
+    "top4": "66.5%",
+    "win": "26.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 51000,
+     "avp": 3.52,
+     "top4": "66.5%",
+     "win": "26.1%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "vladimir",
+   "name": "Vladimir",
+   "cost": 5,
+   "traits": [
+    "Classical",
+    "Arcanist"
+   ],
+   "role": "Magic Fighter",
+   "unlock": "Only 1 champion in the 2 front rows of the battlefield.",
+   "avp": 3.91,
+   "play": "8.0%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Morellonomicon",
+     "Slayer Emblem"
+    ],
+    "games": 31000,
+    "avp": 2.46,
+    "top4": "85.5%",
+    "win": "43.0%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Adaptive Helm",
+      "Blue Buff",
+      "Morellonomicon"
+     ],
+     "games": 81000,
+     "avp": 2.94,
+     "top4": "78.1%",
+     "win": "32.0%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Morellonomicon",
+      "Void Staff"
+     ],
+     "games": 50000,
+     "avp": 3.09,
+     "top4": "74.9%",
+     "win": "30.8%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Morellonomicon"
+     ],
+     "games": 41000,
+     "avp": 3.11,
+     "top4": "75.1%",
+     "win": "29.7%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Morellonomicon",
+      "Rabadon's Deathcap"
+     ],
+     "games": 32000,
+     "avp": 3.08,
+     "top4": "76.0%",
+     "win": "30.4%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Morellonomicon",
+      "Slayer Emblem"
+     ],
+     "games": 31000,
+     "avp": 2.46,
+     "top4": "85.5%",
+     "win": "43.0%"
+    },
+    {
+     "items": [
+      "Archangel's Staff",
+      "Blue Buff",
+      "Morellonomicon"
+     ],
+     "games": 17000,
+     "avp": 2.95,
+     "top4": "78.1%",
+     "win": "31.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "zeri",
+   "name": "Zeri",
+   "cost": 5,
+   "traits": [
+    "Goth",
+    "Swiftstriker"
+   ],
+   "role": "Attack Caster",
+   "unlock": "",
+   "avp": 4.07,
+   "play": "4.3%",
+   "best": {
+    "items": [
+     "Infinity Edge",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ],
+    "games": 73000,
+    "avp": 3.87,
+    "top4": "59.5%",
+    "win": "24.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ],
+     "games": 427000,
+     "avp": 4.1,
+     "top4": "54.9%",
+     "win": "22.3%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "games": 73000,
+     "avp": 3.87,
+     "top4": "59.5%",
+     "win": "24.3%"
+    },
+    {
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 56000,
+     "avp": 4.2,
+     "top4": "54.0%",
+     "win": "19.4%"
+    },
+    {
+     "items": [
+      "Deathblade",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 54000,
+     "avp": 4.02,
+     "top4": "57.4%",
+     "win": "20.6%"
+    },
+    {
+     "items": [
+      "Giant Slayer",
+      "Infinity Edge",
+      "Spear of Shojin"
+     ],
+     "games": 48000,
+     "avp": 4.05,
+     "top4": "56.4%",
+     "win": "21.1%"
+    },
+    {
+     "items": [
+      "Infinity Edge",
+      "Red Buff",
+      "Spear of Shojin"
+     ],
+     "games": 32000,
+     "avp": 4.02,
+     "top4": "56.9%",
+     "win": "23.5%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "baron-nashor",
+   "name": "Baron Nashor",
+   "cost": 7,
+   "traits": [
+    "One Monster Band"
+   ],
+   "role": "Attack Fighter",
+   "unlock": "Collect all 5 members of Baron's ensemble.",
+   "avp": 2.56,
+   "play": "0.1%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Titan's Resolve"
+    ],
+    "games": 2900,
+    "avp": 2.46,
+    "top4": "89.3%",
+    "win": "32.2%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 2900,
+     "avp": 2.46,
+     "top4": "89.3%",
+     "win": "32.2%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "rakan",
+   "name": "Rakan",
+   "cost": 7,
+   "traits": [
+    "Boy Band",
+    "Choreographer"
+   ],
+   "role": "Magic Assassin",
+   "unlock": "Win 4 combats in a row at Level 8+ or lose 3 combats in a row at Level 8+",
+   "avp": 2.04,
+   "play": "0.4%",
+   "best": {
+    "items": [
+     "Blue Buff",
+     "Edge of Night",
+     "Thief's Gloves"
+    ],
+    "games": 1400,
+    "avp": 1.86,
+    "top4": "96.9%",
+    "win": "48.3%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Hextech Gunblade",
+      "Rabadon's Deathcap",
+      "Thief's Gloves"
+     ],
+     "games": 2600,
+     "avp": 1.9,
+     "top4": "97.3%",
+     "win": "44.7%"
+    },
+    {
+     "items": [
+      "Protector's Vow",
+      "Striker's Flail",
+      "Thief's Gloves"
+     ],
+     "games": 2300,
+     "avp": 1.87,
+     "top4": "96.7%",
+     "win": "48.6%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Kraken's Fury",
+      "Thief's Gloves"
+     ],
+     "games": 2300,
+     "avp": 1.94,
+     "top4": "96.2%",
+     "win": "45.2%"
+    },
+    {
+     "items": [
+      "Adaptive Helm",
+      "Striker's Flail",
+      "Thief's Gloves"
+     ],
+     "games": 2300,
+     "avp": 1.9,
+     "top4": "96.7%",
+     "win": "45.7%"
+    },
+    {
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sunfire Cape",
+      "Thief's Gloves"
+     ],
+     "games": 2300,
+     "avp": 1.89,
+     "top4": "96.7%",
+     "win": "47.1%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hextech Gunblade",
+      "Thief's Gloves"
+     ],
+     "games": 1500,
+     "avp": 1.87,
+     "top4": "96.9%",
+     "win": "48.9%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "smeech",
+   "name": "Smeech",
+   "cost": 7,
+   "traits": [
+    "Jazz",
+    "Slayer"
+   ],
+   "role": "Attack Specialist",
+   "unlock": "Activate 9 or more non-unique traits.",
+   "avp": 2.72,
+   "play": "0.4%",
+   "best": {
+    "items": [
+     "Bloodthirster",
+     "Edge of Night",
+     "Sterak's Gage"
+    ],
+    "games": 19000,
+    "avp": 2.3,
+    "top4": "89.2%",
+    "win": "41.9%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Bloodthirster",
+      "Sterak's Gage",
+      "Titan's Resolve"
+     ],
+     "games": 61000,
+     "avp": 2.37,
+     "top4": "87.5%",
+     "win": "41.9%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Sterak's Gage"
+     ],
+     "games": 19000,
+     "avp": 2.3,
+     "top4": "89.2%",
+     "win": "41.9%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Titan's Resolve"
+     ],
+     "games": 17000,
+     "avp": 2.32,
+     "top4": "88.6%",
+     "win": "41.8%"
+    },
+    {
+     "items": [
+      "Bloodthirster",
+      "Hand of Justice",
+      "Titan's Resolve"
+     ],
+     "games": 14000,
+     "avp": 2.49,
+     "top4": "86.7%",
+     "win": "37.6%"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "slug": "sona",
+   "name": "Sona",
+   "cost": 7,
+   "traits": [
+    "Producer",
+    "Collab"
+   ],
+   "role": "Magic Specialist",
+   "unlock": "Collab champions are inspired 20 times during player combat.",
+   "avp": 2.64,
+   "play": "0.4%",
+   "best": {
+    "items": [
+     "Adaptive Helm",
+     "Archangel's Staff",
+     "Blue Buff"
+    ],
+    "games": 3800,
+    "avp": 2.21,
+    "top4": "86.2%",
+    "win": "58.1%"
+   },
+   "builds": [
+    {
+     "items": [
+      "Adaptive Helm",
+      "Blue Buff",
+      "Jeweled Gauntlet"
+     ],
+     "games": 17000,
+     "avp": 2.6,
+     "top4": "79.1%",
+     "win": "51.3%"
+    },
+    {
+     "items": [
+      "Adaptive Helm",
+      "Adaptive Helm",
+      "Archangel's Staff"
+     ],
+     "games": 6100,
+     "avp": 2.81,
+     "top4": "74.7%",
+     "win": "49.4%"
+    },
+    {
+     "items": [
+      "Adaptive Helm",
+      "Blue Buff",
+      "Rabadon's Deathcap"
+     ],
+     "games": 4800,
+     "avp": 2.31,
+     "top4": "84.1%",
+     "win": "56.4%"
+    },
+    {
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "games": 4500,
+     "avp": 2.39,
+     "top4": "84.0%",
+     "win": "51.6%"
+    },
+    {
+     "items": [
+      "Adaptive Helm",
+      "Adaptive Helm",
+      "Jeweled Gauntlet"
+     ],
+     "games": 4000,
+     "avp": 2.78,
+     "top4": "76.6%",
+     "win": "45.8%"
+    },
+    {
+     "items": [
+      "Adaptive Helm",
+      "Archangel's Staff",
+      "Blue Buff"
+     ],
+     "games": 3800,
+     "avp": 2.21,
+     "top4": "86.2%",
+     "win": "58.1%"
+    }
+   ],
+   "stale": false
+  }
+ ],
+ "comps": [
+  {
+   "id": "r-b-sona",
+   "tier": "S",
+   "name": "R&B Sona",
+   "tags": [
+    "High-roll"
+   ],
+   "avp": 2.86,
+   "top4": "74.3%",
+   "win": "46.9%",
+   "play": "0.4%",
+   "traits": [
+    {
+     "name": "R&B",
+     "count": 2
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Jazz",
+     "count": 2
+    },
+    {
+     "name": "Manager",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    },
+    {
+     "name": "Beat Master",
+     "count": 1
+    },
+    {
+     "name": "Boy Band",
+     "count": 1
+    },
+    {
+     "name": "Producer",
+     "count": 1
+    },
+    {
+     "name": "Record Mogul",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Sona",
+     "cost": 5,
+     "items": [
+      "Adaptive Helm",
+      "Blue Buff",
+      "Jeweled Gauntlet"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Smeech",
+     "cost": 5,
+     "items": [
+      "Sterak's Gage",
+      "Bloodthirster",
+      "Titan's Resolve"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Dr. Mundo",
+     "cost": 5,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Mel",
+     "cost": 4,
+     "items": [
+      "Void Staff",
+      "Morellonomicon",
+      "Spear of Shojin"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Rakan",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Rell",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Galio",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Swain",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024123fb40042a42c42241941144842dTFTSet19"
+  },
+  {
+   "id": "vertical-hyperpop-teemo",
+   "tier": "S",
+   "name": "Vertical Hyperpop (Teemo)",
+   "tags": [
+    "High-roll"
+   ],
+   "avp": 3.23,
+   "top4": "72.8%",
+   "win": "26.2%",
+   "play": "0.7%",
+   "traits": [
+    {
+     "name": "Hyperpop",
+     "count": 5
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "R&B",
+     "count": 1
+    },
+    {
+     "name": "Beat Master",
+     "count": 1
+    },
+    {
+     "name": "Disco",
+     "count": 1
+    },
+    {
+     "name": "Hype Man",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Kobuko",
+     "cost": 1,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Teemo",
+     "cost": 5,
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Guinsoo's Rageblade"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Tristana",
+     "cost": 2,
+     "items": [
+      "Infinity Edge",
+      "Deathblade",
+      "Guinsoo's Rageblade"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Ziggs",
+     "cost": 1,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Nunu & Willump",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Rell",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Shyvana",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lulu",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0241044441643443142942241e000000TFTSet19"
+  },
+  {
+   "id": "ziggs-reroll",
+   "tier": "S",
+   "name": "Ziggs Reroll",
+   "tags": [
+    "Reroll",
+    "High-roll"
+   ],
+   "avp": 3.54,
+   "top4": "66.7%",
+   "win": "24.0%",
+   "play": "5.1%",
+   "traits": [
+    {
+     "name": "Hyperpop",
+     "count": 5
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "Choreographer",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Hype Man",
+     "count": 1
+    },
+    {
+     "name": "Indie",
+     "count": 1
+    },
+    {
+     "name": "Synthwave",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Ziggs",
+     "cost": 1,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Kobuko",
+     "cost": 1,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Seraphine",
+     "cost": 2,
+     "items": [
+      "Spear of Shojin",
+      "Void Staff",
+      "Morellonomicon"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Teemo",
+     "cost": 5,
+     "items": [
+      "Spear of Shojin",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Garen",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Swain",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lulu",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Tristana",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0241044441643442d431427401000000TFTSet19"
+  },
+  {
+   "id": "renata-glasc-reroll",
+   "tier": "S",
+   "name": "Renata Glasc Reroll",
+   "tags": [
+    "Reroll"
+   ],
+   "avp": 3.66,
+   "top4": "66.9%",
+   "win": "16.1%",
+   "play": "1.0%",
+   "traits": [
+    {
+     "name": "Bodyguard",
+     "count": 6
+    },
+    {
+     "name": "K/DA",
+     "count": 3
+    },
+    {
+     "name": "Choreographer",
+     "count": 2
+    },
+    {
+     "name": "Classical",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    },
+    {
+     "name": "Synthwave",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Renata Glasc",
+     "cost": 2,
+     "items": [
+      "Archangel's Staff",
+      "Hextech Gunblade",
+      "Blue Buff"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Jax",
+     "cost": 2,
+     "items": [
+      "Titan's Resolve",
+      "Bloodthirster",
+      "Spear of Shojin"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Nasus",
+     "cost": 2,
+     "items": [
+      "Sunfire Cape",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [
+      "Warmog's Armor",
+      "Gargoyle Stoneplate",
+      "Sunfire Cape"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Garen",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Tibbers",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lillia",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "02407411413412423433401000000000TFTSet19"
+  },
+  {
+   "id": "neeko-reroll",
+   "tier": "S",
+   "name": "Neeko Reroll",
+   "tags": [
+    "Reroll",
+    "High-roll"
+   ],
+   "avp": 3.75,
+   "top4": "63.1%",
+   "win": "20.6%",
+   "play": "3.6%",
+   "traits": [
+    {
+     "name": "K/DA",
+     "count": 13
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    },
+    {
+     "name": "Prodigy",
+     "count": 2
+    },
+    {
+     "name": "Indie",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Neeko",
+     "cost": 1,
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Seraphine",
+     "cost": 2,
+     "items": [
+      "Void Staff",
+      "Morellonomicon",
+      "Spear of Shojin"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Gragas",
+     "cost": 2,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Crownguard"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Akali",
+     "cost": 5,
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Red Buff"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Ekko",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Evelynn",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lillia",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0240341341c3fe4123ec4273fc000000TFTSet19"
+  },
+  {
+   "id": "evelynn-reroll",
+   "tier": "S",
+   "name": "Evelynn Reroll",
+   "tags": [
+    "Reroll",
+    "High-roll"
+   ],
+   "avp": 3.76,
+   "top4": "63.2%",
+   "win": "20.1%",
+   "play": "0.9%",
+   "traits": [
+    {
+     "name": "K/DA",
+     "count": 15
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Indie",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Evelynn",
+     "cost": 3,
+     "items": [
+      "Jeweled Gauntlet",
+      "Hand of Justice",
+      "Spear of Shojin"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Seraphine",
+     "cost": 2,
+     "items": [
+      "Void Staff",
+      "Morellonomicon",
+      "Spear of Shojin"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Gragas",
+     "cost": 2,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Kai'Sa",
+     "cost": 3,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Infinity Edge"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Akali",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lillia",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Neeko",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0240341341c3fe4123ec42740a000000TFTSet19"
+  },
+  {
+   "id": "renekton-reroll",
+   "tier": "S",
+   "name": "Renekton Reroll",
+   "tags": [
+    "Reroll",
+    "Consistent"
+   ],
+   "avp": 3.76,
+   "top4": "66.0%",
+   "win": "11.0%",
+   "play": "0.7%",
+   "traits": [
+    {
+     "name": "Swiftstriker",
+     "count": 3
+    },
+    {
+     "name": "Beach Pop",
+     "count": 3
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "EDM",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Jazz",
+     "count": 2
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Renekton",
+     "cost": 2,
+     "items": [
+      "Infinity Edge",
+      "Sterak's Gage",
+      "Hand of Justice"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Ashe",
+     "cost": 2,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Last Whisper",
+      "Red Buff"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Zac",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Crownguard",
+      "Warmog's Armor"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Jax",
+     "cost": 2,
+     "items": [
+      "Bloodthirster",
+      "Spear of Shojin",
+      "Titan's Resolve"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Vi",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Bard",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Galio",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024243f24074004113f4442438000000TFTSet19"
+  },
+  {
+   "id": "ashe-reroll",
+   "tier": "S",
+   "name": "Ashe Reroll",
+   "tags": [
+    "Reroll",
+    "Consistent"
+   ],
+   "avp": 3.78,
+   "top4": "65.9%",
+   "win": "11.1%",
+   "play": "1.0%",
+   "traits": [
+    {
+     "name": "Juggernaut",
+     "count": 4
+    },
+    {
+     "name": "Beach Pop",
+     "count": 3
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "Choreographer",
+     "count": 2
+    },
+    {
+     "name": "Hyperpop",
+     "count": 2
+    },
+    {
+     "name": "Swiftstriker",
+     "count": 2
+    }
+   ],
+   "units": [
+    {
+     "name": "Ashe",
+     "cost": 2,
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Deathblade"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Annie",
+     "cost": 2,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Crownguard",
+      "Warmog's Armor"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Lulu",
+     "cost": 2,
+     "items": [
+      "Spear of Shojin",
+      "Archangel's Staff",
+      "Blue Buff"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Syndra",
+     "cost": 3,
+     "items": [
+      "Jeweled Gauntlet"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Yorick",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Zac",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Taric",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Ziggs",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "023f23f043044441642e44243f000000TFTSet19"
+  },
+  {
+   "id": "vertical-beach-pop-taliyah",
+   "tier": "S",
+   "name": "Vertical Beach Pop (Taliyah)",
+   "tags": [
+    "Consistent"
+   ],
+   "avp": 3.79,
+   "top4": "64.7%",
+   "win": "14.4%",
+   "play": "2.6%",
+   "traits": [
+    {
+     "name": "Beach Pop",
+     "count": 7
+    },
+    {
+     "name": "Encore",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Illbeats",
+     "count": 2
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    }
+   ],
+   "units": [
+    {
+     "name": "Taliyah",
+     "cost": 5,
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Rabadon's Deathcap"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Zac",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Graves",
+     "cost": 4,
+     "items": [
+      "Sterak's Gage",
+      "Hand of Justice",
+      "Bloodthirster"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Yuumi",
+     "cost": 4,
+     "items": [
+      "Void Staff",
+      "Morellonomicon",
+      "Red Buff"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Syndra",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Illaoi",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Renekton",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Taric",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Zoe",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0244243042442f42e441405445000000TFTSet19"
+  },
+  {
+   "id": "classical-jhin",
+   "tier": "A",
+   "name": "Classical Jhin",
+   "tags": [
+    "High-roll"
+   ],
+   "avp": 3.83,
+   "top4": "61.8%",
+   "win": "20.9%",
+   "play": "8.0%",
+   "traits": [
+    {
+     "name": "Classical",
+     "count": 4
+    },
+    {
+     "name": "Jazz",
+     "count": 3
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Encore",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    },
+    {
+     "name": "R&B",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Jhin",
+     "cost": 4,
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Deathblade"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Thresh",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Crownguard"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Mel",
+     "cost": 4,
+     "items": [
+      "Morellonomicon",
+      "Void Staff",
+      "Spear of Shojin"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [
+      "Gargoyle Stoneplate"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Smeech",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Vladimir",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Galio",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lucian",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Nasus",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0240840043241543a41141942a000000TFTSet19"
+  },
+  {
+   "id": "qiyana-reroll",
+   "tier": "A",
+   "name": "Qiyana Reroll",
+   "tags": [
+    "Reroll"
+   ],
+   "avp": 3.85,
+   "top4": "62.7%",
+   "win": "15.3%",
+   "play": "1.2%",
+   "traits": [
+    {
+     "name": "K/DA",
+     "count": 5
+    },
+    {
+     "name": "Renegade",
+     "count": 4
+    },
+    {
+     "name": "True Damage",
+     "count": 3
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Qiyana",
+     "cost": 2,
+     "items": [
+      "Hand of Justice",
+      "Edge of Night",
+      "Deathblade"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Evelynn",
+     "cost": 3,
+     "items": [
+      "Rabadon's Deathcap",
+      "Jeweled Gauntlet",
+      "Hand of Justice"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Gragas",
+     "cost": 2,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Evenshroud"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Graves",
+     "cost": 4,
+     "items": [
+      "Last Whisper",
+      "Sterak's Gage",
+      "Hand of Justice"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Aurora",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Ekko",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Kennen",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024213fe3fc40340f4113f3000000000TFTSet19"
+  },
+  {
+   "id": "choreographer-ahri",
+   "tier": "A",
+   "name": "Choreographer Ahri",
+   "tags": [],
+   "avp": 3.87,
+   "top4": "62.6%",
+   "win": "17.5%",
+   "play": "5.0%",
+   "traits": [
+    {
+     "name": "Choreographer",
+     "count": 3
+    },
+    {
+     "name": "Heartsteel",
+     "count": 3
+    },
+    {
+     "name": "Manager",
+     "count": 3
+    },
+    {
+     "name": "K/DA",
+     "count": 3
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Prodigy",
+     "count": 2
+    },
+    {
+     "name": "Slayer",
+     "count": 2
+    },
+    {
+     "name": "Composer",
+     "count": 1
+    },
+    {
+     "name": "Record Mogul",
+     "count": 1
+    },
+    {
+     "name": "Synthwave",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Ahri",
+     "cost": 4,
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Rabadon's Deathcap"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Garen",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sterak's Gage",
+      "Warmog's Armor"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Alune",
+     "cost": 4,
+     "items": [
+      "Morellonomicon",
+      "Void Staff",
+      "Spear of Shojin"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Dr. Mundo",
+     "cost": 5,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Crownguard"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Yone",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Malzahar",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Viego",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "023e94014124113ee41843e4393fb000TFTSet19"
+  },
+  {
+   "id": "viego-reroll",
+   "tier": "A",
+   "name": "Viego Reroll",
+   "tags": [
+    "Reroll"
+   ],
+   "avp": 3.87,
+   "top4": "61.8%",
+   "win": "16.0%",
+   "play": "1.9%",
+   "traits": [
+    {
+     "name": "Slayer",
+     "count": 6
+    },
+    {
+     "name": "Choreographer",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    },
+    {
+     "name": "Emo",
+     "count": 1
+    },
+    {
+     "name": "Synthwave",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Viego",
+     "cost": 3,
+     "items": [
+      "Infinity Edge",
+      "Hand of Justice",
+      "Edge of Night"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Amumu",
+     "cost": 3,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Briar",
+     "cost": 3,
+     "items": [
+      "Titan's Resolve",
+      "Bloodthirster",
+      "Sterak's Gage"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Yone",
+     "cost": 4,
+     "items": [
+      "Titan's Resolve",
+      "Last Whisper",
+      "Bloodthirster"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Garen",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Yasuo",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Camille",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Kayn",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024393f743d3ef40e43e3f8401000000TFTSet19"
+  },
+  {
+   "id": "juggernaut-vayne",
+   "tier": "A",
+   "name": "Juggernaut Vayne",
+   "tags": [
+    "Consistent"
+   ],
+   "avp": 3.96,
+   "top4": "61.5%",
+   "win": "13.9%",
+   "play": "6.0%",
+   "traits": [
+    {
+     "name": "Juggernaut",
+     "count": 4
+    },
+    {
+     "name": "Trickshot",
+     "count": 3
+    },
+    {
+     "name": "Beach Pop",
+     "count": 3
+    },
+    {
+     "name": "Pentakill",
+     "count": 3
+    },
+    {
+     "name": "Rock",
+     "count": 3
+    },
+    {
+     "name": "Renegade",
+     "count": 2
+    },
+    {
+     "name": "Tango",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Vayne",
+     "cost": 4,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Infinity Edge"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Zac",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Graves",
+     "cost": 4,
+     "items": [
+      "Hand of Justice",
+      "Sterak's Gage",
+      "Striker's Flail"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Twisted Fate",
+     "cost": 5,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Hextech Gunblade",
+      "Jeweled Gauntlet"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Pyke",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Yorick",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Gnar",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Olaf",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Taric",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0244743f437442402420430435000000TFTSet19"
+  },
+  {
+   "id": "jax-reroll",
+   "tier": "A",
+   "name": "Jax Reroll",
+   "tags": [
+    "Reroll",
+    "High-roll"
+   ],
+   "avp": 3.97,
+   "top4": "58.7%",
+   "win": "18.5%",
+   "play": "0.8%",
+   "traits": [
+    {
+     "name": "Bodyguard",
+     "count": 6
+    },
+    {
+     "name": "K/DA",
+     "count": 3
+    },
+    {
+     "name": "EDM",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    },
+    {
+     "name": "Indie",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Jax",
+     "cost": 2,
+     "items": [
+      "Titan's Resolve",
+      "Bloodthirster",
+      "Spear of Shojin"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Nasus",
+     "cost": 2,
+     "items": [
+      "Warmog's Armor",
+      "Spirit Visage",
+      "Crownguard"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Kennen",
+     "cost": 1,
+     "items": [
+      "Jeweled Gauntlet",
+      "Hand of Justice"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Vi",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Seraphine",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lillia",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0240741141340f412438427000000000TFTSet19"
+  },
+  {
+   "id": "vertical-choreographer-viego",
+   "tier": "A",
+   "name": "Vertical Choreographer (Viego)",
+   "tags": [],
+   "avp": 3.99,
+   "top4": "60.2%",
+   "win": "16.1%",
+   "play": "0.3%",
+   "traits": [
+    {
+     "name": "Choreographer",
+     "count": 5
+    },
+    {
+     "name": "Slayer",
+     "count": 4
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    },
+    {
+     "name": "Synthwave",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Viego",
+     "cost": 3,
+     "items": [
+      "Infinity Edge",
+      "Hand of Justice",
+      "Edge of Night"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Briar",
+     "cost": 3,
+     "items": [
+      "Titan's Resolve",
+      "Bloodthirster",
+      "Sterak's Gage"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Garen",
+     "cost": 4,
+     "items": [
+      "Evenshroud",
+      "Sunfire Cape",
+      "Warmog's Armor"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Ahri",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Yasuo",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Yone",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Syndra",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Renata Glasc",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024394013e943e43d42342e3f7000000TFTSet19"
+  },
+  {
+   "id": "malzahar-reroll",
+   "tier": "A",
+   "name": "Malzahar Reroll",
+   "tags": [
+    "Reroll"
+   ],
+   "avp": 4.01,
+   "top4": "59.1%",
+   "win": "15.2%",
+   "play": "2.3%",
+   "traits": [
+    {
+     "name": "Prodigy",
+     "count": 5
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    },
+    {
+     "name": "Composer",
+     "count": 1
+    },
+    {
+     "name": "Emo",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Malzahar",
+     "cost": 3,
+     "items": [
+      "Jeweled Gauntlet",
+      "Striker's Flail",
+      "Hextech Gunblade"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Amumu",
+     "cost": 3,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Alune",
+     "cost": 4,
+     "items": [
+      "Void Staff",
+      "Morellonomicon",
+      "Spear of Shojin"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Ekko",
+     "cost": 3,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Crownguard"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Braum",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lux",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Neeko",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024183fc3ee3f641741c3ef000000000TFTSet19"
+  },
+  {
+   "id": "jazz-jinx",
+   "tier": "A",
+   "name": "Jazz Jinx",
+   "tags": [],
+   "avp": 4.02,
+   "top4": "59.4%",
+   "win": "14.6%",
+   "play": "4.4%",
+   "traits": [
+    {
+     "name": "Jazz",
+     "count": 3
+    },
+    {
+     "name": "Ionic Spark",
+     "count": 3
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "Encore",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Hitmaker",
+     "count": 2
+    },
+    {
+     "name": "Illbeats",
+     "count": 2
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    },
+    {
+     "name": "R&B",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Jinx",
+     "cost": 4,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Shyvana",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Mel",
+     "cost": 4,
+     "items": [
+      "Morellonomicon",
+      "Void Staff",
+      "Blue Buff"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Yuumi",
+     "cost": 4,
+     "items": [
+      "Jeweled Gauntlet",
+      "Blue Buff",
+      "Spear of Shojin"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Smeech",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Braum",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Galio",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Annie",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lucian",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024094294003f04153f644141942a000TFTSet19"
+  },
+  {
+   "id": "vertical-pentakill-mordekaiser",
+   "tier": "B",
+   "name": "Vertical Pentakill (Mordekaiser)",
+   "tags": [
+    "Consistent"
+   ],
+   "avp": 4.05,
+   "top4": "59.0%",
+   "win": "12.4%",
+   "play": "0.6%",
+   "traits": [
+    {
+     "name": "Pentakill",
+     "count": 5
+    },
+    {
+     "name": "Juggernaut",
+     "count": 4
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "EDM",
+     "count": 2
+    },
+    {
+     "name": "Swiftstriker",
+     "count": 2
+    }
+   ],
+   "units": [
+    {
+     "name": "Mordekaiser",
+     "cost": 5,
+     "items": [
+      "Bloodthirster",
+      "Guinsoo's Rageblade",
+      "Edge of Night"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Yorick",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Kayle",
+     "cost": 4,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Void Staff"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Karthus",
+     "cost": 2,
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Vi",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Annie",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Jax",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Olaf",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0240d43f44744943840b3f0407000000TFTSet19"
+  },
+  {
+   "id": "draven-reroll",
+   "tier": "B",
+   "name": "Draven Reroll",
+   "tags": [
+    "Reroll"
+   ],
+   "avp": 4.06,
+   "top4": "57.5%",
+   "win": "16.6%",
+   "play": "1.4%",
+   "traits": [
+    {
+     "name": "Illbeats",
+     "count": 4
+    },
+    {
+     "name": "Trickshot",
+     "count": 3
+    },
+    {
+     "name": "K/DA",
+     "count": 3
+    },
+    {
+     "name": "Rock",
+     "count": 3
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    }
+   ],
+   "units": [
+    {
+     "name": "Draven",
+     "cost": 3,
+     "items": [
+      "Infinity Edge",
+      "Blue Buff",
+      "Striker's Flail"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Braum",
+     "cost": 3,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Kai'Sa",
+     "cost": 3,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Last Whisper",
+      "Red Buff"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Vayne",
+     "cost": 4,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Infinity Edge"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Yuumi",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Swain",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Illaoi",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Olaf",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "023fa3f640a40543742d447441000000TFTSet19"
+  },
+  {
+   "id": "swiftstriker-kayle",
+   "tier": "B",
+   "name": "Swiftstriker Kayle",
+   "tags": [
+    "Consistent"
+   ],
+   "avp": 4.08,
+   "top4": "58.7%",
+   "win": "13.3%",
+   "play": "1.3%",
+   "traits": [
+    {
+     "name": "Jazz",
+     "count": 3
+    },
+    {
+     "name": "Swiftstriker",
+     "count": 3
+    },
+    {
+     "name": "Pentakill",
+     "count": 3
+    },
+    {
+     "name": "Rock",
+     "count": 3
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    },
+    {
+     "name": "R&B",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Kayle",
+     "cost": 4,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Striker's Flail"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Yorick",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Mel",
+     "cost": 4,
+     "items": [
+      "Void Staff",
+      "Spear of Shojin",
+      "Morellonomicon"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Locke",
+     "cost": 4,
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Jeweled Gauntlet"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Smeech",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Bard",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Galio",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Swain",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Olaf",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0242d40d44740043f3f441941442a000TFTSet19"
+  },
+  {
+   "id": "trickshot-draven",
+   "tier": "B",
+   "name": "Trickshot Draven",
+   "tags": [
+    "High-roll"
+   ],
+   "avp": 4.1,
+   "top4": "57.3%",
+   "win": "17.7%",
+   "play": "0.8%",
+   "traits": [
+    {
+     "name": "Illbeats",
+     "count": 4
+    },
+    {
+     "name": "Trickshot",
+     "count": 4
+    },
+    {
+     "name": "Tango",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Draven",
+     "cost": 3,
+     "items": [
+      "Infinity Edge",
+      "Last Whisper",
+      "Blue Buff"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Braum",
+     "cost": 3,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Crownguard"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Twisted Fate",
+     "cost": 5,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Rabadon's Deathcap"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Vayne",
+     "cost": 4,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Kraken's Fury"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Yuumi",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Illaoi",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Samira",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Gnar",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "023f63fa405437441425402435000000TFTSet19"
+  },
+  {
+   "id": "k-da-akali",
+   "tier": "B",
+   "name": "K/DA Akali",
+   "tags": [],
+   "avp": 4.11,
+   "top4": "56.7%",
+   "win": "14.1%",
+   "play": "0.9%",
+   "traits": [
+    {
+     "name": "K/DA",
+     "count": 10
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Manager",
+     "count": 2
+    },
+    {
+     "name": "Trickshot",
+     "count": 2
+    },
+    {
+     "name": "Record Mogul",
+     "count": 1
+    },
+    {
+     "name": "Tango",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Akali",
+     "cost": 5,
+     "items": [
+      "Hand of Justice",
+      "Edge of Night",
+      "Infinity Edge"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Kai'Sa",
+     "cost": 3,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Infinity Edge"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Evelynn",
+     "cost": 3,
+     "items": [
+      "Jeweled Gauntlet"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Dr. Mundo",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Twisted Fate",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Gragas",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Lillia",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0240a4123ec4134033fe3fb435000000TFTSet19"
+  },
+  {
+   "id": "vertical-heartsteel",
+   "tier": "B",
+   "name": "Vertical Heartsteel",
+   "tags": [
+    "Consistent"
+   ],
+   "avp": 4.12,
+   "top4": "57.9%",
+   "win": "11.1%",
+   "play": "1.6%",
+   "traits": [
+    {
+     "name": "Heartsteel",
+     "count": 7
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Manager",
+     "count": 2
+    },
+    {
+     "name": "Slayer",
+     "count": 2
+    }
+   ],
+   "units": [
+    {
+     "name": "Aphelios",
+     "cost": 5,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Alune",
+     "cost": 4,
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Blue Buff"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Yone",
+     "cost": 4,
+     "items": [
+      "Bloodthirster",
+      "Titan's Resolve",
+      "Hand of Justice"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Ezreal",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Kayn",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Sett",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024113ee42843e40e3ff3f1412000000TFTSet19"
+  },
+  {
+   "id": "rock-aurora",
+   "tier": "B",
+   "name": "Rock Aurora",
+   "tags": [
+    "Consistent"
+   ],
+   "avp": 4.12,
+   "top4": "58.3%",
+   "win": "13.0%",
+   "play": "0.9%",
+   "traits": [
+    {
+     "name": "Rock",
+     "count": 3
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Jazz",
+     "count": 2
+    },
+    {
+     "name": "Renegade",
+     "count": 2
+    },
+    {
+     "name": "Swiftstriker",
+     "count": 2
+    },
+    {
+     "name": "R&B",
+     "count": 1
+    },
+    {
+     "name": "Country",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Aurora",
+     "cost": 4,
+     "items": [
+      "Spear of Shojin",
+      "Jeweled Gauntlet",
+      "Void Staff"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Alistar",
+     "cost": 4,
+     "items": [
+      "Protector's Vow",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Locke",
+     "cost": 4,
+     "items": [
+      "Jeweled Gauntlet",
+      "Edge of Night",
+      "Hand of Justice"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Mel",
+     "cost": 4,
+     "items": [
+      "Void Staff",
+      "Morellonomicon",
+      "Spear of Shojin"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Pyke",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Bard",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Galio",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Swain",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0242d4004143f33f44193ed420000000TFTSet19"
+  },
+  {
+   "id": "annie-reroll",
+   "tier": "B",
+   "name": "Annie Reroll",
+   "tags": [
+    "Reroll",
+    "Consistent"
+   ],
+   "avp": 4.15,
+   "top4": "57.9%",
+   "win": "9.0%",
+   "play": "1.2%",
+   "traits": [
+    {
+     "name": "Ionic Spark",
+     "count": 5
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    },
+    {
+     "name": "Melodic Heart",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Annie",
+     "cost": 2,
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Gwen",
+     "cost": 5,
+     "items": [
+      "Void Staff",
+      "Jeweled Gauntlet",
+      "Morellonomicon"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Tibbers",
+     "cost": 3,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Lux",
+     "cost": 2,
+     "items": [
+      "Jeweled Gauntlet",
+      "Void Staff",
+      "Spear of Shojin"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Shyvana",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Elise",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024333f04044114294173fd000000000TFTSet19"
+  },
+  {
+   "id": "vertical-pentakill-kayle",
+   "tier": "B",
+   "name": "Vertical Pentakill (Kayle)",
+   "tags": [
+    "Consistent"
+   ],
+   "avp": 4.18,
+   "top4": "57.0%",
+   "win": "10.6%",
+   "play": "3.0%",
+   "traits": [
+    {
+     "name": "Pentakill",
+     "count": 7
+    },
+    {
+     "name": "Rock",
+     "count": 3
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    },
+    {
+     "name": "Swiftstriker",
+     "count": 2
+    }
+   ],
+   "units": [
+    {
+     "name": "Kayle",
+     "cost": 4,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Jeweled Gauntlet",
+      "Void Staff"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Mordekaiser",
+     "cost": 5,
+     "items": [
+      "Bloodthirster",
+      "Edge of Night",
+      "Guinsoo's Rageblade"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Yorick",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Spirit Visage"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Karthus",
+     "cost": 2,
+     "items": [
+      "Blue Buff",
+      "Jeweled Gauntlet"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Locke",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Swain",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Viego",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Gnar",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Olaf",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0244740d43f44943940b40241442d000TFTSet19"
+  },
+  {
+   "id": "arcanist-ahri",
+   "tier": "B",
+   "name": "Arcanist Ahri",
+   "tags": [],
+   "avp": 4.21,
+   "top4": "54.6%",
+   "win": "16.3%",
+   "play": "2.2%",
+   "traits": [
+    {
+     "name": "Choreographer",
+     "count": 3
+    },
+    {
+     "name": "K/DA",
+     "count": 3
+    },
+    {
+     "name": "Arcanist",
+     "count": 2
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Jazz",
+     "count": 2
+    },
+    {
+     "name": "Slayer",
+     "count": 2
+    },
+    {
+     "name": "Heartsteel",
+     "count": 1
+    },
+    {
+     "name": "R&B",
+     "count": 1
+    },
+    {
+     "name": "Synthwave",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Ahri",
+     "cost": 4,
+     "items": [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Mel",
+     "cost": 4,
+     "items": [
+      "Void Staff",
+      "Morellonomicon",
+      "Spear of Shojin"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Garen",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Sterak's Gage",
+      "Warmog's Armor"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Warmog's Armor",
+      "Crownguard"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Smeech",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Galio",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "K'Sante",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Swain",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Viego",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0241241942d4114014003e942a439000TFTSet19"
+  },
+  {
+   "id": "vertical-ionic-spark-jinx",
+   "tier": "B",
+   "name": "Vertical Ionic Spark (Jinx)",
+   "tags": [],
+   "avp": 4.22,
+   "top4": "55.0%",
+   "win": "13.2%",
+   "play": "3.7%",
+   "traits": [
+    {
+     "name": "Ionic Spark",
+     "count": 7
+    },
+    {
+     "name": "Bodyguard",
+     "count": 2
+    },
+    {
+     "name": "Frontman",
+     "count": 2
+    },
+    {
+     "name": "Hitmaker",
+     "count": 2
+    },
+    {
+     "name": "8-Bit",
+     "count": 1
+    },
+    {
+     "name": "Melodic Heart",
+     "count": 1
+    }
+   ],
+   "units": [
+    {
+     "name": "Jinx",
+     "cost": 4,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Last Whisper"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Shyvana",
+     "cost": 4,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Gwen",
+     "cost": 5,
+     "items": [
+      "Jeweled Gauntlet",
+      "Hand of Justice",
+      "Rabadon's Deathcap"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Aurora",
+     "cost": 4,
+     "items": [
+      "Spear of Shojin",
+      "Jeweled Gauntlet",
+      "Morellonomicon"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Miss Fortune",
+     "cost": 5,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Leona",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Tibbers",
+     "cost": 3,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Annie",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Elise",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "024044293f03fd4094333f341a412000TFTSet19"
+  },
+  {
+   "id": "vertical-rock-vayne",
+   "tier": "B",
+   "name": "Vertical Rock (Vayne)",
+   "tags": [
+    "Consistent"
+   ],
+   "avp": 4.24,
+   "top4": "55.5%",
+   "win": "10.9%",
+   "play": "3.6%",
+   "traits": [
+    {
+     "name": "Rock",
+     "count": 7
+    },
+    {
+     "name": "Pentakill",
+     "count": 3
+    },
+    {
+     "name": "Juggernaut",
+     "count": 2
+    },
+    {
+     "name": "Trickshot",
+     "count": 2
+    }
+   ],
+   "units": [
+    {
+     "name": "Vayne",
+     "cost": 4,
+     "items": [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Infinity Edge"
+     ],
+     "priority": 1
+    },
+    {
+     "name": "Pyke",
+     "cost": 5,
+     "items": [
+      "Edge of Night",
+      "Hand of Justice",
+      "Bloodthirster"
+     ],
+     "priority": 2
+    },
+    {
+     "name": "Swain",
+     "cost": 3,
+     "items": [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
+     ],
+     "priority": 3
+    },
+    {
+     "name": "Locke",
+     "cost": 4,
+     "items": [
+      "Jeweled Gauntlet",
+      "Hand of Justice",
+      "Edge of Night"
+     ],
+     "priority": 4
+    },
+    {
+     "name": "Yorick",
+     "cost": 4,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Camille",
+     "cost": 2,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Gnar",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Olaf",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    },
+    {
+     "name": "Varus",
+     "cost": 1,
+     "items": [],
+     "priority": null
+    }
+   ],
+   "code": "0243742d4473f841443642043f402000TFTSet19"
+  }
+ ],
+ "icons": {
+  "Hand of Justice": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_HandOfJustice.png",
+  "Jeweled Gauntlet": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_JeweledGauntlet.png",
+  "Striker's Flail": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_StrikersFlail.png",
+  "Gargoyle Stoneplate": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_GargoyleStoneplate.png",
+  "Spirit Visage": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SpiritVisage.png",
+  "Warmog's Armor": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_WarmogsArmor.png",
+  "Giant Slayer": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_GiantSlayer.png",
+  "Guinsoo's Rageblade": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_GuinsoosRageblade.png",
+  "Infinity Edge": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_InfinityEdge.png",
+  "Kraken's Fury": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_KrakensFury.png",
+  "Deathblade": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Deathblade.png",
+  "Last Whisper": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_LastWhisper.png",
+  "Edge of Night": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_EdgeOfNight.png",
+  "Bloodthirster": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Bloodthirster.png",
+  "Sterak's Gage": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SteraksGage.png",
+  "Titan's Resolve": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_TitansResolve.png",
+  "Sunfire Cape": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SunfireCape.png",
+  "Crownguard": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Crownguard.png",
+  "Dragon's Claw": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_DragonsClaw.png",
+  "Steadfast Heart": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SteadfastHeart.png",
+  "Bramble Vest": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_BrambleVest.png",
+  "Protector's Vow": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_ProtectorsVow.png",
+  "Mogul's Mail": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_MogulsMail.png",
+  "Archangel's Staff": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_ArchangelsStaff.png",
+  "Spear of Shojin": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SpearOfShojin.png",
+  "Rabadon's Deathcap": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_RabadonsDeathcap.png",
+  "Nashor's Tooth": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_NashorsTooth.png",
+  "Void Staff": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_VoidStaff.png",
+  "Blue Buff": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_BlueBuff.png",
+  "Hextech Gunblade": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_HextechGunblade.png",
+  "Evenshroud": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Evenshroud.png",
+  "Red Buff": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_RedBuff.png",
+  "Gambler's Blade": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_GamblersBlade.png",
+  "Adaptive Helm": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_AdaptiveHelm.png",
+  "Ionic Spark": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_IonicSpark.png",
+  "Gold Collector": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_GoldCollector.png",
+  "K/DA Emblem": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_KDA19_Emblem.png",
+  "Morellonomicon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Morellonomicon.png",
+  "Prodigy Emblem": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/TFT_Emblem_CHANGEME.png",
+  "Bard's Horn of the Traveler": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Bard19_UniqueItem.png",
+  "Radiant Rabadon's Deathcap": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_RabadonsDeathcap_Radiant.png",
+  "Quicksilver": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Quicksilver.png",
+  "Slayer Emblem": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Mosher19_Emblem.png",
+  "Hitmaker Emblem": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Hitmaker19_Emblem.png",
+  "Radiant Deathblade": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_DeathbladeRadiant.png",
+  "Radiant Infinity Edge": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_InfinityEdgeRadiant.png",
+  "Radiant Guinsoo's Rageblade": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_GuinsoosRagebladeRadiant.png",
+  "Renegade Emblem": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Renegade19_Emblem.png",
+  "Scroll of Heavenly Prayer": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Heavenscale19_HeavenlyPrayer.png",
+  "Scroll of the Beast": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Heavenscale19_DangerousItem.png",
+  "Beach Pop Emblem": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Oceansong19_Emblem.png",
+  "Thief's Gloves": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_ThiefsGloves.png"
+ },
+ "buildSlugs": {
+  "elise": "elise",
+  "gnar": "gnar",
+  "katarina": "katarina",
+  "kayn": "kayn",
+  "kennen": "kennen",
+  "kobuko": "kobuko",
+  "lillia": "lillia",
+  "neeko": "neeko",
+  "olaf": "olaf",
+  "sett": "sett",
+  "taric": "taric",
+  "varus": "varus",
+  "yunara": "yunara",
+  "ziggs": "ziggs",
+  "zoe": "zoe",
+  "annie": "annie",
+  "ashe": "ashe",
+  "camille": "camille",
+  "ezreal": "ezreal",
+  "gragas": "gragas",
+  "illaoi": "illaoi",
+  "jax": "jax",
+  "karthus": "karthus",
+  "lucian": "lucian",
+  "lulu": "lulu",
+  "lux": "lux",
+  "nasus": "nasus",
+  "qiyana": "qiyana",
+  "renata-glasc": "renata-glasc",
+  "renekton": "renekton",
+  "samira": "samira",
+  "seraphine": "seraphine",
+  "tristana": "tristana",
+  "amumu": "amumu",
+  "bard": "bard",
+  "braum": "braum",
+  "briar": "briar",
+  "draven": "draven",
+  "ekko": "ekko",
+  "evelynn": "evelynn",
+  "galio": "galio",
+  "k-sante": "ksante",
+  "kai-sa": "kaisa",
+  "malzahar": "malzahar",
+  "senna": "senna",
+  "swain": "swain",
+  "syndra": "syndra",
+  "tibbers": "tibbers",
+  "viego": "viego",
+  "ahri": "ahri",
+  "alistar": "alistar",
+  "alune": "alune",
+  "aurora": "aurora",
+  "garen": "garen",
+  "graves": "graves",
+  "jhin": "jhin",
+  "jinx": "jinx",
+  "kayle": "kayle",
+  "leona": "leona",
+  "locke": "locke",
+  "mel": "mel",
+  "shyvana": "shyvana",
+  "thresh": "thresh",
+  "vayne": "vayne",
+  "wukong": "wukong",
+  "xayah": "xayah",
+  "yasuo": "yasuo",
+  "yone": "yone",
+  "yorick": "yorick",
+  "yuumi": "yuumi",
+  "zac": "zac",
+  "akali-k-da": "akali-k-da",
+  "akali-true-damage": "akali-true-damage",
+  "aphelios": "aphelios",
+  "dr-mundo": "dr-mundo",
+  "gwen": "gwen",
+  "janna": "janna",
+  "lee-sin": "lee-sin",
+  "miss-fortune": "miss-fortune",
+  "mordekaiser": "mordekaiser",
+  "nidalee": "nidalee",
+  "nunu-and-willump": "nunu-willump",
+  "pyke": "pyke",
+  "rell": "rell",
+  "taliyah": "taliyah",
+  "teemo": "teemo",
+  "twisted-fate": "twisted-fate",
+  "vi": "vi",
+  "vladimir": "vladimir",
+  "zeri": "zeri",
+  "baron-nashor": "baron-nashor",
+  "rakan": "rakan",
+  "smeech": "smeech",
+  "sona": "sona"
+ }
+}
