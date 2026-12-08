@@ -22,8 +22,11 @@ const itemImg = (name, cls='it') => ICON[name]
 function toast(msg){const t=$('#toast');t.textContent=msg;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,2200)}
 
 /* ---------- comps ---------- */
-let tierSel = new Set();
+let tierSel = new Set(), diffSel = new Set();
+const DIFF = {1:'Let',2:'Mellem',3:'Svær'};
+const diffBadge = g => g ? `<span class="diff d${g.difficulty.level}" title="Sværhedsgrad"><i></i><i></i><i></i>${esc(g.difficulty.label)}</span>` : '';
 function styleOf(c){
+  if (c.guide?.style) return c.guide.style;
   const n = c.name.toLowerCase();
   if (n.includes('reroll')) return 'Reroll';
   if (n.includes('vertical')) return 'Vertical';
@@ -32,6 +35,7 @@ function styleOf(c){
 function renderComps(){
   const q = $('#cq').value.trim().toLowerCase();
   const list = D.comps.filter(c => (!tierSel.size || tierSel.has(c.tier)) &&
+    (!diffSel.size || diffSel.has(c.guide?.difficulty?.label)) &&
     (!q || [c.name, ...c.units.map(u=>u.name), ...c.traits.map(t=>t.name)].join(' ').toLowerCase().includes(q)));
   const tiers = [...new Set(D.comps.map(c=>c.tier))].sort((a,b)=>TIER_ORDER.indexOf(a)-TIER_ORDER.indexOf(b));
   const html = tiers.map(t => {
@@ -47,7 +51,7 @@ function compCard(c){
   const units = [...c.units].sort((a,b)=>(a.priority??99)-(b.priority??99) || (COSTOF[b.name]??b.cost)-(COSTOF[a.name]??a.cost));
   return `<article class="comp">
     <div class="comp-h"><div><h3>${esc(c.name)}</h3>
-      <div class="tags"><span class="tag style">${styleOf(c)}</span>${c.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>
+      <div class="tags">${diffBadge(c.guide)}<span class="tag style">${esc(styleOf(c))}</span>${c.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>
       ${c.code ? `<button class="copy" type="button" data-code="${esc(c.code)}" title="Kopiér til Team Planner i spillet">Kopiér kode</button>` : ''}</div>
     <div class="stats">
       <div class="stat"><b class="${avpCls(c.avp)}">${fmt(c.avp)}</b><span>Avg</span></div>
@@ -61,7 +65,87 @@ function compCard(c){
       <span class="un">${esc(u.name)}</span>
       ${u.items.length?`<span class="its">${u.items.map(i=>itemImg(i)).join('')}</span>`:''}</div>`).join('')}</div>
     <div class="traits">${c.traits.filter(t=>t.count>1).map(t=>`<span class="tr"><b>${t.count}</b> ${esc(t.name)}</span>`).join('')}</div>
+    ${c.guide ? `<a class="go" href="#comp-${esc(c.id)}">Se guide <span aria-hidden="true">→</span></a>` : ''}
   </article>`;
+}
+
+/* ---------- comp guide ---------- */
+const chip = (name, extra='') => `<span class="mini" style="--c:${COST[COSTOF[name]]||'var(--c1)'}">${portrait(IMGOF[name], name)}<span>${esc(name)}</span>${extra}</span>`;
+function boardRow(units, prev){
+  const p = new Set(prev||[]);
+  return `<div class="row">${units.map(n=>chip(n, prev && !p.has(n) ? '<em class="new">ny</em>' : '')).join('')}</div>`;
+}
+function renderGuide(id){
+  const c = D.comps.find(x=>x.id===id), g = c?.guide;
+  const el = $('#compguide');
+  if (!c){ el.innerHTML = `<p class="empty">Comp'en findes ikke længere i tier-listen. <a href="#comps">Tilbage til tier list</a></p>`; return; }
+  document.title = `${c.name} · TFT Meta Tour`;
+  const units = [...c.units].sort((a,b)=>(a.priority??99)-(b.priority??99) || (COSTOF[b.name]??b.cost)-(COSTOF[a.name]??a.cost));
+  const early = g ? [...new Set((g.boards[0]?.units||units.map(u=>u.name)).filter(n=>(COSTOF[n]??9)<=2))] : [];
+  let prev = null;
+  const levels = (g?.boards||[]).map(b=>{ const r = `<div class="lv"><div class="lv-h"><b>Level ${b.level}</b><span>${Math.round(b.share*100)} % af spillene · avg <b class="${avpCls(b.avp)}">${fmt(b.avp)}</b></span></div>${boardRow(b.units, prev)}</div>`; prev = b.units; return r; }).join('');
+  const itemList = (arr, core) => arr.map(i=>`<span class="ib${core?' core':''}">${itemImg(i.name,'ii')}<span>${esc(i.name)}</span>${core?'<em>Vigtig</em>':''}</span>`).join('');
+  el.innerHTML = `
+    <a class="back" href="#comps">← Tier list</a>
+    <header class="g-head" style="--t:${TIER_COL[c.tier]||'var(--tD)'}">
+      <div class="g-tier">${esc(c.tier)}</div>
+      <div class="g-title"><h2>${esc(c.name)}</h2>
+        <div class="tags">${diffBadge(g)}<span class="tag style">${esc(styleOf(c))}</span>${c.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>
+      ${c.code ? `<button class="copy" type="button" data-code="${esc(c.code)}">Kopiér kode</button>` : ''}
+    </header>
+    <div class="stats g-stats">
+      <div class="stat"><b class="${avpCls(c.avp)}">${fmt(c.avp)}</b><span>Avg</span></div>
+      <div class="stat"><b>${pct(c.top4)}</b><span>Top 4</span></div>
+      <div class="stat"><b>${pct(c.win)}</b><span>Win</span></div>
+      <div class="stat"><b>${pct(c.play)}</b><span>Spilles</span></div>
+    </div>
+    ${!g ? '<p class="empty">Der er ingen guide til denne comp endnu. Den kommer med næste opdatering.</p>' : `
+    <div class="g-grid">
+      <section class="panel g-diff d${g.difficulty.level}">
+        <h3>Sværhedsgrad: ${esc(g.difficulty.label)}</h3>
+        <ul>${g.difficulty.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
+      </section>
+      <section class="panel">
+        <h3>Tips</h3>
+        <ul class="tips">${g.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
+      </section>
+    </div>
+
+    <section class="panel">
+      <h3>Slutboard</h3>
+      <p class="sub">Tallene viser hvem der skal have items først.</p>
+      <div class="board big">${units.map(u=>`<div class="unit${u.priority===1?' carry':''}" style="--c:${COST[COSTOF[u.name]??u.cost]||'var(--c1)'}">
+        ${u.priority?`<span class="pr">${u.priority}</span>`:''}${portrait(u.img || IMGOF[u.name], u.name)}
+        <span class="un">${esc(u.name)}</span>${u.items.length?`<span class="its">${u.items.map(i=>itemImg(i)).join('')}</span>`:''}</div>`).join('')}</div>
+      <div class="traits">${c.traits.map(t=>`<span class="tr"><b>${t.count}</b> ${esc(t.name)}</span>`).join('')}</div>
+    </section>
+
+    <section class="panel">
+      <h3>Spilleplan: team composition på hvert level</h3>
+      <div class="plan">
+        <div class="lv"><div class="lv-h"><b>Tidligt (stage 2–3)</b><span>Spil de stærkeste units du finder</span></div>
+          ${early.length ? `<p class="sub">Kig især efter ${early.map(esc).join(', ')}${g.rerollUnit?`. Saml ${esc(g.rerollUnit)}-kopier til din reroll.`:'.'}</p><div class="row">${early.map(n=>chip(n)).join('')}</div>` : '<p class="sub">Brug stærke 1- og 2-costs og en stærk tidlig item, indtil du finder dine units.</p>'}</div>
+        ${levels}
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Items</h3>
+      ${g.firstItem ? `<div class="first">Byg først: ${itemImg(g.firstItem.item,'ii')}<b>${esc(g.firstItem.item)}</b> = ${g.firstItem.components.map(x=>`${itemImg(x,'ii')}${esc(x)}`).join(' + ')} <span>på ${esc(g.firstItem.unit)}</span></div>` : ''}
+      ${g.components.length ? `<h4>Saml disse komponenter</h4><div class="comps-grid">${g.components.map(x=>`<div class="cmp">${itemImg(x.name,'ii')}<div><b>${x.count}× ${esc(x.name)}</b><span>til ${x.forItems.map(esc).join(', ')}</span></div></div>`).join('')}</div>` : ''}
+      <h4>Items pr. champion</h4>
+      <div class="carries">${g.carries.map(k=>`<div class="carry-row">${chip(k.unit)}<div class="ibs">${itemList(k.core,true)}${itemList(k.optional,false)}</div></div>`).join('')}</div>
+      ${g.artifacts.length ? `<h4>Gode artifacts hvis du får dem tilbudt</h4><div class="ibs">${g.artifacts.map(a=>`<span class="ib">${itemImg(a.item,'ii')}<span>${esc(a.item)} <small>på ${esc(a.unit)}</small></span></span>`).join('')}</div>` : ''}
+    </section>
+
+    ${(g.variants.length || g.pivots.length) ? `<div class="g-grid">
+      ${g.variants.length ? `<section class="panel"><h3>Varianter</h3><p class="sub">Andre måder at bygge comp'en på, der også klarer sig godt.</p>
+        <ul class="vars">${g.variants.map(v=>`<li><div>${v.add.length?`<span class="add">+ ${v.add.map(esc).join(', ')}</span>`:''}${v.drop.length?`<span class="drop">− ${v.drop.map(esc).join(', ')}</span>`:''}</div><em>avg <b class="${avpCls(v.avp)}">${fmt(v.avp)}</b></em></li>`).join('')}</ul></section>` : ''}
+      ${g.pivots.length ? `<section class="panel"><h3>Kan skifte til</h3><p class="sub">Hvis comp'en er contested, eller du ikke finder dine units, deler disse comps mange items med den.</p>
+        <ul class="vars">${g.pivots.map(p=>{const pc=D.comps.find(x=>x.id===p.slug);return `<li>${pc?`<a href="#comp-${esc(p.slug)}">${esc(p.name)}</a>`:esc(p.name)}<em>${p.shared} fælles items${pc?` · ${esc(pc.tier)}-tier`:''}</em></li>`}).join('')}</ul></section>` : ''}
+    </div>` : ''}
+    `}`;
+  scrollTo(0,0);
 }
 
 /* ---------- champions ---------- */
@@ -105,11 +189,16 @@ function champCard(c){
 }
 
 /* ---------- routing & boot ---------- */
-const VIEWS = ['comps','champions','guide'];
+const VIEWS = ['comps','champions','guide','comp'];
 function route(){
-  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'comps';
+  const h = location.hash.slice(1);
+  const v = h.startsWith('comp-') ? 'comp' : VIEWS.includes(h) ? h : 'comps';
   VIEWS.forEach(x => $('#view-'+x).hidden = x !== v);
-  document.querySelectorAll('.nav a').forEach(a => a.dataset.v === v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
+  document.querySelector('.hero').hidden = v === 'comp';
+  const nv = v === 'comp' ? 'comps' : v;
+  document.querySelectorAll('.nav a').forEach(a => a.dataset.v === nv ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
+  if (v === 'comp' && D) { renderGuide(h.slice(5)); return; }
+  document.title = 'TFT Meta Tour';
   const t = {comps:'Hvad skal jeg spille i dag?', champions:'Bedste items til hver champion', guide:'Sådan læses siden'}[v];
   $('#title').textContent = t;
 }
@@ -144,6 +233,7 @@ async function boot(){
 
   const tiers = [...new Set(D.comps.map(c=>c.tier))].sort((a,b)=>TIER_ORDER.indexOf(a)-TIER_ORDER.indexOf(b));
   chips($('#tierchips'), tiers, t=>t+'-tier', tierSel, renderComps, TIER_COL);
+  if (D.comps.some(c=>c.guide)) chips($('#diffchips'), ['Let','Mellem','Svær'], d=>d, diffSel, renderComps, {Let:'var(--good)',Mellem:'var(--gold)','Svær':'var(--bad)'});
   const costs = [...new Set(D.champions.map(c=>c.cost))].sort((a,b)=>a-b);
   chips($('#costchips'), costs, c=>c+'-cost', costSel, renderChamps, COST);
   const traits = [...new Set(D.champions.flatMap(c=>c.traits))].sort((a,b)=>a.localeCompare(b,'da'));
@@ -152,10 +242,10 @@ async function boot(){
 
   $('#cq').addEventListener('input', renderComps);
   ['#q','#trait','#sort'].forEach(id => $(id).addEventListener('input', renderChamps));
-  $('#tiers').addEventListener('click', async e => {
+  document.addEventListener('click', async e => {
     const b = e.target.closest('.copy'); if (!b) return;
     try { await navigator.clipboard.writeText(b.dataset.code); toast('Kopieret: indsæt i Team Planner'); }
-    catch { prompt('Kopiér koden:', b.dataset.code); }
+    catch { toast('Kunne ikke kopiere. Koden er: ' + b.dataset.code); }
   });
   renderComps(); renderChamps(); route();
 }

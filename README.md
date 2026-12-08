@@ -3,6 +3,7 @@
 En hjemmeside med den aktuelle Teamfight Tactics-meta:
 
 - **Tier list** over de stærkeste comps (S, A, B …) med board, items, item-rækkefølge og en kode til Team Planner.
+- **Guide til hver comp**: sværhedsgrad med begrundelser, tips, board på hvert level, komponenter at samle, item-prioritet, varianter og pivots.
 - **Billeder** af alle champions fra Riots officielle Data Dragon.
 - **Champions & items**: de bedste 3 items til alle champions i det nyeste set, plus flere builds at vælge imellem.
 

@@ -13,6 +13,10 @@ import sys
 import time
 import urllib.request
 from datetime import datetime, timezone
+from urllib.parse import quote
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from guide import build_guide  # noqa: E402
 
 BASE = "https://tft.ninja"
 UA = "Mozilla/5.0 (compatible; tft-meta-site/1.0; daily personal update)"
@@ -265,6 +269,21 @@ def main():
             elif ch:
                 cu["img"], cu["cost"], cu["name"] = ch.get("img"), ch["cost"], ch["name"]
     patch = re.search(r"Patch (\d+\.\d+\w?)", comps_page or roster_page or "")
+
+    # per-comp guide (boards per level, items, variants, pivots, difficulty)
+    old_guides = {c["id"]: c.get("guide") for c in old.get("comps", [])} if same_set else {}
+    version = patch.group(1) if patch else old.get("patch")
+    for comp in comps:
+        raw = fetch(f"/api/comps/family?version={quote(str(version))}&slug={quote(comp['id'])}", min_size=200)
+        guide = None
+        try:
+            detail = json.loads(raw) if raw else None
+            if detail and detail.get("family"):
+                guide = build_guide(detail, comp, by_id, icons)
+        except Exception as e:  # keep going; one bad comp must not stop the update
+            print(f"  ! guide {comp['id']}: {e}", file=sys.stderr)
+        comp["guide"] = guide or old_guides.get(comp["id"])
+        print(f"  guide {comp['name']:<34} {'ok' if guide else 'kept old/none'}")
 
     fresh = sum(1 for c in champions if not c["stale"])
     if fresh < len(champions) * 0.5 and same_set:

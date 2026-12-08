@@ -7442,7 +7442,250 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     }
    ],
-   "code": "024123fb40042a42c42241941144842dTFTSet19"
+   "code": "024123fb40042a42c42241941144842dTFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Sona",
+    "difficulty": {
+     "level": 3,
+     "label": "Svær",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god.",
+      "Kræver at du låser op: Galio, Rakan, Smeech, Sona.",
+      "Slutboardet indeholder en 7-cost, som er svær at få fat i.",
+      "Afhænger meget af Blue Buff på Sona."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Sona gør magisk skade (AP): tag komponenter der passer til det fra karrusellen.",
+     "Byg Adaptive Helm (Tear of the Goddess + Negatron Cloak) først og giv den til Sona.",
+     "Blue Buff er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Galio (Have the required number of Bodyguard, Juggernaut, or Frontman traits active.), Rakan (Win 4 combats in a row at Level 8+ or lose 3 combats in a row at Level 8+), Smeech (Activate 9 or more non-unique traits.), Sona (Collab champions are inspired 20 times during player combat.).",
+     "Får du tilbudt Blighting Jewel, er det et stærkt valg på Mel.",
+     "High-roll-comp: den vinder meget, når den rammer, men er afhængig af at finde de rigtige units i tide."
+    ],
+    "boards": [
+     {
+      "level": 8,
+      "units": [
+       "Ahri",
+       "Dr. Mundo",
+       "Garen",
+       "Leona",
+       "Mel",
+       "Rell",
+       "Shyvana",
+       "Swain"
+      ],
+      "avp": 5.95,
+      "share": 0.0538
+     },
+     {
+      "level": 9,
+      "units": [
+       "Dr. Mundo",
+       "Galio",
+       "K'Sante",
+       "Leona",
+       "Nunu & Willump",
+       "Rakan",
+       "Rell",
+       "Smeech",
+       "Zeri"
+      ],
+      "avp": 1.85,
+      "share": 0.1836
+     },
+     {
+      "level": 10,
+      "units": [
+       "Dr. Mundo",
+       "Galio",
+       "Garen",
+       "Leona",
+       "Mel",
+       "Rakan",
+       "Rell",
+       "Smeech",
+       "Sona",
+       "Swain"
+      ],
+      "avp": 1.19,
+      "share": 0.7559
+     }
+    ],
+    "components": [
+     {
+      "name": "Tear of the Goddess",
+      "count": 6,
+      "forItems": [
+       "Adaptive Helm",
+       "Blue Buff",
+       "Spirit Visage",
+       "Void Staff",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 3,
+      "forItems": [
+       "Adaptive Helm",
+       "Bloodthirster",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 1,
+      "forItems": [
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 2,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Morellonomicon"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Sterak's Gage",
+       "Bloodthirster",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 5,
+      "forItems": [
+       "Sterak's Gage",
+       "Warmog's Armor",
+       "Spirit Visage",
+       "Morellonomicon"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Sona",
+     "item": "Adaptive Helm",
+     "components": [
+      "Tear of the Goddess",
+      "Negatron Cloak"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Sona",
+      "role": "carry",
+      "damage": "ap",
+      "needs": null,
+      "core": [
+       {
+        "name": "Blue Buff",
+        "delta": -0.45
+       }
+      ],
+      "optional": [
+       {
+        "name": "Adaptive Helm",
+        "delta": -0.13
+       },
+       {
+        "name": "Archangel's Staff",
+        "delta": -0.11
+       },
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": -0.05
+       }
+      ]
+     },
+     {
+      "unit": "Smeech",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Sterak's Gage",
+        "delta": -0.27
+       }
+      ],
+      "optional": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.2
+       },
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.19
+       }
+      ]
+     },
+     {
+      "unit": "Dr. Mundo",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.79
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.86
+       }
+      ],
+      "optional": [
+       {
+        "name": "Steadfast Heart",
+        "delta": -0.54
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Mel",
+      "item": "Blighting Jewel",
+      "delta": 0.66
+     },
+     {
+      "unit": "Dr. Mundo",
+      "item": "Mogul's Mail",
+      "delta": 0.46
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "vertical-beach-pop-taliyah",
+      "name": "Vertical Beach Pop (Taliyah)",
+      "shared": 9
+     },
+     {
+      "slug": "bodyguard-zeri",
+      "name": "Bodyguard Zeri",
+      "shared": 9
+     },
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.039,
+    "stuck8": null
+   }
   },
   {
    "id": "vertical-hyperpop-teemo",
@@ -7554,7 +7797,268 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lulu19.png"
     }
    ],
-   "code": "0241044441643443142942241e000000TFTSet19"
+   "code": "0241044441643443142942241e000000TFTSet19",
+   "guide": {
+    "style": "Fast 8",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Teemo",
+    "difficulty": {
+     "level": 2,
+     "label": "Mellem",
+     "reasons": [
+      "Skal nå level 8 med en sund økonomi.",
+      "Kræver at du låser op: Kobuko, Lulu, Teemo, Tristana."
+     ]
+    },
+    "tips": [
+     "Spil stærkt tidligt, gå til level 8 omkring stage 4-1 og rul derefter efter dine carries.",
+     "Byg Gargoyle Stoneplate (Chain Vest + Negatron Cloak) først og giv den til Kobuko.",
+     "Bliv ikke hængende på level 8: de boards snitter 3,74, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Kobuko (2-star Ziggs with 1 item), Lulu (Have your Hyperpop champions cast 10 times with the trait active.), Teemo (Collect 900 Hyperpop Hype.), Tristana (Get 5 kills with Hyperpop active.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Tristana.",
+     "High-roll-comp: den vinder meget, når den rammer, men er afhængig af at finde de rigtige units i tide."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Annie",
+       "Kobuko",
+       "Lulu",
+       "Shyvana",
+       "Teemo",
+       "Tristana",
+       "Ziggs"
+      ],
+      "avp": 5.4,
+      "share": 0.1677
+     },
+     {
+      "level": 8,
+      "units": [
+       "Kobuko",
+       "Lulu",
+       "Mel",
+       "Rell",
+       "Shyvana",
+       "Teemo",
+       "Tristana",
+       "Ziggs"
+      ],
+      "avp": 3.93,
+      "share": 0.3893
+     },
+     {
+      "level": 9,
+      "units": [
+       "Kobuko",
+       "Lulu",
+       "Mel",
+       "Nunu & Willump",
+       "Rell",
+       "Teemo",
+       "Tristana",
+       "Zeri",
+       "Ziggs"
+      ],
+      "avp": 2.79,
+      "share": 0.3466
+     },
+     {
+      "level": 10,
+      "units": [
+       "Kobuko",
+       "Lulu",
+       "Mel",
+       "Nidalee",
+       "Nunu & Willump",
+       "Rell",
+       "Teemo",
+       "Tristana",
+       "Zeri",
+       "Ziggs"
+      ],
+      "avp": 1.75,
+      "share": 0.0952
+     }
+    ],
+    "components": [
+     {
+      "name": "Chain Vest",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 3,
+      "forItems": [
+       "Warmog's Armor",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 2,
+      "forItems": [
+       "Spirit Visage",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Infinity Edge"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 5,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Guinsoo's Rageblade"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Kobuko",
+     "item": "Gargoyle Stoneplate",
+     "components": [
+      "Chain Vest",
+      "Negatron Cloak"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Kobuko",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.11
+       }
+      ],
+      "optional": [
+       {
+        "name": "Crownguard",
+        "delta": -0.14
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.05
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": 0.02
+       }
+      ]
+     },
+     {
+      "unit": "Teemo",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.21
+       }
+      ],
+      "optional": [
+       {
+        "name": "Striker's Flail",
+        "delta": -0.16
+       },
+       {
+        "name": "Nashor's Tooth",
+        "delta": -0.16
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.04
+       }
+      ]
+     },
+     {
+      "unit": "Tristana",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Infinity Edge",
+        "delta": null
+       },
+       {
+        "name": "Deathblade",
+        "delta": null
+       },
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": null
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Tristana",
+      "item": "Gold Collector",
+      "delta": 0.28
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Jax",
+       "Vi"
+      ],
+      "drop": [
+       "Shyvana",
+       "Rell",
+       "Nunu & Willump"
+      ],
+      "avp": 3.32,
+      "games": 6400
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 7
+     },
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 7
+     },
+     {
+      "slug": "vertical-heartsteel",
+      "name": "Vertical Heartsteel",
+      "shared": 7
+     }
+    ],
+    "eighth": 0.018,
+    "stuck8": {
+     "share": 0.3335,
+     "avp": 3.74
+    }
+   }
   },
   {
    "id": "ziggs-reroll",
@@ -7672,7 +8176,300 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tristana19.png"
     }
    ],
-   "code": "0241044441643442d431427401000000TFTSet19"
+   "code": "0241044441643442d431427401000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 5)",
+    "rerollUnit": "Ziggs",
+    "rerollLevel": 5,
+    "carry": "Ziggs",
+    "difficulty": {
+     "level": 2,
+     "label": "Mellem",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Ziggs).",
+      "Kræver at du låser op: Kobuko, Lulu, Seraphine, Teemo, Tristana.",
+      "Afhænger meget af Guinsoo's Rageblade på Ziggs."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 5: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Ziggs.",
+     "Byg Guinsoo's Rageblade (Recurve Bow + Needlessly Large Rod) først og giv den til Ziggs.",
+     "Guinsoo's Rageblade er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Kobuko (2-star Ziggs with 1 item), Lulu (Have your Hyperpop champions cast 10 times with the trait active.), Seraphine (Reroll 4 times before Stage 2 Carousel.), Teemo (Collect 900 Hyperpop Hype.).",
+     "Får du tilbudt Blighting Jewel, er det et stærkt valg på Seraphine.",
+     "High-roll-comp: den vinder meget, når den rammer, men er afhængig af at finde de rigtige units i tide."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Kobuko",
+       "Lulu",
+       "Seraphine",
+       "Swain",
+       "Teemo",
+       "Tristana",
+       "Ziggs"
+      ],
+      "avp": 5.38,
+      "share": 0.2272
+     },
+     {
+      "level": 8,
+      "units": [
+       "Garen",
+       "Kobuko",
+       "Lulu",
+       "Seraphine",
+       "Swain",
+       "Teemo",
+       "Tristana",
+       "Ziggs"
+      ],
+      "avp": 3.41,
+      "share": 0.3618
+     },
+     {
+      "level": 9,
+      "units": [
+       "Garen",
+       "Kobuko",
+       "Lulu",
+       "Nidalee",
+       "Seraphine",
+       "Swain",
+       "Teemo",
+       "Tristana",
+       "Ziggs"
+      ],
+      "avp": 1.82,
+      "share": 0.3304
+     },
+     {
+      "level": 10,
+      "units": [
+       "Garen",
+       "Kobuko",
+       "Lulu",
+       "Nidalee",
+       "Seraphine",
+       "Swain",
+       "Teemo",
+       "Tristana",
+       "Zeri",
+       "Ziggs"
+      ],
+      "avp": 1.39,
+      "share": 0.0772
+     }
+    ],
+    "components": [
+     {
+      "name": "Recurve Bow",
+      "count": 2,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 6,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Jeweled Gauntlet",
+       "Morellonomicon",
+       "Rabadon's Deathcap"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Striker's Flail"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 5,
+      "forItems": [
+       "Striker's Flail",
+       "Spirit Visage",
+       "Warmog's Armor",
+       "Morellonomicon"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Ziggs",
+     "item": "Guinsoo's Rageblade",
+     "components": [
+      "Recurve Bow",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Ziggs",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": -0.46
+       }
+      ],
+      "optional": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.16
+       },
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.1
+       },
+       {
+        "name": "Hextech Gunblade",
+        "delta": 0.1
+       }
+      ]
+     },
+     {
+      "unit": "Kobuko",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.89
+       }
+      ],
+      "optional": [
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.1
+       }
+      ]
+     },
+     {
+      "unit": "Seraphine",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Void Staff",
+        "delta": -0.84
+       },
+       {
+        "name": "Morellonomicon",
+        "delta": -0.8
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.39
+       }
+      ],
+      "optional": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.08
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Seraphine",
+      "item": "Blighting Jewel",
+      "delta": 0.92
+     },
+     {
+      "unit": "Teemo",
+      "item": "Luden's Tempest",
+      "delta": 0.69
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Nunu & Willump",
+       "Shyvana",
+       "Zeri",
+       "Nidalee"
+      ],
+      "drop": [
+       "Tristana",
+       "Seraphine",
+       "Garen"
+      ],
+      "avp": 2.98,
+      "games": 53388
+     },
+     {
+      "add": [
+       "Nunu & Willump"
+      ],
+      "drop": [
+       "Swain",
+       "Seraphine",
+       "Garen"
+      ],
+      "avp": 3.35,
+      "games": 3061
+     },
+     {
+      "add": [
+       "Shyvana",
+       "Rell",
+       "Nunu & Willump"
+      ],
+      "drop": [
+       "Swain",
+       "Seraphine",
+       "Garen"
+      ],
+      "avp": 3.36,
+      "games": 27867
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "swiftstriker-kayle",
+      "name": "Swiftstriker Kayle",
+      "shared": 9
+     },
+     {
+      "slug": "bard-reroll",
+      "name": "Bard Reroll",
+      "shared": 9
+     },
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.042,
+    "stuck8": null
+   }
   },
   {
    "id": "renata-glasc-reroll",
@@ -7785,7 +8582,289 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png"
     }
    ],
-   "code": "02407411413412423433401000000000TFTSet19"
+   "code": "02407411413412423433401000000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 6)",
+    "rerollUnit": "Renata Glasc",
+    "rerollLevel": 6,
+    "carry": "Renata Glasc",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Renata Glasc)."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 6: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Renata Glasc.",
+     "Byg Archangel's Staff (Needlessly Large Rod + Tear of the Goddess) først og giv den til Renata Glasc.",
+     "Husk at låse op: Nasus (Equip the required number of items to a Classical champion.), Renata Glasc (Equip the required number of items to a Classical or Choreographer champion.), Tibbers (2-star Annie holding 1 item.).",
+     "Får du tilbudt Talisman of Ascension, er det et stærkt valg på Jax."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Jax",
+       "K'Sante",
+       "Leona",
+       "Lillia",
+       "Nasus",
+       "Renata Glasc",
+       "Tibbers"
+      ],
+      "avp": 5.02,
+      "share": 0.3655
+     },
+     {
+      "level": 8,
+      "units": [
+       "Garen",
+       "Jax",
+       "K'Sante",
+       "Leona",
+       "Lillia",
+       "Nasus",
+       "Renata Glasc",
+       "Tibbers"
+      ],
+      "avp": 2.95,
+      "share": 0.426
+     },
+     {
+      "level": 9,
+      "units": [
+       "Garen",
+       "Jax",
+       "K'Sante",
+       "Leona",
+       "Lillia",
+       "Nasus",
+       "Renata Glasc",
+       "Tibbers",
+       "Vi"
+      ],
+      "avp": 1.75,
+      "share": 0.1868
+     }
+    ],
+    "components": [
+     {
+      "name": "Needlessly Large Rod",
+      "count": 2,
+      "forItems": [
+       "Archangel's Staff",
+       "Hextech Gunblade"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 5,
+      "forItems": [
+       "Archangel's Staff",
+       "Blue Buff",
+       "Spear of Shojin",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Hextech Gunblade",
+       "Bloodthirster",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 1,
+      "forItems": [
+       "Titan's Resolve"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 4,
+      "forItems": [
+       "Titan's Resolve",
+       "Sunfire Cape",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Bloodthirster",
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Renata Glasc",
+     "item": "Archangel's Staff",
+     "components": [
+      "Needlessly Large Rod",
+      "Tear of the Goddess"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Renata Glasc",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Archangel's Staff",
+        "delta": -0.39
+       },
+       {
+        "name": "Hextech Gunblade",
+        "delta": -0.34
+       }
+      ],
+      "optional": [
+       {
+        "name": "Spear of Shojin",
+        "delta": 0.13
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": 0.4
+       }
+      ]
+     },
+     {
+      "unit": "Jax",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.46
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.56
+       },
+       {
+        "name": "Bloodthirster",
+        "delta": -0.45
+       }
+      ],
+      "optional": [
+       {
+        "name": "Hand of Justice",
+        "delta": 0.05
+       }
+      ]
+     },
+     {
+      "unit": "Nasus",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Ionic Spark",
+        "delta": -0.52
+       },
+       {
+        "name": "Sunfire Cape",
+        "delta": -0.38
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.41
+       }
+      ],
+      "optional": [
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.14
+       },
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": 0.1
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Jax",
+      "item": "Talisman of Ascension",
+      "delta": 0.43
+     },
+     {
+      "unit": "Renata Glasc",
+      "item": "Blighting Jewel",
+      "delta": 0.43
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Vi",
+       "Dr. Mundo"
+      ],
+      "drop": [
+       "K'Sante",
+       "Tibbers"
+      ],
+      "avp": 3.28,
+      "games": 2113
+     },
+     {
+      "add": [
+       "Kennen",
+       "Garen",
+       "Vi"
+      ],
+      "drop": [
+       "Lillia",
+       "Leona",
+       "Tibbers"
+      ],
+      "avp": 3.43,
+      "games": 9891
+     },
+     {
+      "add": [
+       "Kennen",
+       "Dr. Mundo"
+      ],
+      "drop": [
+       "Lillia",
+       "Tibbers"
+      ],
+      "avp": 3.45,
+      "games": 6513
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "r-b-sona",
+      "name": "R&B Sona",
+      "shared": 7
+     },
+     {
+      "slug": "vertical-heartsteel",
+      "name": "Vertical Heartsteel",
+      "shared": 7
+     },
+     {
+      "slug": "jax-reroll",
+      "name": "Jax Reroll",
+      "shared": 6
+     }
+    ],
+    "eighth": 0.043,
+    "stuck8": null
+   }
   },
   {
    "id": "neeko-reroll",
@@ -7896,7 +8975,275 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png"
     }
    ],
-   "code": "0240341341c3fe4123ec4273fc000000TFTSet19"
+   "code": "0240341341c3fe4123ec4273fc000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 5)",
+    "rerollUnit": "Neeko",
+    "rerollLevel": 5,
+    "carry": "Neeko",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Neeko)."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 5: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Neeko.",
+     "Byg Jeweled Gauntlet (Sparring Gloves + Needlessly Large Rod) først og giv den til Neeko.",
+     "Husk at låse op: Akali (K/DA) (12 unique star levels of K/DA without True Damage Akali unlocked.), Evelynn (3 unique K/DA or Renegade champions.), Seraphine (Reroll 4 times before Stage 2 Carousel.).",
+     "Får du tilbudt Blighting Jewel, er det et stærkt valg på Seraphine.",
+     "High-roll-comp: den vinder meget, når den rammer, men er afhængig af at finde de rigtige units i tide."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Leona",
+       "Lillia",
+       "Neeko",
+       "Seraphine"
+      ],
+      "avp": 5.39,
+      "share": 0.2566
+     },
+     {
+      "level": 8,
+      "units": [
+       "Akali (K/DA)",
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Leona",
+       "Lillia",
+       "Neeko",
+       "Seraphine"
+      ],
+      "avp": 2.56,
+      "share": 0.4554
+     },
+     {
+      "level": 9,
+      "units": [
+       "Akali (K/DA)",
+       "Dr. Mundo",
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Leona",
+       "Lillia",
+       "Neeko",
+       "Seraphine"
+      ],
+      "avp": 1.65,
+      "share": 0.2474
+     },
+     {
+      "level": 10,
+      "units": [
+       "Akali (K/DA)",
+       "Dr. Mundo",
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Leona",
+       "Lillia",
+       "Mel",
+       "Neeko",
+       "Seraphine"
+      ],
+      "avp": 1.42,
+      "share": 0.039
+     }
+    ],
+    "components": [
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Striker's Flail",
+       "Hand of Justice"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 3,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Morellonomicon",
+       "Crownguard"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 4,
+      "forItems": [
+       "Spear of Shojin",
+       "Void Staff",
+       "Hand of Justice"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Spear of Shojin",
+       "Edge of Night"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 4,
+      "forItems": [
+       "Striker's Flail",
+       "Morellonomicon",
+       "Warmog's Armor"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 3,
+      "forItems": [
+       "Void Staff",
+       "Red Buff"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Neeko",
+     "item": "Jeweled Gauntlet",
+     "components": [
+      "Sparring Gloves",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Neeko",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Striker's Flail",
+        "delta": -0.34
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.22
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.17
+       }
+      ],
+      "optional": [
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": 0.1
+       },
+       {
+        "name": "Blue Buff",
+        "delta": 0.16
+       }
+      ]
+     },
+     {
+      "unit": "Seraphine",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Void Staff",
+        "delta": -0.96
+       },
+       {
+        "name": "Morellonomicon",
+        "delta": -0.69
+       }
+      ],
+      "optional": []
+     },
+     {
+      "unit": "Gragas",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.84
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.56
+       }
+      ],
+      "optional": [
+       {
+        "name": "Spirit Visage",
+        "delta": -0.33
+       },
+       {
+        "name": "Protector's Vow",
+        "delta": -0.29
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Seraphine",
+      "item": "Blighting Jewel",
+      "delta": 1.02
+     },
+     {
+      "unit": "Evelynn",
+      "item": "Lich Bane",
+      "delta": 0.66
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Ahri",
+       "Dr. Mundo"
+      ],
+      "drop": [
+       "Akali (K/DA)",
+       "Seraphine",
+       "Ekko",
+       "Kai'Sa"
+      ],
+      "avp": 4.24,
+      "games": 8829
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "swiftstriker-kayle",
+      "name": "Swiftstriker Kayle",
+      "shared": 9
+     },
+     {
+      "slug": "vertical-beach-pop-taliyah",
+      "name": "Vertical Beach Pop (Taliyah)",
+      "shared": 8
+     },
+     {
+      "slug": "malzahar-reroll",
+      "name": "Malzahar Reroll",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.055,
+    "stuck8": null
+   }
   },
   {
    "id": "evelynn-reroll",
@@ -7999,7 +9346,272 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Neeko19.png"
     }
    ],
-   "code": "0240341341c3fe4123ec42740a000000TFTSet19"
+   "code": "0240341341c3fe4123ec42740a000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 7)",
+    "rerollUnit": "Evelynn",
+    "rerollLevel": 7,
+    "carry": "Evelynn",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Evelynn).",
+      "Afhænger meget af Jeweled Gauntlet på Evelynn."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 7: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Evelynn.",
+     "Byg Jeweled Gauntlet (Sparring Gloves + Needlessly Large Rod) først og giv den til Evelynn.",
+     "Jeweled Gauntlet er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Akali (K/DA) (12 unique star levels of K/DA without True Damage Akali unlocked.), Evelynn (3 unique K/DA or Renegade champions.), Seraphine (Reroll 4 times before Stage 2 Carousel.).",
+     "Får du tilbudt Blighting Jewel, er det et stærkt valg på Seraphine.",
+     "High-roll-comp: den vinder meget, når den rammer, men er afhængig af at finde de rigtige units i tide."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Leona",
+       "Lillia",
+       "Neeko",
+       "Seraphine"
+      ],
+      "avp": 5.39,
+      "share": 0.257
+     },
+     {
+      "level": 8,
+      "units": [
+       "Akali (K/DA)",
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Leona",
+       "Lillia",
+       "Neeko",
+       "Seraphine"
+      ],
+      "avp": 2.56,
+      "share": 0.4535
+     },
+     {
+      "level": 9,
+      "units": [
+       "Akali (K/DA)",
+       "Dr. Mundo",
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Leona",
+       "Lillia",
+       "Neeko",
+       "Seraphine"
+      ],
+      "avp": 1.65,
+      "share": 0.2488
+     },
+     {
+      "level": 10,
+      "units": [
+       "Akali (K/DA)",
+       "Dr. Mundo",
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Leona",
+       "Lillia",
+       "Mel",
+       "Neeko",
+       "Seraphine"
+      ],
+      "avp": 1.42,
+      "share": 0.0391
+     }
+    ],
+    "components": [
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Hand of Justice",
+       "Infinity Edge"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 3,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Morellonomicon",
+       "Guinsoo's Rageblade"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 5,
+      "forItems": [
+       "Hand of Justice",
+       "Spear of Shojin",
+       "Void Staff",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Spear of Shojin",
+       "Infinity Edge"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 3,
+      "forItems": [
+       "Void Staff",
+       "Guinsoo's Rageblade",
+       "Kraken's Fury"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 4,
+      "forItems": [
+       "Morellonomicon",
+       "Warmog's Armor",
+       "Spirit Visage"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Evelynn",
+     "item": "Jeweled Gauntlet",
+     "components": [
+      "Sparring Gloves",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Evelynn",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.48
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.71
+       },
+       {
+        "name": "Striker's Flail",
+        "delta": -0.7
+       }
+      ],
+      "optional": [
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": 0.03
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": 0.34
+       },
+       {
+        "name": "Edge of Night",
+        "delta": 0.55
+       }
+      ]
+     },
+     {
+      "unit": "Seraphine",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Void Staff",
+        "delta": -0.87
+       },
+       {
+        "name": "Morellonomicon",
+        "delta": -0.66
+       }
+      ],
+      "optional": []
+     },
+     {
+      "unit": "Gragas",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.81
+       }
+      ],
+      "optional": [
+       {
+        "name": "Bramble Vest",
+        "delta": -0.5
+       },
+       {
+        "name": "Steadfast Heart",
+        "delta": -0.5
+       },
+       {
+        "name": "Protector's Vow",
+        "delta": -0.41
+       },
+       {
+        "name": "Dragon's Claw",
+        "delta": -0.2
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Seraphine",
+      "item": "Blighting Jewel",
+      "delta": 0.64
+     },
+     {
+      "unit": "Gragas",
+      "item": "Mogul's Mail",
+      "delta": 0.49
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 9
+     },
+     {
+      "slug": "swiftstriker-kayle",
+      "name": "Swiftstriker Kayle",
+      "shared": 9
+     },
+     {
+      "slug": "vertical-ionic-spark-jinx",
+      "name": "Vertical Ionic Spark (Jinx)",
+      "shared": 9
+     }
+    ],
+    "eighth": 0.06,
+    "stuck8": null
+   }
   },
   {
    "id": "renekton-reroll",
@@ -8121,7 +9733,281 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     }
    ],
-   "code": "024243f24074004113f4442438000000TFTSet19"
+   "code": "024243f24074004113f4442438000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 6)",
+    "rerollUnit": "Renekton",
+    "rerollLevel": 6,
+    "carry": "Renekton",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Renekton).",
+      "Afhænger meget af Infinity Edge på Renekton."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 6: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Renekton.",
+     "Renekton gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Infinity Edge (B.F. Sword + Sparring Gloves) først og giv den til Renekton.",
+     "Infinity Edge er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Ashe (A Beach Pop champion with 2 items.), Galio (Have the required number of Bodyguard, Juggernaut, or Frontman traits active.), Zac (5 unique Beach Pop or Juggernaut champions.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Renekton."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Ashe",
+       "Bard",
+       "Galio",
+       "Jax",
+       "K'Sante",
+       "Renekton",
+       "Zac"
+      ],
+      "avp": 5.07,
+      "share": 0.3284
+     },
+     {
+      "level": 8,
+      "units": [
+       "Ashe",
+       "Bard",
+       "Galio",
+       "Jax",
+       "K'Sante",
+       "Renekton",
+       "Vi",
+       "Zac"
+      ],
+      "avp": 2.85,
+      "share": 0.4871
+     },
+     {
+      "level": 9,
+      "units": [
+       "Ashe",
+       "Bard",
+       "Galio",
+       "Jax",
+       "K'Sante",
+       "Renekton",
+       "Vi",
+       "Zac",
+       "Zeri"
+      ],
+      "avp": 1.99,
+      "share": 0.1681
+     }
+    ],
+    "components": [
+     {
+      "name": "B.F. Sword",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Sterak's Gage",
+       "Bloodthirster",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Infinity Edge",
+       "Hand of Justice",
+       "Last Whisper"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 3,
+      "forItems": [
+       "Sterak's Gage",
+       "Warmog's Armor"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 2,
+      "forItems": [
+       "Hand of Justice",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 5,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Last Whisper",
+       "Red Buff",
+       "Titan's Resolve"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 2,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Crownguard"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Renekton",
+     "item": "Infinity Edge",
+     "components": [
+      "B.F. Sword",
+      "Sparring Gloves"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Renekton",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.41
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": -0.28
+       },
+       {
+        "name": "Sterak's Gage",
+        "delta": -0.24
+       }
+      ],
+      "optional": [
+       {
+        "name": "Bloodthirster",
+        "delta": 0.17
+       }
+      ]
+     },
+     {
+      "unit": "Ashe",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Last Whisper",
+        "delta": -0.43
+       },
+       {
+        "name": "Red Buff",
+        "delta": -0.34
+       }
+      ],
+      "optional": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.24
+       },
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": 0
+       }
+      ]
+     },
+     {
+      "unit": "Zac",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.29
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.29
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.23
+       }
+      ],
+      "optional": [
+       {
+        "name": "Spirit Visage",
+        "delta": -0.22
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Renekton",
+      "item": "Gold Collector",
+      "delta": 0.33
+     },
+     {
+      "unit": "Ashe",
+      "item": "Gold Collector",
+      "delta": 0.33
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Taric",
+       "Graves"
+      ],
+      "drop": [
+       "Jax",
+       "K'Sante",
+       "Vi"
+      ],
+      "avp": 4.17,
+      "games": 7354
+     },
+     {
+      "add": [
+       "Swain",
+       "Taric",
+       "Zoe",
+       "Illaoi"
+      ],
+      "drop": [
+       "Jax",
+       "K'Sante",
+       "Bard",
+       "Vi"
+      ],
+      "avp": 4.19,
+      "games": 6377
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "vertical-heartsteel",
+      "name": "Vertical Heartsteel",
+      "shared": 9
+     },
+     {
+      "slug": "viego-reroll",
+      "name": "Viego Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "bodyguard-zeri",
+      "name": "Bodyguard Zeri",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.032,
+    "stuck8": null
+   }
   },
   {
    "id": "ashe-reroll",
@@ -8233,7 +10119,251 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ziggs19.png"
     }
    ],
-   "code": "023f23f043044441642e44243f000000TFTSet19"
+   "code": "023f23f043044441642e44243f000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 6)",
+    "rerollUnit": "Ashe",
+    "rerollLevel": 6,
+    "carry": "Ashe",
+    "difficulty": {
+     "level": 2,
+     "label": "Mellem",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Ashe).",
+      "Kræver at du låser op: Ashe, Lulu, Syndra, Zac.",
+      "Afhænger meget af Infinity Edge på Ashe."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 6: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Ashe.",
+     "Ashe gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Infinity Edge (B.F. Sword + Sparring Gloves) først og giv den til Ashe.",
+     "Infinity Edge er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Ashe (A Beach Pop champion with 2 items.), Lulu (Have your Hyperpop champions cast 10 times with the trait active.), Syndra (Field the required number of unique star levels of Beach Pop or Choreographer.), Zac (5 unique Beach Pop or Juggernaut champions.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Ashe."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Annie",
+       "Ashe",
+       "Lulu",
+       "Syndra",
+       "Taric",
+       "Zac",
+       "Ziggs"
+      ],
+      "avp": 4.58,
+      "share": 0.3575
+     },
+     {
+      "level": 8,
+      "units": [
+       "Annie",
+       "Ashe",
+       "Lulu",
+       "Syndra",
+       "Taric",
+       "Yorick",
+       "Zac",
+       "Ziggs"
+      ],
+      "avp": 3,
+      "share": 0.4493
+     },
+     {
+      "level": 9,
+      "units": [
+       "Annie",
+       "Ashe",
+       "Lulu",
+       "Syndra",
+       "Taliyah",
+       "Taric",
+       "Yorick",
+       "Zac",
+       "Ziggs"
+      ],
+      "avp": 2.1,
+      "share": 0.1744
+     }
+    ],
+    "components": [
+     {
+      "name": "B.F. Sword",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Deathblade",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Infinity Edge",
+       "Last Whisper",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 1,
+      "forItems": [
+       "Last Whisper"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Crownguard"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 3,
+      "forItems": [
+       "Crownguard",
+       "Archangel's Staff",
+       "Jeweled Gauntlet"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Ashe",
+     "item": "Infinity Edge",
+     "components": [
+      "B.F. Sword",
+      "Sparring Gloves"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Ashe",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.41
+       },
+       {
+        "name": "Deathblade",
+        "delta": -0.39
+       },
+       {
+        "name": "Last Whisper",
+        "delta": -0.27
+       }
+      ],
+      "optional": [
+       {
+        "name": "Kraken's Fury",
+        "delta": 0.06
+       },
+       {
+        "name": "Giant Slayer",
+        "delta": 0.07
+       },
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": 0.6
+       }
+      ]
+     },
+     {
+      "unit": "Annie",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.82
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.47
+       }
+      ],
+      "optional": [
+       {
+        "name": "Spirit Visage",
+        "delta": -0.08
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.07
+       }
+      ]
+     },
+     {
+      "unit": "Lulu",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.49
+       },
+       {
+        "name": "Archangel's Staff",
+        "delta": -0.42
+       },
+       {
+        "name": "Blue Buff",
+        "delta": -0.35
+       }
+      ],
+      "optional": []
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Ashe",
+      "item": "Gold Collector",
+      "delta": 0.45
+     },
+     {
+      "unit": "Annie",
+      "item": "Hullcrusher",
+      "delta": 0.33
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 7
+     },
+     {
+      "slug": "trickshot-draven",
+      "name": "Trickshot Draven",
+      "shared": 7
+     },
+     {
+      "slug": "vertical-heartsteel",
+      "name": "Vertical Heartsteel",
+      "shared": 7
+     }
+    ],
+    "eighth": 0.036,
+    "stuck8": null
+   }
   },
   {
    "id": "vertical-beach-pop-taliyah",
@@ -8349,7 +10479,330 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zoe19.png"
     }
    ],
-   "code": "0244243042442f42e441405445000000TFTSet19"
+   "code": "0244243042442f42e441405445000000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Taliyah",
+    "difficulty": {
+     "level": 3,
+     "label": "Svær",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god.",
+      "Kræver at du låser op: Pyke, Syndra, Taliyah, Zac."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Byg Jeweled Gauntlet (Sparring Gloves + Needlessly Large Rod) først og giv den til Taliyah.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,20, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Pyke (Have 85 or more gold at the end of combat.), Syndra (Field the required number of unique star levels of Beach Pop or Choreographer.), Taliyah (A champion of each cost starts in a Beach Pop hex.), Zac (5 unique Beach Pop or Juggernaut champions.).",
+     "Får du tilbudt Titanic Hydra, er det et stærkt valg på Graves."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Ashe",
+       "Graves",
+       "Renekton",
+       "Syndra",
+       "Taric",
+       "Zac",
+       "Zoe"
+      ],
+      "avp": 5.22,
+      "share": 0.0524
+     },
+     {
+      "level": 8,
+      "units": [
+       "Graves",
+       "Illaoi",
+       "Renekton",
+       "Syndra",
+       "Taliyah",
+       "Taric",
+       "Yuumi",
+       "Zac"
+      ],
+      "avp": 5.27,
+      "share": 0.3449
+     },
+     {
+      "level": 9,
+      "units": [
+       "Graves",
+       "Illaoi",
+       "Pyke",
+       "Renekton",
+       "Syndra",
+       "Taliyah",
+       "Taric",
+       "Yuumi",
+       "Zac"
+      ],
+      "avp": 3.25,
+      "share": 0.4811
+     },
+     {
+      "level": 10,
+      "units": [
+       "Graves",
+       "Illaoi",
+       "Pyke",
+       "Renekton",
+       "Syndra",
+       "Taliyah",
+       "Taric",
+       "Yuumi",
+       "Zac",
+       "Zoe"
+      ],
+      "avp": 2.6,
+      "share": 0.1175
+     }
+    ],
+    "components": [
+     {
+      "name": "Sparring Gloves",
+      "count": 2,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Hand of Justice"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 4,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Rabadon's Deathcap",
+       "Morellonomicon"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 4,
+      "forItems": [
+       "Spear of Shojin",
+       "Spirit Visage",
+       "Hand of Justice",
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Spear of Shojin",
+       "Sterak's Gage",
+       "Bloodthirster"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Bloodthirster"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Taliyah",
+     "item": "Jeweled Gauntlet",
+     "components": [
+      "Sparring Gloves",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Taliyah",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.28
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.1
+       }
+      ],
+      "optional": [
+       {
+        "name": "Blue Buff",
+        "delta": -0.15
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": 0.07
+       },
+       {
+        "name": "Void Staff",
+        "delta": 0.12
+       }
+      ]
+     },
+     {
+      "unit": "Zac",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.38
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.34
+       }
+      ],
+      "optional": [
+       {
+        "name": "Sunfire Cape",
+        "delta": -0.2
+       },
+       {
+        "name": "Protector's Vow",
+        "delta": -0.2
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.14
+       }
+      ]
+     },
+     {
+      "unit": "Graves",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Hand of Justice",
+        "delta": -0.28
+       },
+       {
+        "name": "Sterak's Gage",
+        "delta": -0.22
+       }
+      ],
+      "optional": [
+       {
+        "name": "Edge of Night",
+        "delta": -0.25
+       },
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.24
+       },
+       {
+        "name": "Last Whisper",
+        "delta": -0.23
+       },
+       {
+        "name": "Infinity Edge",
+        "delta": -0.22
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Graves",
+      "item": "Titanic Hydra",
+      "delta": 0.63
+     },
+     {
+      "unit": "Zac",
+      "item": "Mogul's Mail",
+      "delta": 0.29
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Vi",
+       "Nidalee",
+       "Nunu & Willump",
+       "Rell"
+      ],
+      "drop": [
+       "Taric",
+       "Yuumi",
+       "Illaoi",
+       "Zoe"
+      ],
+      "avp": 3.14,
+      "games": 5672
+     },
+     {
+      "add": [
+       "Ashe",
+       "Nunu & Willump"
+      ],
+      "drop": [
+       "Graves",
+       "Yuumi",
+       "Illaoi",
+       "Zoe"
+      ],
+      "avp": 3.32,
+      "games": 4390
+     },
+     {
+      "add": [
+       "Garen",
+       "Ashe",
+       "Nidalee"
+      ],
+      "drop": [
+       "Renekton",
+       "Yuumi",
+       "Illaoi",
+       "Zoe"
+      ],
+      "avp": 3.48,
+      "games": 12705
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "r-b-sona",
+      "name": "R&B Sona",
+      "shared": 9
+     },
+     {
+      "slug": "ziggs-reroll",
+      "name": "Ziggs Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "neeko-reroll",
+      "name": "Neeko Reroll",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.05,
+    "stuck8": {
+     "share": 0.2512,
+     "avp": 5.2
+    }
+   }
   },
   {
    "id": "classical-jhin",
@@ -8475,7 +10928,239 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nasus19.png"
     }
    ],
-   "code": "0240840043241543a41141942a000000TFTSet19"
+   "code": "0240840043241543a41141942a000000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Jhin",
+    "difficulty": {
+     "level": 3,
+     "label": "Svær",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god.",
+      "Kræver at du låser op: Galio, Nasus, Smeech, Thresh, Vladimir.",
+      "Slutboardet indeholder en 7-cost, som er svær at få fat i.",
+      "Populær (8,0% af alle boards), så du deler ofte units med andre."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Jhin gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Infinity Edge (B.F. Sword + Sparring Gloves) først og giv den til Jhin.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,36, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Galio (Have the required number of Bodyguard, Juggernaut, or Frontman traits active.), Nasus (Equip the required number of items to a Classical champion.), Smeech (Activate 9 or more non-unique traits.), Thresh (Enemies spend 275 seconds Captivated by Classical.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Jhin.",
+     "High-roll-comp: den vinder meget, når den rammer, men er afhængig af at finde de rigtige units i tide.",
+     "Hold øje med de andre spilleres boards: spiller 2 eller flere den samme comp, så skift til en pivot."
+    ],
+    "boards": [
+     {
+      "level": 8,
+      "units": [
+       "Galio",
+       "Jhin",
+       "K'Sante",
+       "Lucian",
+       "Mel",
+       "Nasus",
+       "Thresh",
+       "Vladimir"
+      ],
+      "avp": 5.37,
+      "share": 0.3249
+     },
+     {
+      "level": 9,
+      "units": [
+       "Galio",
+       "Jhin",
+       "K'Sante",
+       "Lucian",
+       "Mel",
+       "Nasus",
+       "Smeech",
+       "Thresh",
+       "Vladimir"
+      ],
+      "avp": 2.6,
+      "share": 0.5116
+     },
+     {
+      "level": 10,
+      "units": [
+       "Galio",
+       "Jhin",
+       "K'Sante",
+       "Lucian",
+       "Mel",
+       "Nasus",
+       "Rell",
+       "Smeech",
+       "Thresh",
+       "Vladimir"
+      ],
+      "avp": 1.66,
+      "share": 0.1447
+     }
+    ],
+    "components": [
+     {
+      "name": "B.F. Sword",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Deathblade",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 2,
+      "forItems": [
+       "Infinity Edge",
+       "Last Whisper"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 2,
+      "forItems": [
+       "Last Whisper",
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 3,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Crownguard"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 2,
+      "forItems": [
+       "Spirit Visage",
+       "Morellonomicon"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Jhin",
+     "item": "Infinity Edge",
+     "components": [
+      "B.F. Sword",
+      "Sparring Gloves"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Jhin",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.33
+       }
+      ],
+      "optional": [
+       {
+        "name": "Last Whisper",
+        "delta": -0.19
+       },
+       {
+        "name": "Deathblade",
+        "delta": -0.16
+       },
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": 0.06
+       }
+      ]
+     },
+     {
+      "unit": "Thresh",
+      "role": "fighter",
+      "damage": "ap",
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.55
+       }
+      ],
+      "optional": [
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.16
+       }
+      ]
+     },
+     {
+      "unit": "Mel",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.2
+       },
+       {
+        "name": "Morellonomicon",
+        "delta": -0.1
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Jhin",
+      "item": "Gold Collector",
+      "delta": 0.56
+     },
+     {
+      "unit": "Smeech",
+      "item": "Gold Collector",
+      "delta": 0.36
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 7
+     },
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 6
+     },
+     {
+      "slug": "ashe-reroll",
+      "name": "Ashe Reroll",
+      "shared": 6
+     }
+    ],
+    "eighth": 0.075,
+    "stuck8": {
+     "share": 0.3279,
+     "avp": 5.36
+    }
+   }
   },
   {
    "id": "qiyana-reroll",
@@ -8588,7 +11273,307 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kennen19.png"
     }
    ],
-   "code": "024213fe3fc40340f4113f3000000000TFTSet19"
+   "code": "024213fe3fc40340f4113f3000000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 6)",
+    "rerollUnit": "Qiyana",
+    "rerollLevel": 6,
+    "carry": "Qiyana",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Qiyana)."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 6: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Qiyana.",
+     "Qiyana gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Hand of Justice (Tear of the Goddess + Sparring Gloves) først og giv den til Qiyana.",
+     "Husk at låse op: Evelynn (3 unique K/DA or Renegade champions.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Qiyana."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Graves",
+       "K'Sante",
+       "Kennen",
+       "Qiyana"
+      ],
+      "avp": 5.1,
+      "share": 0.3914
+     },
+     {
+      "level": 8,
+      "units": [
+       "Aurora",
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Graves",
+       "K'Sante",
+       "Kennen",
+       "Qiyana"
+      ],
+      "avp": 3.57,
+      "share": 0.3994
+     },
+     {
+      "level": 9,
+      "units": [
+       "Aurora",
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Graves",
+       "K'Sante",
+       "Kennen",
+       "Pyke",
+       "Qiyana"
+      ],
+      "avp": 2.27,
+      "share": 0.1746
+     },
+     {
+      "level": 10,
+      "units": [
+       "Akali (True Damage)",
+       "Aurora",
+       "Ekko",
+       "Evelynn",
+       "Gragas",
+       "Graves",
+       "K'Sante",
+       "Kennen",
+       "Pyke",
+       "Qiyana"
+      ],
+      "avp": 1.55,
+      "share": 0.0333
+     }
+    ],
+    "components": [
+     {
+      "name": "Tear of the Goddess",
+      "count": 4,
+      "forItems": [
+       "Hand of Justice",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 5,
+      "forItems": [
+       "Hand of Justice",
+       "Jeweled Gauntlet",
+       "Last Whisper"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 4,
+      "forItems": [
+       "Edge of Night",
+       "Deathblade",
+       "Sterak's Gage"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 2,
+      "forItems": [
+       "Edge of Night",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 3,
+      "forItems": [
+       "Rabadon's Deathcap",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Evenshroud"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Qiyana",
+     "item": "Hand of Justice",
+     "components": [
+      "Tear of the Goddess",
+      "Sparring Gloves"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Qiyana",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Hand of Justice",
+        "delta": -0.33
+       },
+       {
+        "name": "Edge of Night",
+        "delta": -0.21
+       }
+      ],
+      "optional": [
+       {
+        "name": "Deathblade",
+        "delta": 0.04
+       }
+      ]
+     },
+     {
+      "unit": "Evelynn",
+      "role": "carry",
+      "damage": "ap",
+      "needs": null,
+      "core": [
+       {
+        "name": "Striker's Flail",
+        "delta": -0.71
+       },
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.28
+       },
+       {
+        "name": "Nashor's Tooth",
+        "delta": -0.61
+       }
+      ],
+      "optional": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.13
+       }
+      ]
+     },
+     {
+      "unit": "Gragas",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Evenshroud",
+        "delta": -0.61
+       },
+       {
+        "name": "Sunfire Cape",
+        "delta": -0.62
+       }
+      ],
+      "optional": [
+       {
+        "name": "Crownguard",
+        "delta": -0.17
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.04
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": 0.09
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Qiyana",
+      "item": "Gold Collector",
+      "delta": 0.39
+     },
+     {
+      "unit": "Evelynn",
+      "item": "Dawncore",
+      "delta": 0.33
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Akali (True Damage)",
+       "Leona"
+      ],
+      "drop": [
+       "Kennen",
+       "Graves",
+       "Aurora"
+      ],
+      "avp": 2.32,
+      "games": 9129
+     },
+     {
+      "add": [
+       "Samira",
+       "Akali (True Damage)",
+       "Pyke"
+      ],
+      "drop": [
+       "Kennen",
+       "K'Sante",
+       "Graves"
+      ],
+      "avp": 3.48,
+      "games": 5601
+     },
+     {
+      "add": [
+       "Akali (True Damage)",
+       "Yasuo",
+       "Senna",
+       "Pyke"
+      ],
+      "drop": [
+       "Gragas",
+       "Kennen",
+       "K'Sante",
+       "Aurora"
+      ],
+      "avp": 3.81,
+      "games": 5819
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "vertical-beach-pop-taliyah",
+      "name": "Vertical Beach Pop (Taliyah)",
+      "shared": 6
+     },
+     {
+      "slug": "viego-reroll",
+      "name": "Viego Reroll",
+      "shared": 6
+     },
+     {
+      "slug": "vertical-choreographer-viego",
+      "name": "Vertical Choreographer (Viego)",
+      "shared": 6
+     }
+    ],
+    "eighth": 0.053,
+    "stuck8": null
+   }
   },
   {
    "id": "choreographer-ahri",
@@ -8722,7 +11707,301 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Viego19.png"
     }
    ],
-   "code": "023e94014124113ee41843e4393fb000TFTSet19"
+   "code": "023e94014124113ee41843e4393fb000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Ahri",
+    "difficulty": {
+     "level": 2,
+     "label": "Mellem",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Byg Jeweled Gauntlet (Sparring Gloves + Needlessly Large Rod) først og giv den til Ahri.",
+     "Husk at låse op: Alune (4 unique Heartsteel or Prodigy champions.).",
+     "Får du tilbudt Manazane, er det et stærkt valg på Ahri."
+    ],
+    "boards": [
+     {
+      "level": 8,
+      "units": [
+       "Ahri",
+       "Alune",
+       "Garen",
+       "K'Sante",
+       "Leona",
+       "Malzahar",
+       "Viego",
+       "Yone"
+      ],
+      "avp": 4.88,
+      "share": 0.4395
+     },
+     {
+      "level": 9,
+      "units": [
+       "Ahri",
+       "Alune",
+       "Dr. Mundo",
+       "Garen",
+       "K'Sante",
+       "Leona",
+       "Malzahar",
+       "Nidalee",
+       "Yone"
+      ],
+      "avp": 2.72,
+      "share": 0.4437
+     },
+     {
+      "level": 10,
+      "units": [
+       "Ahri",
+       "Alune",
+       "Dr. Mundo",
+       "Garen",
+       "K'Sante",
+       "Leona",
+       "Malzahar",
+       "Nidalee",
+       "Viego",
+       "Yone"
+      ],
+      "avp": 1.75,
+      "share": 0.1013
+     }
+    ],
+    "components": [
+     {
+      "name": "Sparring Gloves",
+      "count": 1,
+      "forItems": [
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 5,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Rabadon's Deathcap",
+       "Morellonomicon",
+       "Crownguard"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 3,
+      "forItems": [
+       "Spear of Shojin",
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Spear of Shojin",
+       "Sterak's Gage"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 3,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Crownguard"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Ahri",
+     "item": "Jeweled Gauntlet",
+     "components": [
+      "Sparring Gloves",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Ahri",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.35
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.33
+       }
+      ],
+      "optional": [
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.17
+       },
+       {
+        "name": "Striker's Flail",
+        "delta": -0.17
+       },
+       {
+        "name": "Nashor's Tooth",
+        "delta": -0.09
+       }
+      ]
+     },
+     {
+      "unit": "Garen",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Sterak's Gage",
+        "delta": -0.62
+       },
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.34
+       }
+      ],
+      "optional": [
+       {
+        "name": "Spirit Visage",
+        "delta": -0.14
+       }
+      ]
+     },
+     {
+      "unit": "Alune",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Morellonomicon",
+        "delta": -0.5
+       },
+       {
+        "name": "Void Staff",
+        "delta": -0.32
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.29
+       }
+      ],
+      "optional": [
+       {
+        "name": "Adaptive Helm",
+        "delta": -0.32
+       },
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.25
+       },
+       {
+        "name": "Red Buff",
+        "delta": -0.24
+       },
+       {
+        "name": "Nashor's Tooth",
+        "delta": -0.21
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Ahri",
+      "item": "Manazane",
+      "delta": 0.46
+     },
+     {
+      "unit": "Yone",
+      "item": "Zhonya's Paradox",
+      "delta": 0.34
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Aphelios",
+       "Nidalee",
+       "Twisted Fate"
+      ],
+      "drop": [
+       "Malzahar",
+       "Yone",
+       "Viego"
+      ],
+      "avp": 3.36,
+      "games": 31796
+     },
+     {
+      "add": [
+       "Nidalee",
+       "Baron Nashor"
+      ],
+      "drop": [
+       "K'Sante",
+       "Yone",
+       "Viego"
+      ],
+      "avp": 3.75,
+      "games": 7388
+     },
+     {
+      "add": [
+       "Nidalee",
+       "Syndra",
+       "Lillia"
+      ],
+      "drop": [
+       "K'Sante",
+       "Alune",
+       "Malzahar",
+       "Yone"
+      ],
+      "avp": 4.4,
+      "games": 5795
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "vertical-beach-pop-taliyah",
+      "name": "Vertical Beach Pop (Taliyah)",
+      "shared": 8
+     },
+     {
+      "slug": "arcanist-ahri",
+      "name": "Arcanist Ahri",
+      "shared": 8
+     },
+     {
+      "slug": "r-b-sona",
+      "name": "R&B Sona",
+      "shared": 7
+     }
+    ],
+    "eighth": 0.075,
+    "stuck8": null
+   }
   },
   {
    "id": "viego-reroll",
@@ -8831,7 +12110,271 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayn19.png"
     }
    ],
-   "code": "024393f743d3ef40e43e3f8401000000TFTSet19"
+   "code": "024393f743d3ef40e43e3f8401000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 7)",
+    "rerollUnit": "Viego",
+    "rerollLevel": 7,
+    "carry": "Viego",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Viego)."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 7: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Viego.",
+     "Viego gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Infinity Edge (B.F. Sword + Sparring Gloves) først og giv den til Viego.",
+     "Husk at låse op: Yasuo (6 unique star levels of True Damage or Slayer champions.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Viego."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Amumu",
+       "Briar",
+       "Camille",
+       "Kayn",
+       "Viego",
+       "Yasuo",
+       "Yone"
+      ],
+      "avp": 5.24,
+      "share": 0.3996
+     },
+     {
+      "level": 8,
+      "units": [
+       "Amumu",
+       "Briar",
+       "Camille",
+       "Garen",
+       "Kayn",
+       "Viego",
+       "Yasuo",
+       "Yone"
+      ],
+      "avp": 2.96,
+      "share": 0.4728
+     },
+     {
+      "level": 9,
+      "units": [
+       "Amumu",
+       "Briar",
+       "Camille",
+       "Garen",
+       "Kayn",
+       "Nidalee",
+       "Viego",
+       "Yasuo",
+       "Yone"
+      ],
+      "avp": 1.91,
+      "share": 0.1166
+     }
+    ],
+    "components": [
+     {
+      "name": "B.F. Sword",
+      "count": 5,
+      "forItems": [
+       "Infinity Edge",
+       "Edge of Night",
+       "Bloodthirster",
+       "Sterak's Gage"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Infinity Edge",
+       "Hand of Justice",
+       "Last Whisper"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 2,
+      "forItems": [
+       "Hand of Justice",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 4,
+      "forItems": [
+       "Edge of Night",
+       "Gargoyle Stoneplate",
+       "Titan's Resolve"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 3,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Bloodthirster"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 4,
+      "forItems": [
+       "Warmog's Armor",
+       "Spirit Visage",
+       "Sterak's Gage"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Viego",
+     "item": "Infinity Edge",
+     "components": [
+      "B.F. Sword",
+      "Sparring Gloves"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Viego",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.34
+       }
+      ],
+      "optional": [
+       {
+        "name": "Hand of Justice",
+        "delta": -0.15
+       },
+       {
+        "name": "Edge of Night",
+        "delta": 0.12
+       }
+      ]
+     },
+     {
+      "unit": "Amumu",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.48
+       }
+      ],
+      "optional": [
+       {
+        "name": "Spirit Visage",
+        "delta": -0.21
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.21
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.2
+       }
+      ]
+     },
+     {
+      "unit": "Briar",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.39
+       },
+       {
+        "name": "Sterak's Gage",
+        "delta": -0.42
+       },
+       {
+        "name": "Bloodthirster",
+        "delta": -0.25
+       }
+      ],
+      "optional": [
+       {
+        "name": "Hand of Justice",
+        "delta": -0.21
+       },
+       {
+        "name": "Edge of Night",
+        "delta": -0.18
+       },
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": 0.18
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Viego",
+      "item": "Gold Collector",
+      "delta": 0.58
+     },
+     {
+      "unit": "Amumu",
+      "item": "Horizon Focus",
+      "delta": 0.39
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Olaf",
+       "Kayle",
+       "Yorick",
+       "Mordekaiser"
+      ],
+      "drop": [
+       "Yasuo",
+       "Kayn",
+       "Yone",
+       "Camille",
+       "Garen"
+      ],
+      "avp": 4.31,
+      "games": 4730
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "renekton-reroll",
+      "name": "Renekton Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "vertical-heartsteel",
+      "name": "Vertical Heartsteel",
+      "shared": 8
+     },
+     {
+      "slug": "bodyguard-zeri",
+      "name": "Bodyguard Zeri",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.058,
+    "stuck8": null
+   }
   },
   {
    "id": "juggernaut-vayne",
@@ -8955,7 +12498,275 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Taric19.png"
     }
    ],
-   "code": "0244743f437442402420430435000000TFTSet19"
+   "code": "0244743f437442402420430435000000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Vayne",
+    "difficulty": {
+     "level": 3,
+     "label": "Svær",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god.",
+      "Populær (6,0% af alle boards), så du deler ofte units med andre."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Byg Guinsoo's Rageblade (Recurve Bow + Needlessly Large Rod) først og giv den til Vayne.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,51, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Pyke (Have 85 or more gold at the end of combat.), Vayne (5 unique star levels of Rock or Trickshot.), Zac (5 unique Beach Pop or Juggernaut champions.).",
+     "Får du tilbudt Titanic Hydra, er det et stærkt valg på Graves.",
+     "Hold øje med de andre spilleres boards: spiller 2 eller flere den samme comp, så skift til en pivot."
+    ],
+    "boards": [
+     {
+      "level": 8,
+      "units": [
+       "Gnar",
+       "Graves",
+       "Olaf",
+       "Pyke",
+       "Taric",
+       "Vayne",
+       "Yorick",
+       "Zac"
+      ],
+      "avp": 5.53,
+      "share": 0.2866
+     },
+     {
+      "level": 9,
+      "units": [
+       "Gnar",
+       "Graves",
+       "Olaf",
+       "Pyke",
+       "Taric",
+       "Twisted Fate",
+       "Vayne",
+       "Yorick",
+       "Zac"
+      ],
+      "avp": 3.18,
+      "share": 0.5147
+     },
+     {
+      "level": 10,
+      "units": [
+       "Gnar",
+       "Graves",
+       "Olaf",
+       "Pyke",
+       "Rell",
+       "Taric",
+       "Twisted Fate",
+       "Vayne",
+       "Yorick",
+       "Zac"
+      ],
+      "avp": 2.11,
+      "share": 0.182
+     }
+    ],
+    "components": [
+     {
+      "name": "Recurve Bow",
+      "count": 3,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Kraken's Fury"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 4,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Hextech Gunblade",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Kraken's Fury",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Infinity Edge",
+       "Sterak's Gage",
+       "Hextech Gunblade"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Hand of Justice",
+       "Striker's Flail",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Vayne",
+     "item": "Guinsoo's Rageblade",
+     "components": [
+      "Recurve Bow",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Vayne",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": -0.17
+       },
+       {
+        "name": "Kraken's Fury",
+        "delta": -0.22
+       }
+      ],
+      "optional": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.08
+       },
+       {
+        "name": "Last Whisper",
+        "delta": -0.08
+       },
+       {
+        "name": "Deathblade",
+        "delta": -0.05
+       }
+      ]
+     },
+     {
+      "unit": "Zac",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.23
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.29
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.17
+       }
+      ],
+      "optional": [
+       {
+        "name": "Sunfire Cape",
+        "delta": -0.23
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.15
+       }
+      ]
+     },
+     {
+      "unit": "Graves",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Sterak's Gage",
+        "delta": -0.34
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": -0.28
+       },
+       {
+        "name": "Striker's Flail",
+        "delta": -0.53
+       }
+      ],
+      "optional": [
+       {
+        "name": "Last Whisper",
+        "delta": -0.31
+       },
+       {
+        "name": "Quicksilver",
+        "delta": -0.3
+       },
+       {
+        "name": "Infinity Edge",
+        "delta": -0.27
+       },
+       {
+        "name": "Edge of Night",
+        "delta": -0.16
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Graves",
+      "item": "Titanic Hydra",
+      "delta": 0.74
+     },
+     {
+      "unit": "Twisted Fate",
+      "item": "Wit's End",
+      "delta": 0.57
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "k-da-akali",
+      "name": "K/DA Akali",
+      "shared": 8
+     },
+     {
+      "slug": "vertical-rock-vayne",
+      "name": "Vertical Rock (Vayne)",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.077,
+    "stuck8": {
+     "share": 0.309,
+     "avp": 5.51
+    }
+   }
   },
   {
    "id": "jax-reroll",
@@ -9064,7 +12875,268 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png"
     }
    ],
-   "code": "0240741141340f412438427000000000TFTSet19"
+   "code": "0240741141340f412438427000000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 6)",
+    "rerollUnit": "Jax",
+    "rerollLevel": 6,
+    "carry": "Jax",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Jax).",
+      "Afhænger meget af Titan's Resolve på Jax."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 6: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Jax.",
+     "Jax gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Titan's Resolve (Recurve Bow + Chain Vest) først og giv den til Jax.",
+     "Titan's Resolve er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Nasus (Equip the required number of items to a Classical champion.), Seraphine (Reroll 4 times before Stage 2 Carousel.).",
+     "Får du tilbudt Dawncore, er det et stærkt valg på Jax.",
+     "High-roll-comp: den vinder meget, når den rammer, men er afhængig af at finde de rigtige units i tide."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Jax",
+       "K'Sante",
+       "Kennen",
+       "Leona",
+       "Lillia",
+       "Nasus",
+       "Seraphine"
+      ],
+      "avp": 5.39,
+      "share": 0.2734
+     },
+     {
+      "level": 8,
+      "units": [
+       "Jax",
+       "K'Sante",
+       "Kennen",
+       "Leona",
+       "Lillia",
+       "Nasus",
+       "Seraphine",
+       "Vi"
+      ],
+      "avp": 2.43,
+      "share": 0.4211
+     },
+     {
+      "level": 9,
+      "units": [
+       "Jax",
+       "K'Sante",
+       "Kennen",
+       "Leona",
+       "Lillia",
+       "Nasus",
+       "Seraphine",
+       "Vi",
+       "Zeri"
+      ],
+      "avp": 1.48,
+      "share": 0.2484
+     },
+     {
+      "level": 10,
+      "units": [
+       "Akali (True Damage)",
+       "Ekko",
+       "Jax",
+       "K'Sante",
+       "Kennen",
+       "Leona",
+       "Lillia",
+       "Nasus",
+       "Senna",
+       "Yasuo"
+      ],
+      "avp": 1.95,
+      "share": 0.0547
+     }
+    ],
+    "components": [
+     {
+      "name": "Recurve Bow",
+      "count": 1,
+      "forItems": [
+       "Titan's Resolve"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 3,
+      "forItems": [
+       "Titan's Resolve",
+       "Crownguard",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 2,
+      "forItems": [
+       "Bloodthirster",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Bloodthirster",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 4,
+      "forItems": [
+       "Spear of Shojin",
+       "Spirit Visage",
+       "Hand of Justice"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 6,
+      "forItems": [
+       "Warmog's Armor",
+       "Spirit Visage"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Jax",
+     "item": "Titan's Resolve",
+     "components": [
+      "Recurve Bow",
+      "Chain Vest"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Jax",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.82
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.86
+       },
+       {
+        "name": "Bloodthirster",
+        "delta": -0.66
+       }
+      ],
+      "optional": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": 0.2
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": 0.4
+       }
+      ]
+     },
+     {
+      "unit": "Nasus",
+      "role": "fighter",
+      "damage": "ap",
+      "needs": null,
+      "core": [
+       {
+        "name": "Crownguard",
+        "delta": -0.61
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.5
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.39
+       }
+      ],
+      "optional": [
+       {
+        "name": "Steadfast Heart",
+        "delta": -0.24
+       },
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.09
+       }
+      ]
+     },
+     {
+      "unit": "Leona",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": null
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": null
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": null
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Jax",
+      "item": "Dawncore",
+      "delta": 0.78
+     },
+     {
+      "unit": "Nasus",
+      "item": "Lightshield Crest",
+      "delta": 0.37
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "vertical-heartsteel",
+      "name": "Vertical Heartsteel",
+      "shared": 8
+     },
+     {
+      "slug": "r-b-sona",
+      "name": "R&B Sona",
+      "shared": 7
+     },
+     {
+      "slug": "renekton-reroll",
+      "name": "Renekton Reroll",
+      "shared": 7
+     }
+    ],
+    "eighth": 0.069,
+    "stuck8": null
+   }
   },
   {
    "id": "vertical-choreographer-viego",
@@ -9163,7 +13235,239 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_RenataGlasc19.png"
     }
    ],
-   "code": "024394013e943e43d42342e3f7000000TFTSet19"
+   "code": "024394013e943e43d42342e3f7000000TFTSet19",
+   "guide": {
+    "style": "Fast 8",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Viego",
+    "difficulty": {
+     "level": 2,
+     "label": "Mellem",
+     "reasons": [
+      "Skal nå level 8 med en sund økonomi.",
+      "Afhænger meget af Infinity Edge på Viego."
+     ]
+    },
+    "tips": [
+     "Spil stærkt tidligt, gå til level 8 omkring stage 4-1 og rul derefter efter dine carries.",
+     "Viego gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Infinity Edge (B.F. Sword + Sparring Gloves) først og giv den til Viego.",
+     "Infinity Edge er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Renata Glasc (Equip the required number of items to a Classical or Choreographer champion.), Syndra (Field the required number of unique star levels of Beach Pop or Choreographer.), Yasuo (6 unique star levels of True Damage or Slayer champions.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Viego."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Ahri",
+       "Amumu",
+       "Briar",
+       "Syndra",
+       "Viego",
+       "Yasuo",
+       "Yone"
+      ],
+      "avp": 6.21,
+      "share": 0.26
+     },
+     {
+      "level": 8,
+      "units": [
+       "Ahri",
+       "Briar",
+       "Garen",
+       "Renata Glasc",
+       "Syndra",
+       "Viego",
+       "Yasuo",
+       "Yone"
+      ],
+      "avp": 4.35,
+      "share": 0.6195
+     },
+     {
+      "level": 9,
+      "units": [
+       "Aphelios",
+       "Garen",
+       "Kayn",
+       "Nidalee",
+       "Renata Glasc",
+       "Syndra",
+       "Viego",
+       "Yasuo",
+       "Yone"
+      ],
+      "avp": 3.4,
+      "share": 0.1169
+     }
+    ],
+    "components": [
+     {
+      "name": "B.F. Sword",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Edge of Night",
+       "Bloodthirster",
+       "Sterak's Gage"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Infinity Edge",
+       "Hand of Justice",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 2,
+      "forItems": [
+       "Hand of Justice",
+       "Archangel's Staff"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 3,
+      "forItems": [
+       "Edge of Night",
+       "Titan's Resolve",
+       "Sunfire Cape"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 1,
+      "forItems": [
+       "Titan's Resolve"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Bloodthirster",
+       "Evenshroud"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Viego",
+     "item": "Infinity Edge",
+     "components": [
+      "B.F. Sword",
+      "Sparring Gloves"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Viego",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.83
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": -0.6
+       }
+      ],
+      "optional": [
+       {
+        "name": "Sterak's Gage",
+        "delta": 0.15
+       },
+       {
+        "name": "Titan's Resolve",
+        "delta": 0.29
+       },
+       {
+        "name": "Bloodthirster",
+        "delta": 0.58
+       }
+      ]
+     },
+     {
+      "unit": "Briar",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Sterak's Gage",
+        "delta": -0.42
+       },
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.32
+       }
+      ],
+      "optional": [
+       {
+        "name": "Bloodthirster",
+        "delta": -0.16
+       }
+      ]
+     },
+     {
+      "unit": "Nidalee",
+      "role": "carry",
+      "damage": "ap",
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": null
+       },
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": null
+       },
+       {
+        "name": "Archangel's Staff",
+        "delta": null
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Viego",
+      "item": "Gold Collector",
+      "delta": 0.84
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "viego-reroll",
+      "name": "Viego Reroll",
+      "shared": 7
+     },
+     {
+      "slug": "renekton-reroll",
+      "name": "Renekton Reroll",
+      "shared": 6
+     },
+     {
+      "slug": "vertical-beach-pop-taliyah",
+      "name": "Vertical Beach Pop (Taliyah)",
+      "shared": 6
+     }
+    ],
+    "eighth": 0.088,
+    "stuck8": null
+   }
   },
   {
    "id": "malzahar-reroll",
@@ -9265,7 +13569,285 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Neeko19.png"
     }
    ],
-   "code": "024183fc3ee3f641741c3ef000000000TFTSet19"
+   "code": "024183fc3ee3f641741c3ef000000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 7)",
+    "rerollUnit": "Malzahar",
+    "rerollLevel": 7,
+    "carry": "Malzahar",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Malzahar).",
+      "Afhænger meget af Jeweled Gauntlet på Malzahar."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 7: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Malzahar.",
+     "Byg Jeweled Gauntlet (Sparring Gloves + Needlessly Large Rod) først og giv den til Malzahar.",
+     "Jeweled Gauntlet er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Alune (4 unique Heartsteel or Prodigy champions.).",
+     "Får du tilbudt Horizon Focus, er det et stærkt valg på Amumu."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Alune",
+       "Amumu",
+       "Braum",
+       "Ekko",
+       "Lux",
+       "Malzahar",
+       "Neeko"
+      ],
+      "avp": 5.38,
+      "share": 0.4646
+     },
+     {
+      "level": 8,
+      "units": [
+       "Alune",
+       "Amumu",
+       "Braum",
+       "Ekko",
+       "Leona",
+       "Lux",
+       "Malzahar",
+       "Neeko"
+      ],
+      "avp": 3.37,
+      "share": 0.4432
+     },
+     {
+      "level": 9,
+      "units": [
+       "Alune",
+       "Amumu",
+       "Braum",
+       "Dr. Mundo",
+       "Ekko",
+       "Leona",
+       "Lux",
+       "Malzahar",
+       "Neeko"
+      ],
+      "avp": 2.82,
+      "share": 0.0862
+     }
+    ],
+    "components": [
+     {
+      "name": "Sparring Gloves",
+      "count": 2,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Striker's Flail"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 4,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Hextech Gunblade",
+       "Morellonomicon",
+       "Crownguard"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 6,
+      "forItems": [
+       "Striker's Flail",
+       "Spirit Visage",
+       "Warmog's Armor",
+       "Morellonomicon"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 2,
+      "forItems": [
+       "Hextech Gunblade",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 3,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Crownguard"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Malzahar",
+     "item": "Jeweled Gauntlet",
+     "components": [
+      "Sparring Gloves",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Malzahar",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.46
+       },
+       {
+        "name": "Striker's Flail",
+        "delta": -0.36
+       }
+      ],
+      "optional": [
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.14
+       },
+       {
+        "name": "Archangel's Staff",
+        "delta": 0.01
+       },
+       {
+        "name": "Giant Slayer",
+        "delta": 0.03
+       }
+      ]
+     },
+     {
+      "unit": "Amumu",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.52
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.54
+       }
+      ],
+      "optional": []
+     },
+     {
+      "unit": "Alune",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Morellonomicon",
+        "delta": -0.72
+       }
+      ],
+      "optional": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.38
+       },
+       {
+        "name": "Blue Buff",
+        "delta": -0.36
+       },
+       {
+        "name": "Hextech Gunblade",
+        "delta": -0.33
+       },
+       {
+        "name": "Void Staff",
+        "delta": -0.29
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Amumu",
+      "item": "Horizon Focus",
+      "delta": 0.83
+     },
+     {
+      "unit": "Malzahar",
+      "item": "Eternal Pact",
+      "delta": 0.33
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Dr. Mundo",
+       "Baron Nashor"
+      ],
+      "drop": [
+       "Braum",
+       "Lux"
+      ],
+      "avp": 2.42,
+      "games": 4940
+     },
+     {
+      "add": [
+       "Leona",
+       "Baron Nashor",
+       "Dr. Mundo"
+      ],
+      "drop": [
+       "Braum",
+       "Neeko"
+      ],
+      "avp": 2.6,
+      "games": 16260
+     },
+     {
+      "add": [
+       "Baron Nashor",
+       "Dr. Mundo"
+      ],
+      "drop": [
+       "Neeko",
+       "Amumu"
+      ],
+      "avp": 2.84,
+      "games": 26166
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "bard-reroll",
+      "name": "Bard Reroll",
+      "shared": 9
+     },
+     {
+      "slug": "ziggs-reroll",
+      "name": "Ziggs Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "neeko-reroll",
+      "name": "Neeko Reroll",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.065,
+    "stuck8": null
+   }
   },
   {
    "id": "jazz-jinx",
@@ -9395,7 +13977,262 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lucian19.png"
     }
    ],
-   "code": "024094294003f04153f644141942a000TFTSet19"
+   "code": "024094294003f04153f644141942a000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Jinx",
+    "difficulty": {
+     "level": 3,
+     "label": "Svær",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god.",
+      "Slutboardet indeholder en 7-cost, som er svær at få fat i.",
+      "Afhænger meget af Guinsoo's Rageblade på Jinx."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Byg Guinsoo's Rageblade (Recurve Bow + Needlessly Large Rod) først og giv den til Jinx.",
+     "Guinsoo's Rageblade er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,51, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Galio (Have the required number of Bodyguard, Juggernaut, or Frontman traits active.), Jinx (3 items on an Ionic Spark or Hitmaker champion.), Smeech (Activate 9 or more non-unique traits.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Jinx."
+    ],
+    "boards": [
+     {
+      "level": 8,
+      "units": [
+       "Annie",
+       "Braum",
+       "Galio",
+       "Jinx",
+       "Lucian",
+       "Mel",
+       "Shyvana",
+       "Yuumi"
+      ],
+      "avp": 5.51,
+      "share": 0.3016
+     },
+     {
+      "level": 9,
+      "units": [
+       "Annie",
+       "Braum",
+       "Galio",
+       "Jinx",
+       "Lucian",
+       "Mel",
+       "Shyvana",
+       "Smeech",
+       "Yuumi"
+      ],
+      "avp": 3.2,
+      "share": 0.5245
+     },
+     {
+      "level": 10,
+      "units": [
+       "Annie",
+       "Braum",
+       "Galio",
+       "Jinx",
+       "Lucian",
+       "Mel",
+       "Rell",
+       "Shyvana",
+       "Smeech",
+       "Yuumi"
+      ],
+      "avp": 2.1,
+      "share": 0.1549
+     }
+    ],
+    "components": [
+     {
+      "name": "Recurve Bow",
+      "count": 3,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Last Whisper",
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 3,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Morellonomicon",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 2,
+      "forItems": [
+       "Infinity Edge",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Infinity Edge",
+       "Last Whisper",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Jinx",
+     "item": "Guinsoo's Rageblade",
+     "components": [
+      "Recurve Bow",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Jinx",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": -0.7
+       },
+       {
+        "name": "Last Whisper",
+        "delta": -0.35
+       }
+      ],
+      "optional": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.18
+       },
+       {
+        "name": "Kraken's Fury",
+        "delta": -0.07
+       },
+       {
+        "name": "Deathblade",
+        "delta": 0.04
+       }
+      ]
+     },
+     {
+      "unit": "Shyvana",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.61
+       }
+      ],
+      "optional": [
+       {
+        "name": "Steadfast Heart",
+        "delta": -0.23
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.22
+       },
+       {
+        "name": "Protector's Vow",
+        "delta": -0.19
+       }
+      ]
+     },
+     {
+      "unit": "Mel",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Morellonomicon",
+        "delta": -0.51
+       },
+       {
+        "name": "Void Staff",
+        "delta": -0.57
+       }
+      ],
+      "optional": [
+       {
+        "name": "Blue Buff",
+        "delta": -0.28
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.26
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.24
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Jinx",
+      "item": "Gold Collector",
+      "delta": 0.59
+     },
+     {
+      "unit": "Shyvana",
+      "item": "Mogul's Mail",
+      "delta": 0.47
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 9
+     },
+     {
+      "slug": "vertical-heartsteel",
+      "name": "Vertical Heartsteel",
+      "shared": 9
+     },
+     {
+      "slug": "vertical-ionic-spark-jinx",
+      "name": "Vertical Ionic Spark (Jinx)",
+      "shared": 9
+     }
+    ],
+    "eighth": 0.071,
+    "stuck8": {
+     "share": 0.3038,
+     "avp": 5.51
+    }
+   }
   },
   {
    "id": "vertical-pentakill-mordekaiser",
@@ -9503,7 +14340,290 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     }
    ],
-   "code": "0240d43f44744943840b3f0407000000TFTSet19"
+   "code": "0240d43f44744943840b3f0407000000TFTSet19",
+   "guide": {
+    "style": "Fast 8",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Mordekaiser",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Skal nå level 8 med en sund økonomi."
+     ]
+    },
+    "tips": [
+     "Spil stærkt tidligt, gå til level 8 omkring stage 4-1 og rul derefter efter dine carries.",
+     "Byg Bloodthirster (B.F. Sword + Negatron Cloak) først og giv den til Mordekaiser.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,72, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Mordekaiser (9 unique star levels of Pentakill.).",
+     "Får du tilbudt Statikk Shiv, er det et stærkt valg på Kayle."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Braum",
+       "Draven",
+       "Gnar",
+       "Mordekaiser",
+       "Olaf",
+       "Viego",
+       "Yorick"
+      ],
+      "avp": 5.32,
+      "share": 0.3165
+     },
+     {
+      "level": 8,
+      "units": [
+       "Annie",
+       "Braum",
+       "Draven",
+       "Gnar",
+       "Karthus",
+       "Mordekaiser",
+       "Olaf",
+       "Yorick"
+      ],
+      "avp": 4.12,
+      "share": 0.4783
+     },
+     {
+      "level": 9,
+      "units": [
+       "Dr. Mundo",
+       "Jax",
+       "Kayle",
+       "Leona",
+       "Mordekaiser",
+       "Olaf",
+       "Vi",
+       "Viego",
+       "Yorick"
+      ],
+      "avp": 3.52,
+      "share": 0.1899
+     }
+    ],
+    "components": [
+     {
+      "name": "B.F. Sword",
+      "count": 2,
+      "forItems": [
+       "Bloodthirster",
+       "Edge of Night"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Bloodthirster",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 3,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 4,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 2,
+      "forItems": [
+       "Edge of Night",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 3,
+      "forItems": [
+       "Warmog's Armor",
+       "Spirit Visage"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Mordekaiser",
+     "item": "Bloodthirster",
+     "components": [
+      "B.F. Sword",
+      "Negatron Cloak"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Mordekaiser",
+      "role": "fighter",
+      "damage": "mixed",
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.12
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.05
+       },
+       {
+        "name": "Edge of Night",
+        "delta": -0.01
+       }
+      ]
+     },
+     {
+      "unit": "Yorick",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.18
+       },
+       {
+        "name": "Sunfire Cape",
+        "delta": -0.41
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.2
+       }
+      ],
+      "optional": [
+       {
+        "name": "Dragon's Claw",
+        "delta": -0.17
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.12
+       }
+      ]
+     },
+     {
+      "unit": "Kayle",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": -0.28
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.35
+       }
+      ],
+      "optional": [
+       {
+        "name": "Red Buff",
+        "delta": -0.43
+       },
+       {
+        "name": "Void Staff",
+        "delta": -0.41
+       },
+       {
+        "name": "Hextech Gunblade",
+        "delta": -0.39
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Kayle",
+      "item": "Statikk Shiv",
+      "delta": 0.41
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Viego",
+       "Braum"
+      ],
+      "drop": [
+       "Karthus",
+       "Annie",
+       "Jax"
+      ],
+      "avp": 3.16,
+      "games": 5607
+     },
+     {
+      "add": [
+       "Zac",
+       "Taric",
+       "Ashe",
+       "Viego"
+      ],
+      "drop": [
+       "Vi",
+       "Karthus",
+       "Annie",
+       "Jax"
+      ],
+      "avp": 3.94,
+      "games": 7036
+     },
+     {
+      "add": [
+       "Viego",
+       "Briar",
+       "Amumu"
+      ],
+      "drop": [
+       "Vi",
+       "Karthus",
+       "Annie",
+       "Jax"
+      ],
+      "avp": 4.02,
+      "games": 2283
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "vertical-pentakill-kayle",
+      "name": "Vertical Pentakill (Kayle)",
+      "shared": 9
+     },
+     {
+      "slug": "r-b-sona",
+      "name": "R&B Sona",
+      "shared": 7
+     },
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 7
+     }
+    ],
+    "eighth": 0.057,
+    "stuck8": {
+     "share": 0.3057,
+     "avp": 5.72
+    }
+   }
   },
   {
    "id": "draven-reroll",
@@ -9616,7 +14736,303 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     }
    ],
-   "code": "023fa3f640a40543742d447441000000TFTSet19"
+   "code": "023fa3f640a40543742d447441000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 7)",
+    "rerollUnit": "Draven",
+    "rerollLevel": 7,
+    "carry": "Draven",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Draven).",
+      "Afhænger meget af Striker's Flail på Draven."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 7: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Draven.",
+     "Draven gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Infinity Edge (B.F. Sword + Sparring Gloves) først og giv den til Draven.",
+     "Striker's Flail er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Vayne (5 unique star levels of Rock or Trickshot.).",
+     "Får du tilbudt Gambler's Blade, er det et stærkt valg på Kai'Sa."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Braum",
+       "Draven",
+       "Illaoi",
+       "Kai'Sa",
+       "Olaf",
+       "Swain",
+       "Vayne"
+      ],
+      "avp": 5.35,
+      "share": 0.3296
+     },
+     {
+      "level": 8,
+      "units": [
+       "Braum",
+       "Draven",
+       "Illaoi",
+       "Kai'Sa",
+       "Olaf",
+       "Swain",
+       "Vayne",
+       "Yuumi"
+      ],
+      "avp": 2.95,
+      "share": 0.4589
+     },
+     {
+      "level": 9,
+      "units": [
+       "Braum",
+       "Draven",
+       "Illaoi",
+       "Kai'Sa",
+       "Olaf",
+       "Swain",
+       "Twisted Fate",
+       "Vayne",
+       "Yuumi"
+      ],
+      "avp": 1.82,
+      "share": 0.1827
+     }
+    ],
+    "components": [
+     {
+      "name": "B.F. Sword",
+      "count": 2,
+      "forItems": [
+       "Infinity Edge"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Striker's Flail",
+       "Last Whisper"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 3,
+      "forItems": [
+       "Blue Buff",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 4,
+      "forItems": [
+       "Striker's Flail",
+       "Warmog's Armor",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Kraken's Fury"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Draven",
+     "item": "Infinity Edge",
+     "components": [
+      "B.F. Sword",
+      "Sparring Gloves"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Draven",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Infinity Edge",
+        "delta": -0.36
+       },
+       {
+        "name": "Striker's Flail",
+        "delta": -0.46
+       },
+       {
+        "name": "Blue Buff",
+        "delta": -0.34
+       }
+      ],
+      "optional": [
+       {
+        "name": "Deathblade",
+        "delta": 0.02
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": 0.16
+       },
+       {
+        "name": "Last Whisper",
+        "delta": 0.29
+       }
+      ]
+     },
+     {
+      "unit": "Braum",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.61
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.57
+       }
+      ],
+      "optional": [
+       {
+        "name": "Protector's Vow",
+        "delta": -0.29
+       },
+       {
+        "name": "Dragon's Claw",
+        "delta": -0.25
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.23
+       },
+       {
+        "name": "Sunfire Cape",
+        "delta": -0.15
+       }
+      ]
+     },
+     {
+      "unit": "Kai'Sa",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": -0.54
+       },
+       {
+        "name": "Last Whisper",
+        "delta": -0.89
+       },
+       {
+        "name": "Red Buff",
+        "delta": -0.94
+       }
+      ],
+      "optional": []
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Kai'Sa",
+      "item": "Gambler's Blade",
+      "delta": 0.52
+     },
+     {
+      "unit": "Draven",
+      "item": "Gold Collector",
+      "delta": 0.4
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Yorick",
+       "Twisted Fate",
+       "Vi",
+       "Ekko"
+      ],
+      "drop": [
+       "Illaoi",
+       "Swain",
+       "Olaf",
+       "Yuumi"
+      ],
+      "avp": 3.45,
+      "games": 6807
+     },
+     {
+      "add": [
+       "Yorick",
+       "Twisted Fate",
+       "Ekko",
+       "Vi"
+      ],
+      "drop": [
+       "Kai'Sa",
+       "Vayne",
+       "Swain",
+       "Olaf"
+      ],
+      "avp": 3.67,
+      "games": 8678
+     },
+     {
+      "add": [
+       "Twisted Fate",
+       "Gragas"
+      ],
+      "drop": [
+       "Swain",
+       "Olaf",
+       "Yuumi"
+      ],
+      "avp": 3.96,
+      "games": 15450
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "sett-reroll",
+      "name": "Sett Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "ezreal-reroll",
+      "name": "Ezreal Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "juggernaut-vayne",
+      "name": "Juggernaut Vayne",
+      "shared": 7
+     }
+    ],
+    "eighth": 0.078,
+    "stuck8": null
+   }
   },
   {
    "id": "swiftstriker-kayle",
@@ -9744,7 +15160,268 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     }
    ],
-   "code": "0242d40d44740043f3f441941442a000TFTSet19"
+   "code": "0242d40d44740043f3f441941442a000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Kayle",
+    "difficulty": {
+     "level": 3,
+     "label": "Svær",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god.",
+      "Slutboardet indeholder en 7-cost, som er svær at få fat i.",
+      "Afhænger meget af Jeweled Gauntlet på Kayle."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Byg Guinsoo's Rageblade (Recurve Bow + Needlessly Large Rod) først og giv den til Kayle.",
+     "Jeweled Gauntlet er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,20, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Galio (Have the required number of Bodyguard, Juggernaut, or Frontman traits active.), Kayle (4 unique Pentakill or Swiftstriker champions.), Smeech (Activate 9 or more non-unique traits.).",
+     "Får du tilbudt Blighting Jewel, er det et stærkt valg på Mel."
+    ],
+    "boards": [
+     {
+      "level": 8,
+      "units": [
+       "Bard",
+       "Galio",
+       "Kayle",
+       "Locke",
+       "Mel",
+       "Olaf",
+       "Swain",
+       "Yorick"
+      ],
+      "avp": 5.2,
+      "share": 0.328
+     },
+     {
+      "level": 9,
+      "units": [
+       "Bard",
+       "Camille",
+       "Galio",
+       "Kayle",
+       "Mel",
+       "Olaf",
+       "Smeech",
+       "Swain",
+       "Yorick"
+      ],
+      "avp": 3.41,
+      "share": 0.504
+     },
+     {
+      "level": 10,
+      "units": [
+       "Bard",
+       "Camille",
+       "Galio",
+       "Kayle",
+       "Mel",
+       "Olaf",
+       "Rell",
+       "Smeech",
+       "Swain",
+       "Yorick"
+      ],
+      "avp": 2.1,
+      "share": 0.1516
+     }
+    ],
+    "components": [
+     {
+      "name": "Recurve Bow",
+      "count": 2,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 4,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Jeweled Gauntlet",
+       "Morellonomicon"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 4,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Striker's Flail",
+       "Hand of Justice"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 5,
+      "forItems": [
+       "Striker's Flail",
+       "Warmog's Armor",
+       "Spirit Visage",
+       "Morellonomicon"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Edge of Night"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Kayle",
+     "item": "Guinsoo's Rageblade",
+     "components": [
+      "Recurve Bow",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Kayle",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.58
+       },
+       {
+        "name": "Striker's Flail",
+        "delta": -0.39
+       }
+      ],
+      "optional": [
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": -0.13
+       },
+       {
+        "name": "Red Buff",
+        "delta": -0.12
+       },
+       {
+        "name": "Giant Slayer",
+        "delta": -0.03
+       }
+      ]
+     },
+     {
+      "unit": "Yorick",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.56
+       }
+      ],
+      "optional": [
+       {
+        "name": "Steadfast Heart",
+        "delta": -0.29
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.28
+       },
+       {
+        "name": "Bramble Vest",
+        "delta": -0.25
+       },
+       {
+        "name": "Dragon's Claw",
+        "delta": -0.2
+       }
+      ]
+     },
+     {
+      "unit": "Mel",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Void Staff",
+        "delta": -0.87
+       }
+      ],
+      "optional": [
+       {
+        "name": "Red Buff",
+        "delta": -0.44
+       },
+       {
+        "name": "Adaptive Helm",
+        "delta": -0.42
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.38
+       },
+       {
+        "name": "Blue Buff",
+        "delta": -0.36
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Mel",
+      "item": "Blighting Jewel",
+      "delta": 0.85
+     },
+     {
+      "unit": "Kayle",
+      "item": "Statikk Shiv",
+      "delta": 0.4
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "ziggs-reroll",
+      "name": "Ziggs Reroll",
+      "shared": 9
+     },
+     {
+      "slug": "neeko-reroll",
+      "name": "Neeko Reroll",
+      "shared": 9
+     },
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 9
+     }
+    ],
+    "eighth": 0.075,
+    "stuck8": {
+     "share": 0.3212,
+     "avp": 5.2
+    }
+   }
   },
   {
    "id": "trickshot-draven",
@@ -9845,7 +15522,272 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gnar19.png"
     }
    ],
-   "code": "023f63fa405437441425402435000000TFTSet19"
+   "code": "023f63fa405437441425402435000000TFTSet19",
+   "guide": {
+    "style": "Fast 8",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Draven",
+    "difficulty": {
+     "level": 2,
+     "label": "Mellem",
+     "reasons": [
+      "Skal nå level 8 med en sund økonomi.",
+      "Afhænger meget af Last Whisper på Draven."
+     ]
+    },
+    "tips": [
+     "Spil stærkt tidligt, gå til level 8 omkring stage 4-1 og rul derefter efter dine carries.",
+     "Draven gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Infinity Edge (B.F. Sword + Sparring Gloves) først og giv den til Draven.",
+     "Last Whisper er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Samira (2 items on a Classical, Renegade, or Trickshot champion.), Vayne (5 unique star levels of Rock or Trickshot.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Draven.",
+     "High-roll-comp: den vinder meget, når den rammer, men er afhængig af at finde de rigtige units i tide."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Braum",
+       "Draven",
+       "Gnar",
+       "Illaoi",
+       "Samira",
+       "Vayne",
+       "Yuumi"
+      ],
+      "avp": 6,
+      "share": 0.2483
+     },
+     {
+      "level": 8,
+      "units": [
+       "Braum",
+       "Draven",
+       "Illaoi",
+       "Samira",
+       "Twisted Fate",
+       "Vayne",
+       "Vi",
+       "Yuumi"
+      ],
+      "avp": 2.89,
+      "share": 0.4533
+     },
+     {
+      "level": 9,
+      "units": [
+       "Braum",
+       "Draven",
+       "Illaoi",
+       "Samira",
+       "Shyvana",
+       "Twisted Fate",
+       "Vayne",
+       "Vi",
+       "Yuumi"
+      ],
+      "avp": 2.17,
+      "share": 0.2525
+     },
+     {
+      "level": 10,
+      "units": [
+       "Braum",
+       "Dr. Mundo",
+       "Draven",
+       "Illaoi",
+       "Leona",
+       "Samira",
+       "Twisted Fate",
+       "Vayne",
+       "Vi",
+       "Yuumi"
+      ],
+      "avp": 2,
+      "share": 0.0448
+     }
+    ],
+    "components": [
+     {
+      "name": "B.F. Sword",
+      "count": 2,
+      "forItems": [
+       "Infinity Edge"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Last Whisper",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 4,
+      "forItems": [
+       "Last Whisper",
+       "Guinsoo's Rageblade",
+       "Kraken's Fury"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 2,
+      "forItems": [
+       "Blue Buff"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Crownguard"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Kraken's Fury"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Draven",
+     "item": "Infinity Edge",
+     "components": [
+      "B.F. Sword",
+      "Sparring Gloves"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Draven",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Last Whisper",
+        "delta": -0.76
+       },
+       {
+        "name": "Infinity Edge",
+        "delta": -0.48
+       },
+       {
+        "name": "Blue Buff",
+        "delta": -0.55
+       }
+      ],
+      "optional": [
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.06
+       },
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": 0.68
+       }
+      ]
+     },
+     {
+      "unit": "Braum",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.65
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.62
+       }
+      ],
+      "optional": [
+       {
+        "name": "Protector's Vow",
+        "delta": -0.38
+       },
+       {
+        "name": "Dragon's Claw",
+        "delta": -0.3
+       },
+       {
+        "name": "Evenshroud",
+        "delta": -0.24
+       },
+       {
+        "name": "Sunfire Cape",
+        "delta": -0.18
+       }
+      ]
+     },
+     {
+      "unit": "Twisted Fate",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": -0.24
+       }
+      ],
+      "optional": [
+       {
+        "name": "Hextech Gunblade",
+        "delta": -0.39
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.38
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Draven",
+      "item": "Gold Collector",
+      "delta": 0.64
+     },
+     {
+      "unit": "Braum",
+      "item": "Mogul's Mail",
+      "delta": 0.27
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "ashe-reroll",
+      "name": "Ashe Reroll",
+      "shared": 7
+     },
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 7
+     },
+     {
+      "slug": "draven-reroll",
+      "name": "Draven Reroll",
+      "shared": 7
+     }
+    ],
+    "eighth": 0.106,
+    "stuck8": null
+   }
   },
   {
    "id": "k-da-akali",
@@ -9955,7 +15897,254 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png"
     }
    ],
-   "code": "0240a4123ec4134033fe3fb435000000TFTSet19"
+   "code": "0240a4123ec4134033fe3fb435000000TFTSet19",
+   "guide": {
+    "style": "Fast 8",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Akali (K/DA)",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Skal nå level 8 med en sund økonomi."
+     ]
+    },
+    "tips": [
+     "Spil stærkt tidligt, gå til level 8 omkring stage 4-1 og rul derefter efter dine carries.",
+     "Akali (K/DA) gør fysisk skade (AD): tag komponenter der passer til det fra karrusellen.",
+     "Byg Hand of Justice (Tear of the Goddess + Sparring Gloves) først og giv den til Akali (K/DA).",
+     "Husk at låse op: Akali (K/DA) (12 unique star levels of K/DA without True Damage Akali unlocked.), Evelynn (3 unique K/DA or Renegade champions.).",
+     "Får du tilbudt Blighting Jewel, er det et stærkt valg på Lillia."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Akali (K/DA)",
+       "Dr. Mundo",
+       "Evelynn",
+       "Gragas",
+       "Kai'Sa",
+       "Leona",
+       "Lillia"
+      ],
+      "avp": 5.52,
+      "share": 0.3557
+     },
+     {
+      "level": 8,
+      "units": [
+       "Akali (K/DA)",
+       "Dr. Mundo",
+       "Evelynn",
+       "Gragas",
+       "Kai'Sa",
+       "Leona",
+       "Lillia",
+       "Twisted Fate"
+      ],
+      "avp": 3.59,
+      "share": 0.4316
+     },
+     {
+      "level": 9,
+      "units": [
+       "Akali (K/DA)",
+       "Draven",
+       "Evelynn",
+       "Gragas",
+       "Kai'Sa",
+       "Leona",
+       "Lillia",
+       "Twisted Fate",
+       "Vayne"
+      ],
+      "avp": 1.93,
+      "share": 0.1917
+     }
+    ],
+    "components": [
+     {
+      "name": "Tear of the Goddess",
+      "count": 2,
+      "forItems": [
+       "Hand of Justice",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 4,
+      "forItems": [
+       "Hand of Justice",
+       "Infinity Edge",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Edge of Night",
+       "Infinity Edge"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 2,
+      "forItems": [
+       "Edge of Night",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Gargoyle Stoneplate",
+       "Kraken's Fury"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 3,
+      "forItems": [
+       "Warmog's Armor",
+       "Spirit Visage"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Akali (K/DA)",
+     "item": "Hand of Justice",
+     "components": [
+      "Tear of the Goddess",
+      "Sparring Gloves"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Akali (K/DA)",
+      "role": "carry",
+      "damage": "ad",
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Giant Slayer",
+        "delta": -0.13
+       },
+       {
+        "name": "Infinity Edge",
+        "delta": -0.08
+       },
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.07
+       }
+      ]
+     },
+     {
+      "unit": "Leona",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Protector's Vow",
+        "delta": -0.24
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.06
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.05
+       },
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": 0.09
+       }
+      ]
+     },
+     {
+      "unit": "Kai'Sa",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": 0.13
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Lillia",
+      "item": "Blighting Jewel",
+      "delta": 0.31
+     },
+     {
+      "unit": "Evelynn",
+      "item": "Infinity Force",
+      "delta": 0.28
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Ahri",
+       "Neeko",
+       "Jax",
+       "Vi"
+      ],
+      "drop": [
+       "Kai'Sa",
+       "Lillia",
+       "Dr. Mundo"
+      ],
+      "avp": 3.67,
+      "games": 16388
+     },
+     {
+      "add": [
+       "Ahri",
+       "Samira"
+      ],
+      "drop": [
+       "Gragas",
+       "Dr. Mundo"
+      ],
+      "avp": 4.18,
+      "games": 4656
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "vertical-rock-vayne",
+      "name": "Vertical Rock (Vayne)",
+      "shared": 9
+     },
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "juggernaut-vayne",
+      "name": "Juggernaut Vayne",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.059,
+    "stuck8": null
+   }
   },
   {
    "id": "vertical-heartsteel",
@@ -10056,7 +16245,318 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Sett19.png"
     }
    ],
-   "code": "024113ee42843e40e3ff3f1412000000TFTSet19"
+   "code": "024113ee42843e40e3ff3f1412000000TFTSet19",
+   "guide": {
+    "style": "Fast 8",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Aphelios",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Skal nå level 8 med en sund økonomi."
+     ]
+    },
+    "tips": [
+     "Spil stærkt tidligt, gå til level 8 omkring stage 4-1 og rul derefter efter dine carries.",
+     "Byg Guinsoo's Rageblade (Recurve Bow + Needlessly Large Rod) først og giv den til Aphelios.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,19, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Alune (4 unique Heartsteel or Prodigy champions.), Aphelios (2-star Alune or Yone.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Ezreal."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Alune",
+       "Aphelios",
+       "Ezreal",
+       "K'Sante",
+       "Kayn",
+       "Sett",
+       "Yone"
+      ],
+      "avp": 5.39,
+      "share": 0.0695
+     },
+     {
+      "level": 8,
+      "units": [
+       "Alune",
+       "Aphelios",
+       "Ezreal",
+       "K'Sante",
+       "Kayn",
+       "Leona",
+       "Sett",
+       "Yone"
+      ],
+      "avp": 4.83,
+      "share": 0.452
+     },
+     {
+      "level": 9,
+      "units": [
+       "Alune",
+       "Aphelios",
+       "Dr. Mundo",
+       "Ezreal",
+       "K'Sante",
+       "Kayn",
+       "Leona",
+       "Sett",
+       "Yone"
+      ],
+      "avp": 3.51,
+      "share": 0.3872
+     },
+     {
+      "level": 10,
+      "units": [
+       "Alune",
+       "Aphelios",
+       "Dr. Mundo",
+       "Ezreal",
+       "K'Sante",
+       "Kayn",
+       "Leona",
+       "Nunu & Willump",
+       "Sett",
+       "Yone"
+      ],
+      "avp": 1.97,
+      "share": 0.0877
+     }
+    ],
+    "components": [
+     {
+      "name": "Recurve Bow",
+      "count": 3,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Last Whisper",
+       "Titan's Resolve"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 2,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Infinity Edge",
+       "Spear of Shojin",
+       "Bloodthirster"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Last Whisper",
+       "Jeweled Gauntlet",
+       "Hand of Justice"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 5,
+      "forItems": [
+       "Spear of Shojin",
+       "Blue Buff",
+       "Hand of Justice",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Bloodthirster",
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Aphelios",
+     "item": "Guinsoo's Rageblade",
+     "components": [
+      "Recurve Bow",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Aphelios",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Deathblade",
+        "delta": -0.23
+       },
+       {
+        "name": "Infinity Edge",
+        "delta": -0.11
+       },
+       {
+        "name": "Kraken's Fury",
+        "delta": -0.03
+       },
+       {
+        "name": "Last Whisper",
+        "delta": 0.03
+       }
+      ]
+     },
+     {
+      "unit": "Alune",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Adaptive Helm",
+        "delta": -0.21
+       },
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.2
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.15
+       },
+       {
+        "name": "Blue Buff",
+        "delta": -0.13
+       }
+      ]
+     },
+     {
+      "unit": "Yone",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.3
+       }
+      ],
+      "optional": [
+       {
+        "name": "Bloodthirster",
+        "delta": -0.21
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": -0.2
+       },
+       {
+        "name": "Edge of Night",
+        "delta": -0.19
+       },
+       {
+        "name": "Infinity Edge",
+        "delta": -0.18
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Ezreal",
+      "item": "Gold Collector",
+      "delta": 0.45
+     },
+     {
+      "unit": "Dr. Mundo",
+      "item": "Mogul's Mail",
+      "delta": 0.42
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Yasuo",
+       "Briar",
+       "Camille"
+      ],
+      "drop": [
+       "Sett",
+       "Ezreal",
+       "Leona",
+       "Dr. Mundo"
+      ],
+      "avp": 4.02,
+      "games": 8684
+     },
+     {
+      "add": [
+       "Rell",
+       "Mel"
+      ],
+      "drop": [
+       "Sett",
+       "Kayn",
+       "Ezreal",
+       "Leona"
+      ],
+      "avp": 4.18,
+      "games": 6916
+     },
+     {
+      "add": [
+       "Galio",
+       "Swain",
+       "Shyvana",
+       "Nunu & Willump"
+      ],
+      "drop": [
+       "Kayn",
+       "Ezreal",
+       "Leona",
+       "Dr. Mundo"
+      ],
+      "avp": 4.45,
+      "games": 8801
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "sett-reroll",
+      "name": "Sett Reroll",
+      "shared": 10
+     },
+     {
+      "slug": "renekton-reroll",
+      "name": "Renekton Reroll",
+      "shared": 9
+     },
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 9
+     }
+    ],
+    "eighth": 0.054,
+    "stuck8": {
+     "share": 0.3488,
+     "avp": 5.19
+    }
+   }
   },
   {
    "id": "rock-aurora",
@@ -10177,7 +16677,247 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     }
    ],
-   "code": "0242d4004143f33f44193ed420000000TFTSet19"
+   "code": "0242d4004143f33f44193ed420000000TFTSet19",
+   "guide": {
+    "style": "Fast 8",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Aurora",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Skal nå level 8 med en sund økonomi."
+     ]
+    },
+    "tips": [
+     "Spil stærkt tidligt, gå til level 8 omkring stage 4-1 og rul derefter efter dine carries.",
+     "Byg Spear of Shojin (Tear of the Goddess + B.F. Sword) først og giv den til Aurora.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,18, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Alistar (A Chain Vest equipped to a Caster or Marksman.), Galio (Have the required number of Bodyguard, Juggernaut, or Frontman traits active.), Pyke (Have 85 or more gold at the end of combat.).",
+     "Får du tilbudt Horizon Focus, er det et stærkt valg på Alistar."
+    ],
+    "boards": [
+     {
+      "level": 8,
+      "units": [
+       "Alistar",
+       "Aurora",
+       "Bard",
+       "Galio",
+       "Locke",
+       "Mel",
+       "Pyke",
+       "Swain"
+      ],
+      "avp": 5.28,
+      "share": 0.4905
+     },
+     {
+      "level": 9,
+      "units": [
+       "Alistar",
+       "Aurora",
+       "Bard",
+       "Galio",
+       "Locke",
+       "Mel",
+       "Pyke",
+       "Rell",
+       "Swain"
+      ],
+      "avp": 3.23,
+      "share": 0.4256
+     },
+     {
+      "level": 10,
+      "units": [
+       "Alistar",
+       "Aurora",
+       "Bard",
+       "Galio",
+       "Graves",
+       "Locke",
+       "Mel",
+       "Pyke",
+       "Rell",
+       "Swain"
+      ],
+      "avp": 2.18,
+      "share": 0.064
+     }
+    ],
+    "components": [
+     {
+      "name": "Tear of the Goddess",
+      "count": 6,
+      "forItems": [
+       "Spear of Shojin",
+       "Void Staff",
+       "Protector's Vow",
+       "Hand of Justice"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Spear of Shojin",
+       "Edge of Night"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 3,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Hand of Justice"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 3,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Morellonomicon"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 2,
+      "forItems": [
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 3,
+      "forItems": [
+       "Protector's Vow",
+       "Gargoyle Stoneplate",
+       "Edge of Night"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Aurora",
+     "item": "Spear of Shojin",
+     "components": [
+      "Tear of the Goddess",
+      "B.F. Sword"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Aurora",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.14
+       }
+      ],
+      "optional": [
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.19
+       },
+       {
+        "name": "Nashor's Tooth",
+        "delta": -0.15
+       },
+       {
+        "name": "Blue Buff",
+        "delta": -0.15
+       }
+      ]
+     },
+     {
+      "unit": "Alistar",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Protector's Vow",
+        "delta": -0.45
+       }
+      ],
+      "optional": [
+       {
+        "name": "Spirit Visage",
+        "delta": -0.18
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.11
+       },
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": 0.25
+       }
+      ]
+     },
+     {
+      "unit": "Locke",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.33
+       },
+       {
+        "name": "Edge of Night",
+        "delta": -0.33
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": -0.33
+       }
+      ],
+      "optional": []
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Alistar",
+      "item": "Horizon Focus",
+      "delta": 0.9
+     },
+     {
+      "unit": "Mel",
+      "item": "Blighting Jewel",
+      "delta": 0.6
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "neeko-reroll",
+      "name": "Neeko Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "swiftstriker-kayle",
+      "name": "Swiftstriker Kayle",
+      "shared": 8
+     },
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 7
+     }
+    ],
+    "eighth": 0.083,
+    "stuck8": {
+     "share": 0.4359,
+     "avp": 5.18
+    }
+   }
   },
   {
    "id": "annie-reroll",
@@ -10280,7 +17020,300 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Elise19.png"
     }
    ],
-   "code": "024333f04044114294173fd000000000TFTSet19"
+   "code": "024333f04044114294173fd000000000TFTSet19",
+   "guide": {
+    "style": "Reroll (level 6)",
+    "rerollUnit": "Annie",
+    "rerollLevel": 6,
+    "carry": "Annie",
+    "difficulty": {
+     "level": 1,
+     "label": "Let",
+     "reasons": [
+      "Reroll: du ved præcis hvilken champion du leder efter (Annie).",
+      "Afhænger meget af Jeweled Gauntlet på Annie."
+     ]
+    },
+    "tips": [
+     "Slow roll på level 6: hold over 50 guld og brug kun renten på at rulle efter 3-stjernet Annie.",
+     "Byg Jeweled Gauntlet (Sparring Gloves + Needlessly Large Rod) først og giv den til Annie.",
+     "Jeweled Gauntlet er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Husk at låse op: Gwen (Ionic Spark fans cheer 250 times.), Tibbers (2-star Annie holding 1 item.).",
+     "Får du tilbudt Dawncore, er det et stærkt valg på Annie."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Annie",
+       "Elise",
+       "Gwen",
+       "K'Sante",
+       "Lux",
+       "Shyvana",
+       "Tibbers"
+      ],
+      "avp": 5.38,
+      "share": 0.5308
+     },
+     {
+      "level": 8,
+      "units": [
+       "Annie",
+       "Ekko",
+       "Gwen",
+       "K'Sante",
+       "Lux",
+       "Shyvana",
+       "Swain",
+       "Tibbers"
+      ],
+      "avp": 3.03,
+      "share": 0.3696
+     },
+     {
+      "level": 9,
+      "units": [
+       "Annie",
+       "Aurora",
+       "Briar",
+       "Ekko",
+       "Gwen",
+       "Jinx",
+       "Lux",
+       "Shyvana",
+       "Swain"
+      ],
+      "avp": 4.01,
+      "share": 0.0916
+     }
+    ],
+    "components": [
+     {
+      "name": "Sparring Gloves",
+      "count": 4,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Striker's Flail"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 4,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Morellonomicon"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 5,
+      "forItems": [
+       "Spear of Shojin",
+       "Void Staff",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 2,
+      "forItems": [
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 5,
+      "forItems": [
+       "Striker's Flail",
+       "Morellonomicon",
+       "Warmog's Armor",
+       "Spirit Visage"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 2,
+      "forItems": [
+       "Void Staff"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Annie",
+     "item": "Jeweled Gauntlet",
+     "components": [
+      "Sparring Gloves",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Annie",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.52
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.53
+       }
+      ],
+      "optional": [
+       {
+        "name": "Blue Buff",
+        "delta": -0.13
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": 0.53
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": 0.55
+       }
+      ]
+     },
+     {
+      "unit": "Gwen",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Void Staff",
+        "delta": -0.54
+       },
+       {
+        "name": "Morellonomicon",
+        "delta": -0.6
+       }
+      ],
+      "optional": [
+       {
+        "name": "Red Buff",
+        "delta": -0.28
+       },
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.27
+       },
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.21
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": -0.2
+       }
+      ]
+     },
+     {
+      "unit": "Tibbers",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.21
+       }
+      ],
+      "optional": [
+       {
+        "name": "Sunfire Cape",
+        "delta": -0.33
+       },
+       {
+        "name": "Protector's Vow",
+        "delta": -0.3
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.28
+       },
+       {
+        "name": "Dragon's Claw",
+        "delta": -0.28
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Annie",
+      "item": "Dawncore",
+      "delta": 0.69
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Mel",
+       "Swain",
+       "Jax",
+       "Rell",
+       "Vladimir",
+       "Vi"
+      ],
+      "drop": [
+       "Gwen",
+       "K'Sante",
+       "Lux",
+       "Elise"
+      ],
+      "avp": 3.88,
+      "games": 4340
+     },
+     {
+      "add": [
+       "Swain",
+       "Aurora"
+      ],
+      "drop": [
+       "Lux",
+       "Elise"
+      ],
+      "avp": 3.98,
+      "games": 17846
+     },
+     {
+      "add": [
+       "Swain",
+       "Ekko"
+      ],
+      "drop": [
+       "K'Sante",
+       "Elise"
+      ],
+      "avp": 4.09,
+      "games": 10682
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "ziggs-reroll",
+      "name": "Ziggs Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "malzahar-reroll",
+      "name": "Malzahar Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "swiftstriker-kayle",
+      "name": "Swiftstriker Kayle",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.052,
+    "stuck8": null
+   }
   },
   {
    "id": "vertical-pentakill-kayle",
@@ -10395,7 +17428,307 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     }
    ],
-   "code": "0244740d43f44943940b40241442d000TFTSet19"
+   "code": "0244740d43f44943940b40241442d000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Kayle",
+    "difficulty": {
+     "level": 2,
+     "label": "Mellem",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Byg Guinsoo's Rageblade (Recurve Bow + Needlessly Large Rod) først og giv den til Kayle.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,19, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Kayle (4 unique Pentakill or Swiftstriker champions.), Mordekaiser (9 unique star levels of Pentakill.).",
+     "Får du tilbudt Gambler's Blade, er det et stærkt valg på Gnar."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Gnar",
+       "Karthus",
+       "Kayle",
+       "Mordekaiser",
+       "Olaf",
+       "Viego",
+       "Yorick"
+      ],
+      "avp": 5.4,
+      "share": 0.0496
+     },
+     {
+      "level": 8,
+      "units": [
+       "Karthus",
+       "Kayle",
+       "Locke",
+       "Mordekaiser",
+       "Olaf",
+       "Swain",
+       "Viego",
+       "Yorick"
+      ],
+      "avp": 5.21,
+      "share": 0.3434
+     },
+     {
+      "level": 9,
+      "units": [
+       "Gnar",
+       "Karthus",
+       "Kayle",
+       "Locke",
+       "Mordekaiser",
+       "Olaf",
+       "Swain",
+       "Viego",
+       "Yorick"
+      ],
+      "avp": 3.66,
+      "share": 0.4611
+     },
+     {
+      "level": 10,
+      "units": [
+       "Gnar",
+       "Karthus",
+       "Kayle",
+       "Locke",
+       "Mordekaiser",
+       "Olaf",
+       "Swain",
+       "Viego",
+       "Yorick",
+       "Zeri"
+      ],
+      "avp": 2.32,
+      "share": 0.1392
+     }
+    ],
+    "components": [
+     {
+      "name": "Recurve Bow",
+      "count": 3,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 4,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 2,
+      "forItems": [
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 4,
+      "forItems": [
+       "Void Staff",
+       "Spirit Visage",
+       "Blue Buff"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 2,
+      "forItems": [
+       "Bloodthirster",
+       "Edge of Night"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 2,
+      "forItems": [
+       "Bloodthirster",
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Kayle",
+     "item": "Guinsoo's Rageblade",
+     "components": [
+      "Recurve Bow",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Kayle",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Void Staff",
+        "delta": -0.31
+       }
+      ],
+      "optional": [
+       {
+        "name": "Giant Slayer",
+        "delta": -0.15
+       },
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.13
+       },
+       {
+        "name": "Hextech Gunblade",
+        "delta": -0.01
+       }
+      ]
+     },
+     {
+      "unit": "Mordekaiser",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Guinsoo's Rageblade",
+        "delta": -0.44
+       },
+       {
+        "name": "Edge of Night",
+        "delta": -0.4
+       },
+       {
+        "name": "Bloodthirster",
+        "delta": -0.29
+       }
+      ],
+      "optional": [
+       {
+        "name": "Hand of Justice",
+        "delta": -0.07
+       }
+      ]
+     },
+     {
+      "unit": "Yorick",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.31
+       },
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.38
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.26
+       }
+      ],
+      "optional": [
+       {
+        "name": "Crownguard",
+        "delta": -0.23
+       },
+       {
+        "name": "Dragon's Claw",
+        "delta": -0.21
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Gnar",
+      "item": "Gambler's Blade",
+      "delta": 0.46
+     },
+     {
+      "unit": "Mordekaiser",
+      "item": "Infinity Force",
+      "delta": 0.33
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Garen",
+       "Rell",
+       "Nidalee"
+      ],
+      "drop": [
+       "Gnar"
+      ],
+      "avp": 3.41,
+      "games": 53640
+     },
+     {
+      "add": [
+       "Twisted Fate",
+       "Vi",
+       "Zeri",
+       "Nidalee"
+      ],
+      "drop": [
+       "Olaf",
+       "Karthus"
+      ],
+      "avp": 3.45,
+      "games": 15916
+     },
+     {
+      "add": [
+       "Zeri",
+       "Garen"
+      ],
+      "drop": [
+       "Karthus",
+       "Gnar"
+      ],
+      "avp": 4.53,
+      "games": 5981
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "vertical-pentakill-mordekaiser",
+      "name": "Vertical Pentakill (Mordekaiser)",
+      "shared": 9
+     },
+     {
+      "slug": "r-b-sona",
+      "name": "R&B Sona",
+      "shared": 7
+     },
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 7
+     }
+    ],
+    "eighth": 0.068,
+    "stuck8": {
+     "share": 0.3745,
+     "avp": 5.19
+    }
+   }
   },
   {
    "id": "arcanist-ahri",
@@ -10529,7 +17862,275 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Viego19.png"
     }
    ],
-   "code": "0241241942d4114014003e942a439000TFTSet19"
+   "code": "0241241942d4114014003e942a439000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Ahri",
+    "difficulty": {
+     "level": 3,
+     "label": "Svær",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god.",
+      "Slutboardet indeholder en 7-cost, som er svær at få fat i.",
+      "Afhænger meget af Jeweled Gauntlet på Ahri."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Byg Jeweled Gauntlet (Sparring Gloves + Needlessly Large Rod) først og giv den til Ahri.",
+     "Jeweled Gauntlet er det vigtigste item: uden det klarer comp'en sig markant dårligere.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,62, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Galio (Have the required number of Bodyguard, Juggernaut, or Frontman traits active.), Smeech (Activate 9 or more non-unique traits.).",
+     "Får du tilbudt Blighting Jewel, er det et stærkt valg på Mel."
+    ],
+    "boards": [
+     {
+      "level": 8,
+      "units": [
+       "Ahri",
+       "Galio",
+       "Garen",
+       "K'Sante",
+       "Leona",
+       "Mel",
+       "Swain",
+       "Viego"
+      ],
+      "avp": 5.65,
+      "share": 0.3868
+     },
+     {
+      "level": 9,
+      "units": [
+       "Ahri",
+       "Galio",
+       "Garen",
+       "K'Sante",
+       "Leona",
+       "Mel",
+       "Smeech",
+       "Swain",
+       "Viego"
+      ],
+      "avp": 2.75,
+      "share": 0.4343
+     },
+     {
+      "level": 10,
+      "units": [
+       "Ahri",
+       "Dr. Mundo",
+       "Galio",
+       "Garen",
+       "K'Sante",
+       "Leona",
+       "Mel",
+       "Smeech",
+       "Swain",
+       "Viego"
+      ],
+      "avp": 1.77,
+      "share": 0.1605
+     }
+    ],
+    "components": [
+     {
+      "name": "Sparring Gloves",
+      "count": 2,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Striker's Flail"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 3,
+      "forItems": [
+       "Jeweled Gauntlet",
+       "Morellonomicon",
+       "Crownguard"
+      ]
+     },
+     {
+      "name": "Tear of the Goddess",
+      "count": 3,
+      "forItems": [
+       "Spear of Shojin",
+       "Void Staff"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 3,
+      "forItems": [
+       "Spear of Shojin",
+       "Sterak's Gage"
+      ]
+     },
+     {
+      "name": "Giant's Belt",
+      "count": 7,
+      "forItems": [
+       "Striker's Flail",
+       "Morellonomicon",
+       "Sterak's Gage",
+       "Warmog's Armor"
+      ]
+     },
+     {
+      "name": "Recurve Bow",
+      "count": 1,
+      "forItems": [
+       "Void Staff"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Ahri",
+     "item": "Jeweled Gauntlet",
+     "components": [
+      "Sparring Gloves",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Ahri",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.42
+       },
+       {
+        "name": "Spear of Shojin",
+        "delta": -0.41
+       }
+      ],
+      "optional": [
+       {
+        "name": "Striker's Flail",
+        "delta": -0.17
+       },
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.15
+       },
+       {
+        "name": "Nashor's Tooth",
+        "delta": -0.13
+       }
+      ]
+     },
+     {
+      "unit": "Mel",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Void Staff",
+        "delta": -0.79
+       },
+       {
+        "name": "Morellonomicon",
+        "delta": -0.59
+       }
+      ],
+      "optional": [
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.37
+       },
+       {
+        "name": "Adaptive Helm",
+        "delta": -0.37
+       },
+       {
+        "name": "Red Buff",
+        "delta": -0.33
+       },
+       {
+        "name": "Hextech Gunblade",
+        "delta": -0.32
+       }
+      ]
+     },
+     {
+      "unit": "Garen",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.19
+       },
+       {
+        "name": "Sterak's Gage",
+        "delta": -0.31
+       }
+      ],
+      "optional": [
+       {
+        "name": "Warmog's Armor",
+        "delta": -0.31
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.3
+       },
+       {
+        "name": "Dragon's Claw",
+        "delta": -0.27
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.26
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Mel",
+      "item": "Blighting Jewel",
+      "delta": 1.14
+     },
+     {
+      "unit": "Ahri",
+      "item": "Dawncore",
+      "delta": 0.41
+     }
+    ],
+    "variants": [],
+    "pivots": [
+     {
+      "slug": "neeko-reroll",
+      "name": "Neeko Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "choreographer-ahri",
+      "name": "Choreographer Ahri",
+      "shared": 8
+     },
+     {
+      "slug": "malzahar-reroll",
+      "name": "Malzahar Reroll",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.09,
+    "stuck8": {
+     "share": 0.4004,
+     "avp": 5.62
+    }
+   }
   },
   {
    "id": "vertical-ionic-spark-jinx",
@@ -10647,7 +18248,328 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Elise19.png"
     }
    ],
-   "code": "024044293f03fd4094333f341a412000TFTSet19"
+   "code": "024044293f03fd4094333f341a412000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Jinx",
+    "difficulty": {
+     "level": 2,
+     "label": "Mellem",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Byg Guinsoo's Rageblade (Recurve Bow + Needlessly Large Rod) først og giv den til Jinx.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,54, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Gwen (Ionic Spark fans cheer 250 times.), Jinx (3 items on an Ionic Spark or Hitmaker champion.), Tibbers (2-star Annie holding 1 item.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Jinx."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Annie",
+       "Aurora",
+       "Elise",
+       "Gwen",
+       "Lux",
+       "Shyvana",
+       "Tibbers"
+      ],
+      "avp": 5.55,
+      "share": 0.0483
+     },
+     {
+      "level": 8,
+      "units": [
+       "Annie",
+       "Aurora",
+       "Elise",
+       "Gwen",
+       "Jinx",
+       "Leona",
+       "Shyvana",
+       "Tibbers"
+      ],
+      "avp": 5.5,
+      "share": 0.3452
+     },
+     {
+      "level": 9,
+      "units": [
+       "Annie",
+       "Aurora",
+       "Elise",
+       "Gwen",
+       "Jinx",
+       "Leona",
+       "Miss Fortune",
+       "Shyvana",
+       "Tibbers"
+      ],
+      "avp": 3.53,
+      "share": 0.4291
+     },
+     {
+      "level": 10,
+      "units": [
+       "Annie",
+       "Aurora",
+       "Briar",
+       "Elise",
+       "Gwen",
+       "Jinx",
+       "Lux",
+       "Shyvana",
+       "Tibbers",
+       "Yunara"
+      ],
+      "avp": 2.63,
+      "share": 0.1707
+     }
+    ],
+    "components": [
+     {
+      "name": "Recurve Bow",
+      "count": 2,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Last Whisper"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 6,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Jeweled Gauntlet",
+       "Rabadon's Deathcap",
+       "Morellonomicon"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 2,
+      "forItems": [
+       "Infinity Edge",
+       "Spear of Shojin"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 5,
+      "forItems": [
+       "Infinity Edge",
+       "Last Whisper",
+       "Jeweled Gauntlet",
+       "Hand of Justice"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 1,
+      "forItems": [
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Jinx",
+     "item": "Guinsoo's Rageblade",
+     "components": [
+      "Recurve Bow",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Jinx",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [
+       {
+        "name": "Last Whisper",
+        "delta": -0.15
+       }
+      ],
+      "optional": [
+       {
+        "name": "Kraken's Fury",
+        "delta": -0.16
+       },
+       {
+        "name": "Giant Slayer",
+        "delta": -0.13
+       },
+       {
+        "name": "Deathblade",
+        "delta": -0.11
+       }
+      ]
+     },
+     {
+      "unit": "Shyvana",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": -0.43
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": -0.33
+       }
+      ],
+      "optional": [
+       {
+        "name": "Sunfire Cape",
+        "delta": -0.26
+       },
+       {
+        "name": "Crownguard",
+        "delta": -0.24
+       },
+       {
+        "name": "Protector's Vow",
+        "delta": -0.24
+       },
+       {
+        "name": "Dragon's Claw",
+        "delta": -0.22
+       }
+      ]
+     },
+     {
+      "unit": "Gwen",
+      "role": "carry",
+      "damage": "ap",
+      "needs": null,
+      "core": [
+       {
+        "name": "Jeweled Gauntlet",
+        "delta": -0.37
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": -0.31
+       }
+      ],
+      "optional": [
+       {
+        "name": "Hextech Gunblade",
+        "delta": -0.41
+       },
+       {
+        "name": "Void Staff",
+        "delta": -0.37
+       },
+       {
+        "name": "Titan's Resolve",
+        "delta": -0.36
+       },
+       {
+        "name": "Rabadon's Deathcap",
+        "delta": -0.31
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Jinx",
+      "item": "Gold Collector",
+      "delta": 0.39
+     },
+     {
+      "unit": "Shyvana",
+      "item": "Mogul's Mail",
+      "delta": 0.31
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Dr. Mundo",
+       "Rell",
+       "Leona",
+       "Twisted Fate",
+       "Nunu & Willump"
+      ],
+      "drop": [
+       "Shyvana",
+       "Annie",
+       "Elise",
+       "Aurora"
+      ],
+      "avp": 3.52,
+      "games": 5131
+     },
+     {
+      "add": [
+       "Nunu & Willump",
+       "Vi",
+       "Rell"
+      ],
+      "drop": [
+       "Elise",
+       "Tibbers",
+       "Aurora"
+      ],
+      "avp": 3.55,
+      "games": 8678
+     },
+     {
+      "add": [
+       "Mel",
+       "Rell",
+       "Briar"
+      ],
+      "drop": [
+       "Tibbers",
+       "Aurora",
+       "Miss Fortune"
+      ],
+      "avp": 4.13,
+      "games": 25153
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 9
+     },
+     {
+      "slug": "jazz-jinx",
+      "name": "Jazz Jinx",
+      "shared": 9
+     },
+     {
+      "slug": "vertical-heartsteel",
+      "name": "Vertical Heartsteel",
+      "shared": 9
+     }
+    ],
+    "eighth": 0.072,
+    "stuck8": {
+     "share": 0.3147,
+     "avp": 5.54
+    }
+   }
   },
   {
    "id": "vertical-rock-vayne",
@@ -10759,7 +18681,295 @@
      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Varus19.png"
     }
    ],
-   "code": "0243742d4473f841443642043f402000TFTSet19"
+   "code": "0243742d4473f841443642043f402000TFTSet19",
+   "guide": {
+    "style": "Fast 8 → 9",
+    "rerollUnit": null,
+    "rerollLevel": null,
+    "carry": "Vayne",
+    "difficulty": {
+     "level": 2,
+     "label": "Mellem",
+     "reasons": [
+      "Skal nå level 9 og finde dyre 5-costs, så økonomien skal være god."
+     ]
+    },
+    "tips": [
+     "Spar op og gå hurtigt til level 8 (ca. stage 4-1), stabilisér, og gå så til level 9 efter dine 5-costs.",
+     "Byg Guinsoo's Rageblade (Recurve Bow + Needlessly Large Rod) først og giv den til Vayne.",
+     "Bliv ikke hængende på level 8: de boards snitter 5,58, mens fulde boards klarer sig langt bedre.",
+     "Husk at låse op: Pyke (Have 85 or more gold at the end of combat.), Vayne (5 unique star levels of Rock or Trickshot.).",
+     "Får du tilbudt Gold Collector, er det et stærkt valg på Vayne."
+    ],
+    "boards": [
+     {
+      "level": 7,
+      "units": [
+       "Camille",
+       "Locke",
+       "Olaf",
+       "Pyke",
+       "Swain",
+       "Varus",
+       "Vayne"
+      ],
+      "avp": 5.5,
+      "share": 0.0328
+     },
+     {
+      "level": 8,
+      "units": [
+       "Camille",
+       "Locke",
+       "Olaf",
+       "Pyke",
+       "Swain",
+       "Varus",
+       "Vayne",
+       "Yorick"
+      ],
+      "avp": 5.58,
+      "share": 0.3041
+     },
+     {
+      "level": 9,
+      "units": [
+       "Camille",
+       "Gnar",
+       "Locke",
+       "Olaf",
+       "Pyke",
+       "Swain",
+       "Varus",
+       "Vayne",
+       "Yorick"
+      ],
+      "avp": 4.09,
+      "share": 0.5359
+     },
+     {
+      "level": 10,
+      "units": [
+       "Galio",
+       "Pyke",
+       "Rell",
+       "Samira",
+       "Smeech",
+       "Swain",
+       "Twisted Fate",
+       "Vayne",
+       "Vladimir",
+       "Yone"
+      ],
+      "avp": 1.79,
+      "share": 0.1232
+     }
+    ],
+    "components": [
+     {
+      "name": "Recurve Bow",
+      "count": 2,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Kraken's Fury"
+      ]
+     },
+     {
+      "name": "Needlessly Large Rod",
+      "count": 2,
+      "forItems": [
+       "Guinsoo's Rageblade",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Negatron Cloak",
+      "count": 3,
+      "forItems": [
+       "Kraken's Fury",
+       "Bloodthirster",
+       "Gargoyle Stoneplate"
+      ]
+     },
+     {
+      "name": "B.F. Sword",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Edge of Night",
+       "Bloodthirster"
+      ]
+     },
+     {
+      "name": "Sparring Gloves",
+      "count": 4,
+      "forItems": [
+       "Infinity Edge",
+       "Hand of Justice",
+       "Jeweled Gauntlet"
+      ]
+     },
+     {
+      "name": "Chain Vest",
+      "count": 3,
+      "forItems": [
+       "Edge of Night",
+       "Gargoyle Stoneplate"
+      ]
+     }
+    ],
+    "firstItem": {
+     "unit": "Vayne",
+     "item": "Guinsoo's Rageblade",
+     "components": [
+      "Recurve Bow",
+      "Needlessly Large Rod"
+     ]
+    },
+    "carries": [
+     {
+      "unit": "Vayne",
+      "role": "carry",
+      "damage": "mixed",
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Last Whisper",
+        "delta": -0.17
+       },
+       {
+        "name": "Giant Slayer",
+        "delta": -0.17
+       },
+       {
+        "name": "Deathblade",
+        "delta": -0.1
+       }
+      ]
+     },
+     {
+      "unit": "Pyke",
+      "role": "fighter",
+      "damage": "ad",
+      "needs": null,
+      "core": [
+       {
+        "name": "Edge of Night",
+        "delta": -0.32
+       },
+       {
+        "name": "Bloodthirster",
+        "delta": -0.39
+       },
+       {
+        "name": "Hand of Justice",
+        "delta": -0.36
+       }
+      ],
+      "optional": []
+     },
+     {
+      "unit": "Swain",
+      "role": "tank",
+      "damage": null,
+      "needs": null,
+      "core": [],
+      "optional": [
+       {
+        "name": "Warmog's Armor",
+        "delta": 0.06
+       },
+       {
+        "name": "Spirit Visage",
+        "delta": 0.1
+       },
+       {
+        "name": "Gargoyle Stoneplate",
+        "delta": 0.2
+       }
+      ]
+     }
+    ],
+    "artifacts": [
+     {
+      "unit": "Vayne",
+      "item": "Gold Collector",
+      "delta": 0.33
+     },
+     {
+      "unit": "Varus",
+      "item": "Gold Collector",
+      "delta": 0.28
+     }
+    ],
+    "variants": [
+     {
+      "add": [
+       "Twisted Fate",
+       "Nunu & Willump",
+       "Rell",
+       "Vi",
+       "Yorick"
+      ],
+      "drop": [
+       "Olaf",
+       "Camille",
+       "Locke",
+       "Varus"
+      ],
+      "avp": 3.69,
+      "games": 5576
+     },
+     {
+      "add": [
+       "Mel",
+       "Rell",
+       "Vi"
+      ],
+      "drop": [
+       "Camille",
+       "Varus"
+      ],
+      "avp": 3.78,
+      "games": 17866
+     },
+     {
+      "add": [
+       "Twisted Fate",
+       "Shyvana"
+      ],
+      "drop": [
+       "Camille",
+       "Varus"
+      ],
+      "avp": 3.8,
+      "games": 7684
+     }
+    ],
+    "pivots": [
+     {
+      "slug": "k-da-akali",
+      "name": "K/DA Akali",
+      "shared": 9
+     },
+     {
+      "slug": "evelynn-reroll",
+      "name": "Evelynn Reroll",
+      "shared": 8
+     },
+     {
+      "slug": "juggernaut-vayne",
+      "name": "Juggernaut Vayne",
+      "shared": 8
+     }
+    ],
+    "eighth": 0.077,
+    "stuck8": {
+     "share": 0.283,
+     "avp": 5.58
+    }
+   }
   }
  ],
  "icons": {
@@ -10814,7 +19024,73 @@
   "Scroll of Heavenly Prayer": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Heavenscale19_HeavenlyPrayer.png",
   "Scroll of the Beast": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Heavenscale19_DangerousItem.png",
   "Beach Pop Emblem": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Oceansong19_Emblem.png",
-  "Thief's Gloves": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_ThiefsGloves.png"
+  "Thief's Gloves": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_ThiefsGloves.png",
+  "Tear of the Goddess": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Component_TearOfTheGoddess.png",
+  "Negatron Cloak": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Component_NegatronCloak.png",
+  "Sparring Gloves": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Component_SparringGloves.png",
+  "Needlessly Large Rod": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Component_NeedlesslyLargeRod.png",
+  "Recurve Bow": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Component_RecurveBow.png",
+  "Luden's Tempest": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_LudensTempest.png",
+  "Eternal Pact": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_EternalPact.png",
+  "Manazane": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_Manazane.png",
+  "Radiant Blue Buff": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_BlueBuffRadiant.png",
+  "Radiant Adaptive Helm": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_AdaptiveHelm_Radiant.png",
+  "B.F. Sword": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Component_BFSword.png",
+  "Giant's Belt": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Component_GiantsBelt.png",
+  "Chain Vest": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Component_ChainVest.png",
+  "Death's Defiance": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_DeathsDefiance.png",
+  "Infinity Force": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_InfinityForce.png",
+  "Void Gauntlet": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_VoidGauntlet.png",
+  "The Indomitable": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_TheIndomitable.png",
+  "Radiant Gargoyle Stoneplate": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_GargoyleStoneplate_Radiant.png",
+  "Radiant Warmog's Armor": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_WarmogsArmorRadiant.png",
+  "Radiant Spirit Visage": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SpiritVisage_Radiant.png",
+  "Blighting Jewel": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_BlightingJewel.png",
+  "Dawncore": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_Dawncore.png",
+  "Lightshield Crest": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_LightshieldCrest.png",
+  "Radiant Sterak's Gage": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SteraksGageRadiant.png",
+  "Radiant Void Staff": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_VoidStaffRadiant.png",
+  "Hullcrusher": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_Hullcrusher.png",
+  "Radiant Bramble Vest": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_BrambleVestRadiant.png",
+  "Radiant Sunfire Cape": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SunfireCape_Radiant.png",
+  "Seeker's Armguard": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_SeekersArmguard.png",
+  "Statikk Shiv": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_StatikkShiv.png",
+  "Radiant Giant Slayer": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_GiantSlayer_Radiant.png",
+  "Fishbones": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_Fishbones.png",
+  "Flickerblades": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_NavoriFlickerblade.png",
+  "Lich Bane": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_LichBane.png",
+  "Radiant Jeweled Gauntlet": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_JeweledGauntletRadiant.png",
+  "Radiant Red Buff": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_RedBuffRadiant.png",
+  "Radiant Striker's Flail": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_StrikersFlailRadiant.png",
+  "Radiant Morellonomicon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_MorellonomiconRadiant.png",
+  "Radiant Titan's Resolve": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_TitansResolve_Radiant.png",
+  "Talisman of Ascension": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Item_Artifact_TalismanOfAscension.png",
+  "Radiant Spear of Shojin": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SpearOfShojinRadiant.png",
+  "Radiant Hextech Gunblade": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_HextechGunbladeRadiant.png",
+  "Radiant Bloodthirster": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_BloodthirsterRadiant.png",
+  "Radiant Protector's Vow": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_ProtectorsVowRadiant.png",
+  "Prismatic Crownguard": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_CrownguardRadiant.png",
+  "Aegis of Dawn": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_AegisOfDawn.png",
+  "Aegis of Dusk": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_AegisOfDusk.png",
+  "Cappa Juice": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_CappaJuice.png",
+  "Zhonya's Paradox": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_ZhonyasParadox.png",
+  "Radiant Kraken's Fury": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_KrakensFury_Radiant.png",
+  "Silvermere Dawn": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_SilvermereDawn.png",
+  "Wit's End": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_WitsEnd.png",
+  "Mittens": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_Mittens.png",
+  "Radiant Steadfast Heart": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_SteadfastHeartRadiant.png",
+  "Titanic Hydra": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_TitanicHydra.png",
+  "Radiant Dragon's Claw": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_DragonsClawRadiant.png",
+  "Horizon Focus": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_HorizonFocus.png",
+  "Radiant Ionic Spark": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_IonicSparkRadiant.png",
+  "Radiant Evenshroud": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_EvenshroudRadiant.png",
+  "Hellfire Hatchet": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_Artifact_HellfireHatchet.png",
+  "Radiant Quicksilver": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_QuicksilverRadiant.png",
+  "Radiant Hand of Justice": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_HandOfJusticeRadiant.png",
+  "Radiant Nashor's Tooth": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_NashorsToothRadiant.png",
+  "Radiant Edge of Night": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_EdgeOfNightRadiant.png",
+  "Radiant Last Whisper": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_LastWhisperRadiant.png",
+  "Radiant Archangel's Staff": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-item/DA_ArchangelsStaffRadiant.png"
  },
  "buildSlugs": {
   "elise": "elise",
