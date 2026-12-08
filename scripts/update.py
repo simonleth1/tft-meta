@@ -121,6 +121,48 @@ def pick_best(builds):
     return min(ok, key=lambda b: b["avp"])
 
 
+# ---------- champion images (Riot Data Dragon) ----------
+DDRAGON = "https://ddragon.leagueoflegends.com"
+
+
+def norm(s):
+    return re.sub(r"[^a-z]", "", s.lower())
+
+
+def champion_images(set_no):
+    """Return {ddragon_id: {name, icon, splash}} for the given set, or {} on failure."""
+    try:
+        with urllib.request.urlopen(f"{DDRAGON}/api/versions.json", timeout=60) as r:
+            ver = json.load(r)[0]
+        with urllib.request.urlopen(f"{DDRAGON}/cdn/{ver}/data/en_US/tft-champion.json", timeout=60) as r:
+            data = json.load(r)["data"]
+    except Exception as e:
+        print(f"  ! Data Dragon: {e}", file=sys.stderr)
+        return {}
+    base = f"{DDRAGON}/cdn/{ver}/img/tft-champion/"
+    out = {}
+    for cid, c in data.items():
+        if not re.search(rf"(?<!\d){set_no}(?!\d)", cid):
+            continue
+        img = c.get("image", {})
+        out[cid] = dict(name=c.get("name", ""),
+                        icon=base + img["icon"] if img.get("icon") else None,
+                        splash=base + img["full"] if img.get("full") else None)
+    return out
+
+
+def match_image(unit, images):
+    cands = [(k, v) for k, v in images.items() if norm(v["name"]) == norm(unit["name"].split("(")[0])]
+    if not cands:  # e.g. "Nunu & Willump" vs "Nunu"
+        cands = [(k, v) for k, v in images.items()
+                 if norm(v["name"]) and (norm(unit["name"]).startswith(norm(v["name"]))
+                                         or norm(v["name"]).startswith(norm(unit["name"])))]
+    if len(cands) > 1:  # several versions of one champion, e.g. Akali (K/DA) and Akali (True Damage)
+        variant = norm(unit["name"].split("(")[-1]) if "(" in unit["name"] else ""
+        cands = [c for c in cands if variant and variant in norm(c[0])] or cands
+    return cands[0] if cands else (None, None)
+
+
 # ---------- comps ----------
 def parse_comps(page, icons):
     comps = []
@@ -150,8 +192,10 @@ def parse_comps(page, icons):
                 icons[alt] = src
                 items.append(alt)
             pr = re.search(r"comp-priority-(\d+)", w)
+            tip = re.search(r'data-unit-tip="([^"]+)"', w)
             units.append(dict(name=html.unescape(u.group(2)), cost=int(u.group(1)), items=items,
-                              priority=int(pr.group(1)) if pr else None))
+                              priority=int(pr.group(1)) if pr else None,
+                              id=tip.group(1) if tip else None))
         comps.append(dict(id=cid, tier=tier.group(1), name=clean(name.group(1)), tags=tags,
                           avp=num(stats.get("avg", "") or ""), top4=stats.get("top4"),
                           win=stats.get("win"), play=stats.get("play"),
@@ -174,6 +218,15 @@ def main():
     same_set = old.get("set") == set_no
     old_champs = {c["slug"]: c for c in old.get("champions", [])} if same_set else {}
     slugmap = dict(old.get("buildSlugs", {})) if same_set else {}
+
+    images = champion_images(set_no)
+    print(f"Data Dragon: {len(images)} champion images")
+    for u in roster:
+        cid, img = match_image(u, images)
+        prev = old_champs.get(u["slug"], {})
+        u["ddid"] = cid or prev.get("ddid")
+        u["img"] = (img or {}).get("icon") or prev.get("img")
+        u["splash"] = (img or {}).get("splash") or prev.get("splash")
 
     champions = []
     for u in roster:
@@ -202,6 +255,15 @@ def main():
     if len(comps) < 5:
         print("Comps page failed; keeping previous comps.", file=sys.stderr)
         comps = old.get("comps", []) if same_set else []
+    by_id = {c["ddid"]: c for c in champions if c.get("ddid")}
+    by_name = {norm(c["name"]): c for c in champions}
+    for comp in comps:
+        for cu in comp["units"]:
+            ch = by_id.get(cu.get("id")) or by_name.get(norm(cu["name"]))
+            if not ch and cu.get("id") in images:
+                cu["img"] = images[cu["id"]]["icon"]
+            elif ch:
+                cu["img"], cu["cost"], cu["name"] = ch.get("img"), ch["cost"], ch["name"]
     patch = re.search(r"Patch (\d+\.\d+\w?)", comps_page or roster_page or "")
 
     fresh = sum(1 for c in champions if not c["stale"])

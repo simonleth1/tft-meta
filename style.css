@@ -144,3 +144,31 @@ details.more summary:hover{color:var(--ink)}
   .comp,.ch{animation:in .35s ease both}
   @keyframes in{from{transform:translateY(6px)}to{transform:none}}
 }
+
+/* portrætter (Riot Data Dragon) */
+.board{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))}
+.unit{padding:6px 6px 8px;text-align:center;justify-items:center}
+.unit .un{font-size:12.5px}
+.unit .its{justify-content:center}
+.pt{display:block;width:100%;max-width:72px;aspect-ratio:1;object-fit:cover;border-radius:10px;border:2px solid var(--c);background:var(--card2)}
+.pt-x{display:grid;place-items:center;font:900 22px var(--display);color:var(--muted);text-transform:uppercase}
+.unit.carry .pt{box-shadow:0 0 0 2px var(--gold),0 0 18px rgba(255,207,74,.45)}
+.ch{padding-top:0;overflow:hidden}
+.ch-art{position:relative;margin:0 -14px;min-height:132px;display:flex;align-items:flex-end;background:var(--card2)}
+.ch-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.ch-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,12,34,0) 25%,rgba(33,26,61,.75) 65%,var(--card) 100%)}
+.ch-art .ch-h{position:relative;z-index:1;width:100%;padding:0 14px 6px}
+.ch-art h3{font-size:20px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.ch-art .tt{color:#e6e0ff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.ch-art .badge{box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.ch-art.no-art{min-height:0;padding-top:14px}
+.pt{height:auto}
+@media (max-width:600px){
+  .top-in{flex-wrap:nowrap;gap:8px;min-height:54px}
+  .brand{font-size:19px;flex:none}
+  .brand span{white-space:nowrap}
+  .nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{flex:none;padding:8px 10px;font-size:13.5px;min-height:40px}
+  .board{grid-template-columns:repeat(auto-fill,minmax(74px,1fr))}
+}

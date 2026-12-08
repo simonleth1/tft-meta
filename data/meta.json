@@ -52,7 +52,10 @@
      "win": "4.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Elise19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Elise19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Elise19_Splash.png"
   },
   {
    "slug": "gnar",
@@ -134,7 +137,10 @@
      "win": "7.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Gnar19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gnar19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gnar19_Splash.png"
   },
   {
    "slug": "katarina",
@@ -172,7 +178,10 @@
      "win": "6.5%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Katarina19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Katarina19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Katarina19_Splash.png"
   },
   {
    "slug": "kayn",
@@ -232,7 +241,10 @@
      "win": "4.4%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Kayn19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayn19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayn19_Splash.png"
   },
   {
    "slug": "kennen",
@@ -281,7 +293,10 @@
      "win": "13.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Kennen19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kennen19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kennen19_Splash.png"
   },
   {
    "slug": "kobuko",
@@ -374,7 +389,10 @@
      "win": "19.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Kobuko19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kobuko19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kobuko19_Splash.png"
   },
   {
    "slug": "lillia",
@@ -412,7 +430,10 @@
      "win": "14.5%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Lillia19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19_Splash.png"
   },
   {
    "slug": "neeko",
@@ -506,7 +527,10 @@
      "win": "16.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Neeko19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Neeko19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Neeko19_Splash.png"
   },
   {
    "slug": "olaf",
@@ -545,7 +569,10 @@
      "win": "8.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Olaf19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19_Splash.png"
   },
   {
    "slug": "sett",
@@ -594,7 +621,10 @@
      "win": "4.3%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Sett19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Sett19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Sett19_Splash.png"
   },
   {
    "slug": "taric",
@@ -654,7 +684,10 @@
      "win": "11.1%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Taric19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Taric19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Taric19_Splash.png"
   },
   {
    "slug": "varus",
@@ -714,7 +747,10 @@
      "win": "7.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Varus19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Varus19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Varus19_Splash.png"
   },
   {
    "slug": "yunara",
@@ -796,7 +832,10 @@
      "win": "6.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Yunara19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yunara19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yunara19_Splash.png"
   },
   {
    "slug": "ziggs",
@@ -890,7 +929,10 @@
      "win": "15.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Ziggs19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ziggs19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ziggs19_Splash.png"
   },
   {
    "slug": "zoe",
@@ -939,7 +981,10 @@
      "win": "6.5%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Zoe19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zoe19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zoe19_Splash.png"
   },
   {
    "slug": "annie",
@@ -1011,7 +1056,10 @@
      "win": "17.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Annie19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Annie19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Annie19_Splash.png"
   },
   {
    "slug": "ashe",
@@ -1104,7 +1152,10 @@
      "win": "7.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Ashe19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ashe19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ashe19_Splash.png"
   },
   {
    "slug": "camille",
@@ -1142,7 +1193,10 @@
      "win": "7.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Camille19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Camille19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Camille19_Splash.png"
   },
   {
    "slug": "ezreal",
@@ -1191,7 +1245,10 @@
      "win": "1.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Ezreal19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ezreal19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ezreal19_Splash.png"
   },
   {
    "slug": "gragas",
@@ -1284,7 +1341,10 @@
      "win": "19.3%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Gragas19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gragas19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gragas19_Splash.png"
   },
   {
    "slug": "illaoi",
@@ -1333,7 +1393,10 @@
      "win": "11.2%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Illaoi19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19_Splash.png"
   },
   {
    "slug": "jax",
@@ -1372,7 +1435,10 @@
      "win": "21.3%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Jax19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jax19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jax19_Splash.png"
   },
   {
    "slug": "karthus",
@@ -1443,7 +1509,10 @@
      "win": "8.1%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Karthus19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Karthus19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Karthus19_Splash.png"
   },
   {
    "slug": "lucian",
@@ -1493,7 +1562,10 @@
      "win": "5.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Lucian19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lucian19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lucian19_Splash.png"
   },
   {
    "slug": "lulu",
@@ -1531,7 +1603,10 @@
      "win": "16.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Lulu19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lulu19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lulu19_Splash.png"
   },
   {
    "slug": "lux",
@@ -1624,7 +1699,10 @@
      "win": "8.0%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Lux19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lux19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lux19_Splash.png"
   },
   {
    "slug": "nasus",
@@ -1717,7 +1795,10 @@
      "win": "25.2%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Nasus19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nasus19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nasus19_Splash.png"
   },
   {
    "slug": "qiyana",
@@ -1810,7 +1891,10 @@
      "win": "19.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Qiyana19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Qiyana19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Qiyana19_Splash.png"
   },
   {
    "slug": "renata-glasc",
@@ -1870,7 +1954,10 @@
      "win": "14.0%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_RenataGlasc19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_RenataGlasc19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_RenataGlasc19_Splash.png"
   },
   {
    "slug": "renekton",
@@ -1930,7 +2017,10 @@
      "win": "8.2%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Renekton19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Renekton19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Renekton19_Splash.png"
   },
   {
    "slug": "samira",
@@ -1969,7 +2059,10 @@
      "win": "3.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Samira19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Samira19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Samira19_Splash.png"
   },
   {
    "slug": "seraphine",
@@ -2061,7 +2154,10 @@
      "win": "27.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Seraphine19_Indie",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Seraphine19_Indie.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Seraphine19_Indie_Splash.png"
   },
   {
    "slug": "tristana",
@@ -2154,7 +2250,10 @@
      "win": "18.0%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Tristana19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tristana19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tristana19_Splash.png"
   },
   {
    "slug": "amumu",
@@ -2246,7 +2345,10 @@
      "win": "17.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Amumu19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Amumu19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Amumu19_Splash.png"
   },
   {
    "slug": "bard",
@@ -2295,7 +2397,10 @@
      "win": "15.3%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Bard19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Bard19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Bard19_Splash.png"
   },
   {
    "slug": "braum",
@@ -2388,7 +2493,10 @@
      "win": "16.1%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Braum19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Braum19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Braum19_Splash.png"
   },
   {
    "slug": "briar",
@@ -2470,7 +2578,10 @@
      "win": "17.0%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Briar19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Briar19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Briar19_Splash.png"
   },
   {
    "slug": "draven",
@@ -2563,7 +2674,10 @@
      "win": "18.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Draven19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Draven19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Draven19_Splash.png"
   },
   {
    "slug": "ekko",
@@ -2635,7 +2749,10 @@
      "win": "12.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Ekko19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ekko19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ekko19_Splash.png"
   },
   {
    "slug": "evelynn",
@@ -2684,7 +2801,10 @@
      "win": "14.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Evelynn19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Evelynn19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Evelynn19_Splash.png"
   },
   {
    "slug": "galio",
@@ -2733,7 +2853,10 @@
      "win": "4.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Galio19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19_Splash.png"
   },
   {
    "slug": "k-sante",
@@ -2771,7 +2894,10 @@
      "win": "8.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_KSante19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19_Splash.png"
   },
   {
    "slug": "kai-sa",
@@ -2864,7 +2990,10 @@
      "win": "9.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Kaisa19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kaisa19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kaisa19_Splash.png"
   },
   {
    "slug": "malzahar",
@@ -2957,7 +3086,10 @@
      "win": "13.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Malzahar19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Malzahar19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Malzahar19_Splash.png"
   },
   {
    "slug": "senna",
@@ -3050,7 +3182,10 @@
      "win": "15.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Senna19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Senna19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Senna19_Splash.png"
   },
   {
    "slug": "swain",
@@ -3089,7 +3224,10 @@
      "win": "8.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Swain19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19_Splash.png"
   },
   {
    "slug": "syndra",
@@ -3138,7 +3276,10 @@
      "win": "10.3%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Syndra19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Syndra19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Syndra19_Splash.png"
   },
   {
    "slug": "tibbers",
@@ -3198,7 +3339,10 @@
      "win": "8.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Tibbers19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tibbers19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tibbers19_Splash.png"
   },
   {
    "slug": "viego",
@@ -3259,7 +3403,10 @@
      "win": "9.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Viego19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Viego19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Viego19_Splash.png"
   },
   {
    "slug": "ahri",
@@ -3352,7 +3499,10 @@
      "win": "16.3%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_19_Ahri",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_19_Ahri.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_19_Ahri_Splash.png"
   },
   {
    "slug": "alistar",
@@ -3444,7 +3594,10 @@
      "win": "11.1%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Alistar19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Alistar19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Alistar19_Splash.png"
   },
   {
    "slug": "alune",
@@ -3538,7 +3691,10 @@
      "win": "20.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Alune19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Alune19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Alune19_Splash.png"
   },
   {
    "slug": "aurora",
@@ -3631,7 +3787,10 @@
      "win": "14.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Aurora19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Aurora19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Aurora19_Splash.png"
   },
   {
    "slug": "garen",
@@ -3724,7 +3883,10 @@
      "win": "17.0%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Garen19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Garen19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Garen19_Splash.png"
   },
   {
    "slug": "graves",
@@ -3817,7 +3979,10 @@
      "win": "14.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Graves19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Graves19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Graves19_Splash.png"
   },
   {
    "slug": "jhin",
@@ -3910,7 +4075,10 @@
      "win": "16.4%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Jhin19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jhin19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jhin19_Splash.png"
   },
   {
    "slug": "jinx",
@@ -4003,7 +4171,10 @@
      "win": "14.5%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Jinx19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jinx19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jinx19_Splash.png"
   },
   {
    "slug": "kayle",
@@ -4096,7 +4267,10 @@
      "win": "12.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Kayle19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayle19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayle19_Splash.png"
   },
   {
    "slug": "leona",
@@ -4190,7 +4364,10 @@
      "win": "15.2%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Leona19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19_Splash.png"
   },
   {
    "slug": "locke",
@@ -4228,7 +4405,10 @@
      "win": "10.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Locke19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Locke19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Locke19_Splash.png"
   },
   {
    "slug": "mel",
@@ -4299,7 +4479,10 @@
      "win": "20.3%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Mel19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mel19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mel19_Splash.png"
   },
   {
    "slug": "shyvana",
@@ -4392,7 +4575,10 @@
      "win": "16.2%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Shyvana19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Shyvana19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Shyvana19_Splash.png"
   },
   {
    "slug": "thresh",
@@ -4485,7 +4671,10 @@
      "win": "20.4%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Thresh19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Thresh19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Thresh19_Splash.png"
   },
   {
    "slug": "vayne",
@@ -4578,7 +4767,10 @@
      "win": "13.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Vayne19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vayne19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vayne19_Splash.png"
   },
   {
    "slug": "wukong",
@@ -4670,7 +4862,10 @@
      "win": "16.5%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Wukong19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Wukong19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Wukong19_Splash.png"
   },
   {
    "slug": "xayah",
@@ -4763,7 +4958,10 @@
      "win": "15.1%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Xayah19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Xayah19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Xayah19_Splash.png"
   },
   {
    "slug": "yasuo",
@@ -4856,7 +5054,10 @@
      "win": "10.4%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Yasuo19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yasuo19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yasuo19_Splash.png"
   },
   {
    "slug": "yone",
@@ -4905,7 +5106,10 @@
      "win": "9.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Yone19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yone19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yone19_Splash.png"
   },
   {
    "slug": "yorick",
@@ -4998,7 +5202,10 @@
      "win": "12.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Yorick19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yorick19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yorick19_Splash.png"
   },
   {
    "slug": "yuumi",
@@ -5058,7 +5265,10 @@
      "win": "17.3%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Yuumi19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yuumi19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yuumi19_Splash.png"
   },
   {
    "slug": "zac",
@@ -5151,7 +5361,10 @@
      "win": "15.1%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Zac19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zac19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zac19_Splash.png"
   },
   {
    "slug": "akali-k-da",
@@ -5243,7 +5456,10 @@
      "win": "18.2%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_AkaliKDA19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_AkaliKDA19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_AkaliKDA19_Splash.png"
   },
   {
    "slug": "akali-true-damage",
@@ -5325,7 +5541,10 @@
      "win": "16.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Akali_TrueDamage19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Akali_TrueDamage19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Akali_TrueDamage19_Splash.png"
   },
   {
    "slug": "aphelios",
@@ -5417,7 +5636,10 @@
      "win": "14.7%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Aphelios19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Aphelios19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Aphelios19_Splash.png"
   },
   {
    "slug": "dr-mundo",
@@ -5510,7 +5732,10 @@
      "win": "27.1%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_DrMundo19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_DrMundo19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_DrMundo19_Splash.png"
   },
   {
    "slug": "gwen",
@@ -5603,7 +5828,10 @@
      "win": "15.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Gwen19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gwen19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gwen19_Splash.png"
   },
   {
    "slug": "janna",
@@ -5653,7 +5881,10 @@
      "win": "25.2%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Janna19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Janna19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Janna19_Splash.png"
   },
   {
    "slug": "lee-sin",
@@ -5745,7 +5976,10 @@
      "win": "30.4%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_LeeSin19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_LeeSin19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_LeeSin19_Splash.png"
   },
   {
    "slug": "miss-fortune",
@@ -5838,7 +6072,10 @@
      "win": "20.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_MissFortune19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_MissFortune19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_MissFortune19_Splash.png"
   },
   {
    "slug": "mordekaiser",
@@ -5930,7 +6167,10 @@
      "win": "13.0%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Mordekaiser19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mordekaiser19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mordekaiser19_Splash.png"
   },
   {
    "slug": "nidalee",
@@ -6023,7 +6263,10 @@
      "win": "32.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Nidalee19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nidalee19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nidalee19_Splash.png"
   },
   {
    "slug": "nunu-and-willump",
@@ -6061,7 +6304,10 @@
      "win": "30.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Nunu19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nunu19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nunu19_Splash.png"
   },
   {
    "slug": "pyke",
@@ -6154,7 +6400,10 @@
      "win": "16.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Pyke19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Pyke19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Pyke19_Splash.png"
   },
   {
    "slug": "rell",
@@ -6247,7 +6496,10 @@
      "win": "19.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Rell19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rell19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rell19_Splash.png"
   },
   {
    "slug": "taliyah",
@@ -6340,7 +6592,10 @@
      "win": "13.4%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Taliyah19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Taliyah19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Taliyah19_Splash.png"
   },
   {
    "slug": "teemo",
@@ -6433,7 +6688,10 @@
      "win": "46.8%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Teemo19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Teemo19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Teemo19_Splash.png"
   },
   {
    "slug": "twisted-fate",
@@ -6493,7 +6751,10 @@
      "win": "26.1%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_TwistedFate19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_TwistedFate19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_TwistedFate19_Splash.png"
   },
   {
    "slug": "vi",
@@ -6531,7 +6792,10 @@
      "win": "26.1%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Vi19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vi19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vi19_Splash.png"
   },
   {
    "slug": "vladimir",
@@ -6624,7 +6888,10 @@
      "win": "31.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Vladimir19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vladimir19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vladimir19_Splash.png"
   },
   {
    "slug": "zeri",
@@ -6717,7 +6984,10 @@
      "win": "23.5%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Zeri19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zeri19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zeri19_Splash.png"
   },
   {
    "slug": "baron-nashor",
@@ -6754,7 +7024,10 @@
      "win": "32.2%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_BaronNashor19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_BaronNashor19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_BaronNashor19_Splash.png"
   },
   {
    "slug": "rakan",
@@ -6847,7 +7120,10 @@
      "win": "48.9%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Rakan19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rakan19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rakan19_Splash.png"
   },
   {
    "slug": "smeech",
@@ -6918,7 +7194,10 @@
      "win": "37.6%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Smeech19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Smeech19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Smeech19_Splash.png"
   },
   {
    "slug": "sona",
@@ -7011,7 +7290,10 @@
      "win": "58.0%"
     }
    ],
-   "stale": false
+   "stale": false,
+   "ddid": "DA_Sona19",
+   "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Sona19.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Sona19_Splash.png"
   }
  ],
  "comps": [
@@ -7075,23 +7357,25 @@
    "units": [
     {
      "name": "Sona",
-     "cost": 5,
+     "cost": 7,
      "items": [
       "Adaptive Helm",
       "Blue Buff",
       "Jeweled Gauntlet"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Sona19.png"
     },
     {
      "name": "Smeech",
-     "cost": 5,
+     "cost": 7,
      "items": [
       "Sterak's Gage",
       "Bloodthirster",
       "Titan's Resolve"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Smeech19.png"
     },
     {
      "name": "Dr. Mundo",
@@ -7101,7 +7385,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_DrMundo19.png"
     },
     {
      "name": "Mel",
@@ -7111,43 +7396,50 @@
       "Morellonomicon",
       "Spear of Shojin"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mel19.png"
     },
     {
      "name": "Rakan",
-     "cost": 5,
+     "cost": 7,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rakan19.png"
     },
     {
      "name": "Rell",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rell19.png"
     },
     {
      "name": "Leona",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "Galio",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png"
     },
     {
      "name": "K'Sante",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     },
     {
      "name": "Swain",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     }
    ],
    "code": "024123fb40042a42c42241941144842dTFTSet19"
@@ -7198,7 +7490,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kobuko19.png"
     },
     {
      "name": "Teemo",
@@ -7208,7 +7501,8 @@
       "Spear of Shojin",
       "Guinsoo's Rageblade"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Teemo19.png"
     },
     {
      "name": "Tristana",
@@ -7218,7 +7512,8 @@
       "Deathblade",
       "Guinsoo's Rageblade"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tristana19.png"
     },
     {
      "name": "Ziggs",
@@ -7227,31 +7522,36 @@
       "Guinsoo's Rageblade",
       "Jeweled Gauntlet"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ziggs19.png"
     },
     {
      "name": "Nunu & Willump",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nunu19.png"
     },
     {
      "name": "Rell",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rell19.png"
     },
     {
      "name": "Shyvana",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Shyvana19.png"
     },
     {
      "name": "Lulu",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lulu19.png"
     }
    ],
    "code": "0241044441643443142942241e000000TFTSet19"
@@ -7307,7 +7607,8 @@
       "Jeweled Gauntlet",
       "Striker's Flail"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ziggs19.png"
     },
     {
      "name": "Kobuko",
@@ -7317,7 +7618,8 @@
       "Spirit Visage",
       "Warmog's Armor"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kobuko19.png"
     },
     {
      "name": "Seraphine",
@@ -7327,7 +7629,8 @@
       "Void Staff",
       "Morellonomicon"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Seraphine19_Indie.png"
     },
     {
      "name": "Teemo",
@@ -7337,31 +7640,36 @@
       "Jeweled Gauntlet",
       "Rabadon's Deathcap"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Teemo19.png"
     },
     {
      "name": "Garen",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Garen19.png"
     },
     {
      "name": "Swain",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     },
     {
      "name": "Lulu",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lulu19.png"
     },
     {
      "name": "Tristana",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tristana19.png"
     }
    ],
    "code": "0241044441643442d431427401000000TFTSet19"
@@ -7412,7 +7720,8 @@
       "Hextech Gunblade",
       "Blue Buff"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_RenataGlasc19.png"
     },
     {
      "name": "Jax",
@@ -7422,7 +7731,8 @@
       "Bloodthirster",
       "Spear of Shojin"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jax19.png"
     },
     {
      "name": "Nasus",
@@ -7432,7 +7742,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nasus19.png"
     },
     {
      "name": "Leona",
@@ -7442,31 +7753,36 @@
       "Gargoyle Stoneplate",
       "Sunfire Cape"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "Garen",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Garen19.png"
     },
     {
      "name": "K'Sante",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     },
     {
      "name": "Tibbers",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tibbers19.png"
     },
     {
      "name": "Lillia",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png"
     }
    ],
    "code": "02407411413412423433401000000000TFTSet19"
@@ -7514,7 +7830,8 @@
       "Spear of Shojin",
       "Striker's Flail"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Neeko19.png"
     },
     {
      "name": "Seraphine",
@@ -7524,7 +7841,8 @@
       "Morellonomicon",
       "Spear of Shojin"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Seraphine19_Indie.png"
     },
     {
      "name": "Gragas",
@@ -7534,41 +7852,48 @@
       "Warmog's Armor",
       "Crownguard"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gragas19.png"
     },
     {
-     "name": "Akali",
+     "name": "Akali (K/DA)",
      "cost": 5,
      "items": [
       "Edge of Night",
       "Hand of Justice",
       "Red Buff"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_AkaliKDA19.png",
+     "id": "DA_AkaliKDA19"
     },
     {
      "name": "Leona",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "Ekko",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ekko19.png"
     },
     {
      "name": "Evelynn",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Evelynn19.png"
     },
     {
      "name": "Lillia",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png"
     }
    ],
    "code": "0240341341c3fe4123ec4273fc000000TFTSet19"
@@ -7608,7 +7933,8 @@
       "Hand of Justice",
       "Spear of Shojin"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Evelynn19.png"
     },
     {
      "name": "Seraphine",
@@ -7618,7 +7944,8 @@
       "Morellonomicon",
       "Spear of Shojin"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Seraphine19_Indie.png"
     },
     {
      "name": "Gragas",
@@ -7628,7 +7955,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gragas19.png"
     },
     {
      "name": "Kai'Sa",
@@ -7638,31 +7966,37 @@
       "Kraken's Fury",
       "Infinity Edge"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kaisa19.png"
     },
     {
-     "name": "Akali",
+     "name": "Akali (K/DA)",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_AkaliKDA19.png",
+     "id": "DA_AkaliKDA19"
     },
     {
      "name": "Leona",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "Lillia",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png"
     },
     {
      "name": "Neeko",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Neeko19.png"
     }
    ],
    "code": "0240341341c3fe4123ec42740a000000TFTSet19"
@@ -7722,7 +8056,8 @@
       "Sterak's Gage",
       "Hand of Justice"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Renekton19.png"
     },
     {
      "name": "Ashe",
@@ -7732,7 +8067,8 @@
       "Last Whisper",
       "Red Buff"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ashe19.png"
     },
     {
      "name": "Zac",
@@ -7742,7 +8078,8 @@
       "Crownguard",
       "Warmog's Armor"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zac19.png"
     },
     {
      "name": "Jax",
@@ -7752,31 +8089,36 @@
       "Spear of Shojin",
       "Titan's Resolve"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jax19.png"
     },
     {
      "name": "Vi",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vi19.png"
     },
     {
      "name": "Bard",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Bard19.png"
     },
     {
      "name": "Galio",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png"
     },
     {
      "name": "K'Sante",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     }
    ],
    "code": "024243f24074004113f4442438000000TFTSet19"
@@ -7828,7 +8170,8 @@
       "Last Whisper",
       "Deathblade"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ashe19.png"
     },
     {
      "name": "Annie",
@@ -7838,7 +8181,8 @@
       "Crownguard",
       "Warmog's Armor"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Annie19.png"
     },
     {
      "name": "Lulu",
@@ -7848,7 +8192,8 @@
       "Archangel's Staff",
       "Blue Buff"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lulu19.png"
     },
     {
      "name": "Syndra",
@@ -7856,31 +8201,36 @@
      "items": [
       "Jeweled Gauntlet"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Syndra19.png"
     },
     {
      "name": "Yorick",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yorick19.png"
     },
     {
      "name": "Zac",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zac19.png"
     },
     {
      "name": "Taric",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Taric19.png"
     },
     {
      "name": "Ziggs",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ziggs19.png"
     }
    ],
    "code": "023f23f043044441642e44243f000000TFTSet19"
@@ -7927,7 +8277,8 @@
       "Spear of Shojin",
       "Rabadon's Deathcap"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Taliyah19.png"
     },
     {
      "name": "Zac",
@@ -7937,7 +8288,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zac19.png"
     },
     {
      "name": "Graves",
@@ -7947,7 +8299,8 @@
       "Hand of Justice",
       "Bloodthirster"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Graves19.png"
     },
     {
      "name": "Yuumi",
@@ -7957,37 +8310,43 @@
       "Morellonomicon",
       "Red Buff"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yuumi19.png"
     },
     {
      "name": "Syndra",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Syndra19.png"
     },
     {
      "name": "Illaoi",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png"
     },
     {
      "name": "Renekton",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Renekton19.png"
     },
     {
      "name": "Taric",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Taric19.png"
     },
     {
      "name": "Zoe",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zoe19.png"
     }
    ],
    "code": "0244243042442f42e441405445000000TFTSet19"
@@ -8046,7 +8405,8 @@
       "Last Whisper",
       "Deathblade"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jhin19.png"
     },
     {
      "name": "Thresh",
@@ -8056,7 +8416,8 @@
       "Spirit Visage",
       "Crownguard"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Thresh19.png"
     },
     {
      "name": "Mel",
@@ -8066,7 +8427,8 @@
       "Void Staff",
       "Spear of Shojin"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mel19.png"
     },
     {
      "name": "K'Sante",
@@ -8074,37 +8436,43 @@
      "items": [
       "Gargoyle Stoneplate"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     },
     {
      "name": "Smeech",
-     "cost": 5,
+     "cost": 7,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Smeech19.png"
     },
     {
      "name": "Vladimir",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vladimir19.png"
     },
     {
      "name": "Galio",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png"
     },
     {
      "name": "Lucian",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lucian19.png"
     },
     {
      "name": "Nasus",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nasus19.png"
     }
    ],
    "code": "0240840043241543a41141942a000000TFTSet19"
@@ -8155,7 +8523,8 @@
       "Edge of Night",
       "Deathblade"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Qiyana19.png"
     },
     {
      "name": "Evelynn",
@@ -8165,7 +8534,8 @@
       "Jeweled Gauntlet",
       "Hand of Justice"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Evelynn19.png"
     },
     {
      "name": "Gragas",
@@ -8175,7 +8545,8 @@
       "Spirit Visage",
       "Evenshroud"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gragas19.png"
     },
     {
      "name": "Graves",
@@ -8185,31 +8556,36 @@
       "Sterak's Gage",
       "Hand of Justice"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Graves19.png"
     },
     {
      "name": "Aurora",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Aurora19.png"
     },
     {
      "name": "Ekko",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ekko19.png"
     },
     {
      "name": "K'Sante",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     },
     {
      "name": "Kennen",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kennen19.png"
     }
    ],
    "code": "024213fe3fc40340f4113f3000000000TFTSet19"
@@ -8274,7 +8650,8 @@
       "Spear of Shojin",
       "Rabadon's Deathcap"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_19_Ahri.png"
     },
     {
      "name": "Garen",
@@ -8284,7 +8661,8 @@
       "Sterak's Gage",
       "Warmog's Armor"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Garen19.png"
     },
     {
      "name": "Alune",
@@ -8294,7 +8672,8 @@
       "Void Staff",
       "Spear of Shojin"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Alune19.png"
     },
     {
      "name": "Dr. Mundo",
@@ -8304,37 +8683,43 @@
       "Warmog's Armor",
       "Crownguard"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_DrMundo19.png"
     },
     {
      "name": "Leona",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "Yone",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yone19.png"
     },
     {
      "name": "K'Sante",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     },
     {
      "name": "Malzahar",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Malzahar19.png"
     },
     {
      "name": "Viego",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Viego19.png"
     }
    ],
    "code": "023e94014124113ee41843e4393fb000TFTSet19"
@@ -8381,7 +8766,8 @@
       "Hand of Justice",
       "Edge of Night"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Viego19.png"
     },
     {
      "name": "Amumu",
@@ -8391,7 +8777,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Amumu19.png"
     },
     {
      "name": "Briar",
@@ -8401,7 +8788,8 @@
       "Bloodthirster",
       "Sterak's Gage"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Briar19.png"
     },
     {
      "name": "Yone",
@@ -8411,31 +8799,36 @@
       "Last Whisper",
       "Bloodthirster"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yone19.png"
     },
     {
      "name": "Garen",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Garen19.png"
     },
     {
      "name": "Yasuo",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yasuo19.png"
     },
     {
      "name": "Camille",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Camille19.png"
     },
     {
      "name": "Kayn",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayn19.png"
     }
    ],
    "code": "024393f743d3ef40e43e3f8401000000TFTSet19"
@@ -8490,7 +8883,8 @@
       "Kraken's Fury",
       "Infinity Edge"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vayne19.png"
     },
     {
      "name": "Zac",
@@ -8500,7 +8894,8 @@
       "Spirit Visage",
       "Warmog's Armor"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zac19.png"
     },
     {
      "name": "Graves",
@@ -8510,7 +8905,8 @@
       "Sterak's Gage",
       "Striker's Flail"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Graves19.png"
     },
     {
      "name": "Twisted Fate",
@@ -8520,37 +8916,43 @@
       "Hextech Gunblade",
       "Jeweled Gauntlet"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_TwistedFate19.png"
     },
     {
      "name": "Pyke",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Pyke19.png"
     },
     {
      "name": "Yorick",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yorick19.png"
     },
     {
      "name": "Gnar",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gnar19.png"
     },
     {
      "name": "Olaf",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     },
     {
      "name": "Taric",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Taric19.png"
     }
    ],
    "code": "0244743f437442402420430435000000TFTSet19"
@@ -8598,7 +9000,8 @@
       "Bloodthirster",
       "Spear of Shojin"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jax19.png"
     },
     {
      "name": "Nasus",
@@ -8608,7 +9011,8 @@
       "Spirit Visage",
       "Crownguard"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nasus19.png"
     },
     {
      "name": "Leona",
@@ -8618,7 +9022,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "Kennen",
@@ -8627,31 +9032,36 @@
       "Jeweled Gauntlet",
       "Hand of Justice"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kennen19.png"
     },
     {
      "name": "Vi",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vi19.png"
     },
     {
      "name": "K'Sante",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     },
     {
      "name": "Seraphine",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Seraphine19_Indie.png"
     },
     {
      "name": "Lillia",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png"
     }
    ],
    "code": "0240741141340f412438427000000000TFTSet19"
@@ -8692,7 +9102,8 @@
       "Hand of Justice",
       "Edge of Night"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Viego19.png"
     },
     {
      "name": "Briar",
@@ -8702,7 +9113,8 @@
       "Bloodthirster",
       "Sterak's Gage"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Briar19.png"
     },
     {
      "name": "Garen",
@@ -8712,37 +9124,43 @@
       "Sunfire Cape",
       "Warmog's Armor"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Garen19.png"
     },
     {
      "name": "Ahri",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_19_Ahri.png"
     },
     {
      "name": "Yasuo",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yasuo19.png"
     },
     {
      "name": "Yone",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yone19.png"
     },
     {
      "name": "Syndra",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Syndra19.png"
     },
     {
      "name": "Renata Glasc",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_RenataGlasc19.png"
     }
    ],
    "code": "024394013e943e43d42342e3f7000000TFTSet19"
@@ -8789,7 +9207,8 @@
       "Striker's Flail",
       "Hextech Gunblade"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Malzahar19.png"
     },
     {
      "name": "Amumu",
@@ -8799,7 +9218,8 @@
       "Spirit Visage",
       "Warmog's Armor"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Amumu19.png"
     },
     {
      "name": "Alune",
@@ -8809,7 +9229,8 @@
       "Morellonomicon",
       "Spear of Shojin"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Alune19.png"
     },
     {
      "name": "Ekko",
@@ -8819,25 +9240,29 @@
       "Spirit Visage",
       "Crownguard"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ekko19.png"
     },
     {
      "name": "Braum",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Braum19.png"
     },
     {
      "name": "Lux",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lux19.png"
     },
     {
      "name": "Neeko",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Neeko19.png"
     }
    ],
    "code": "024183fc3ee3f641741c3ef000000000TFTSet19"
@@ -8898,7 +9323,8 @@
       "Infinity Edge",
       "Last Whisper"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jinx19.png"
     },
     {
      "name": "Shyvana",
@@ -8908,7 +9334,8 @@
       "Spirit Visage",
       "Warmog's Armor"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Shyvana19.png"
     },
     {
      "name": "Mel",
@@ -8918,7 +9345,8 @@
       "Void Staff",
       "Blue Buff"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mel19.png"
     },
     {
      "name": "Yuumi",
@@ -8928,37 +9356,43 @@
       "Blue Buff",
       "Spear of Shojin"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yuumi19.png"
     },
     {
      "name": "Smeech",
-     "cost": 5,
+     "cost": 7,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Smeech19.png"
     },
     {
      "name": "Braum",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Braum19.png"
     },
     {
      "name": "Galio",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png"
     },
     {
      "name": "Annie",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Annie19.png"
     },
     {
      "name": "Lucian",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lucian19.png"
     }
    ],
    "code": "024094294003f04153f644141942a000TFTSet19"
@@ -9005,7 +9439,8 @@
       "Guinsoo's Rageblade",
       "Edge of Night"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mordekaiser19.png"
     },
     {
      "name": "Yorick",
@@ -9015,7 +9450,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yorick19.png"
     },
     {
      "name": "Kayle",
@@ -9025,7 +9461,8 @@
       "Jeweled Gauntlet",
       "Void Staff"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayle19.png"
     },
     {
      "name": "Karthus",
@@ -9034,31 +9471,36 @@
       "Blue Buff",
       "Jeweled Gauntlet"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Karthus19.png"
     },
     {
      "name": "Vi",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vi19.png"
     },
     {
      "name": "Annie",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Annie19.png"
     },
     {
      "name": "Jax",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jax19.png"
     },
     {
      "name": "Olaf",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     }
    ],
    "code": "0240d43f44744943840b3f0407000000TFTSet19"
@@ -9109,7 +9551,8 @@
       "Blue Buff",
       "Striker's Flail"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Draven19.png"
     },
     {
      "name": "Braum",
@@ -9119,7 +9562,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Braum19.png"
     },
     {
      "name": "Kai'Sa",
@@ -9129,7 +9573,8 @@
       "Last Whisper",
       "Red Buff"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kaisa19.png"
     },
     {
      "name": "Vayne",
@@ -9139,31 +9584,36 @@
       "Kraken's Fury",
       "Infinity Edge"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vayne19.png"
     },
     {
      "name": "Yuumi",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yuumi19.png"
     },
     {
      "name": "Swain",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     },
     {
      "name": "Illaoi",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png"
     },
     {
      "name": "Olaf",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     }
    ],
    "code": "023fa3f640a40543742d447441000000TFTSet19"
@@ -9222,7 +9672,8 @@
       "Jeweled Gauntlet",
       "Striker's Flail"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayle19.png"
     },
     {
      "name": "Yorick",
@@ -9232,7 +9683,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yorick19.png"
     },
     {
      "name": "Mel",
@@ -9242,7 +9694,8 @@
       "Spear of Shojin",
       "Morellonomicon"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mel19.png"
     },
     {
      "name": "Locke",
@@ -9252,37 +9705,43 @@
       "Hand of Justice",
       "Jeweled Gauntlet"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Locke19.png"
     },
     {
      "name": "Smeech",
-     "cost": 5,
+     "cost": 7,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Smeech19.png"
     },
     {
      "name": "Bard",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Bard19.png"
     },
     {
      "name": "Galio",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png"
     },
     {
      "name": "Swain",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     },
     {
      "name": "Olaf",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     }
    ],
    "code": "0242d40d44740043f3f441941442a000TFTSet19"
@@ -9321,7 +9780,8 @@
       "Last Whisper",
       "Blue Buff"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Draven19.png"
     },
     {
      "name": "Braum",
@@ -9331,7 +9791,8 @@
       "Warmog's Armor",
       "Crownguard"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Braum19.png"
     },
     {
      "name": "Twisted Fate",
@@ -9341,7 +9802,8 @@
       "Jeweled Gauntlet",
       "Rabadon's Deathcap"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_TwistedFate19.png"
     },
     {
      "name": "Vayne",
@@ -9351,31 +9813,36 @@
       "Infinity Edge",
       "Kraken's Fury"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vayne19.png"
     },
     {
      "name": "Yuumi",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yuumi19.png"
     },
     {
      "name": "Illaoi",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png"
     },
     {
      "name": "Samira",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Samira19.png"
     },
     {
      "name": "Gnar",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gnar19.png"
     }
    ],
    "code": "023f63fa405437441425402435000000TFTSet19"
@@ -9417,14 +9884,16 @@
    ],
    "units": [
     {
-     "name": "Akali",
+     "name": "Akali (K/DA)",
      "cost": 5,
      "items": [
       "Hand of Justice",
       "Edge of Night",
       "Infinity Edge"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_AkaliKDA19.png",
+     "id": "DA_AkaliKDA19"
     },
     {
      "name": "Leona",
@@ -9434,7 +9903,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "Kai'Sa",
@@ -9444,7 +9914,8 @@
       "Kraken's Fury",
       "Infinity Edge"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kaisa19.png"
     },
     {
      "name": "Evelynn",
@@ -9452,31 +9923,36 @@
      "items": [
       "Jeweled Gauntlet"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Evelynn19.png"
     },
     {
      "name": "Dr. Mundo",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_DrMundo19.png"
     },
     {
      "name": "Twisted Fate",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_TwistedFate19.png"
     },
     {
      "name": "Gragas",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gragas19.png"
     },
     {
      "name": "Lillia",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lillia19.png"
     }
    ],
    "code": "0240a4123ec4134033fe3fb435000000TFTSet19"
@@ -9519,7 +9995,8 @@
       "Infinity Edge",
       "Last Whisper"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Aphelios19.png"
     },
     {
      "name": "Alune",
@@ -9529,7 +10006,8 @@
       "Spear of Shojin",
       "Blue Buff"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Alune19.png"
     },
     {
      "name": "Yone",
@@ -9539,37 +10017,43 @@
       "Titan's Resolve",
       "Hand of Justice"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yone19.png"
     },
     {
      "name": "Leona",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "K'Sante",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     },
     {
      "name": "Ezreal",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ezreal19.png"
     },
     {
      "name": "Kayn",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayn19.png"
     },
     {
      "name": "Sett",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Sett19.png"
     }
    ],
    "code": "024113ee42843e40e3ff3f1412000000TFTSet19"
@@ -9628,7 +10112,8 @@
       "Jeweled Gauntlet",
       "Void Staff"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Aurora19.png"
     },
     {
      "name": "Alistar",
@@ -9638,7 +10123,8 @@
       "Gargoyle Stoneplate",
       "Warmog's Armor"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Alistar19.png"
     },
     {
      "name": "Locke",
@@ -9648,7 +10134,8 @@
       "Edge of Night",
       "Hand of Justice"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Locke19.png"
     },
     {
      "name": "Mel",
@@ -9658,31 +10145,36 @@
       "Morellonomicon",
       "Spear of Shojin"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mel19.png"
     },
     {
      "name": "Pyke",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Pyke19.png"
     },
     {
      "name": "Bard",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Bard19.png"
     },
     {
      "name": "Galio",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png"
     },
     {
      "name": "Swain",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     }
    ],
    "code": "0242d4004143f33f44193ed420000000TFTSet19"
@@ -9730,7 +10222,8 @@
       "Spear of Shojin",
       "Striker's Flail"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Annie19.png"
     },
     {
      "name": "Gwen",
@@ -9740,7 +10233,8 @@
       "Jeweled Gauntlet",
       "Morellonomicon"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gwen19.png"
     },
     {
      "name": "Tibbers",
@@ -9750,7 +10244,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tibbers19.png"
     },
     {
      "name": "Lux",
@@ -9760,25 +10255,29 @@
       "Void Staff",
       "Spear of Shojin"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lux19.png"
     },
     {
      "name": "Shyvana",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Shyvana19.png"
     },
     {
      "name": "K'Sante",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     },
     {
      "name": "Elise",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Elise19.png"
     }
    ],
    "code": "024333f04044114294173fd000000000TFTSet19"
@@ -9825,7 +10324,8 @@
       "Jeweled Gauntlet",
       "Void Staff"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayle19.png"
     },
     {
      "name": "Mordekaiser",
@@ -9835,7 +10335,8 @@
       "Edge of Night",
       "Guinsoo's Rageblade"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mordekaiser19.png"
     },
     {
      "name": "Yorick",
@@ -9845,7 +10346,8 @@
       "Warmog's Armor",
       "Spirit Visage"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yorick19.png"
     },
     {
      "name": "Karthus",
@@ -9854,37 +10356,43 @@
       "Blue Buff",
       "Jeweled Gauntlet"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Karthus19.png"
     },
     {
      "name": "Locke",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Locke19.png"
     },
     {
      "name": "Swain",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     },
     {
      "name": "Viego",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Viego19.png"
     },
     {
      "name": "Gnar",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gnar19.png"
     },
     {
      "name": "Olaf",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     }
    ],
    "code": "0244740d43f44943940b40241442d000TFTSet19"
@@ -9949,7 +10457,8 @@
       "Spear of Shojin",
       "Striker's Flail"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_19_Ahri.png"
     },
     {
      "name": "Mel",
@@ -9959,7 +10468,8 @@
       "Morellonomicon",
       "Spear of Shojin"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mel19.png"
     },
     {
      "name": "Garen",
@@ -9969,7 +10479,8 @@
       "Sterak's Gage",
       "Warmog's Armor"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Garen19.png"
     },
     {
      "name": "Leona",
@@ -9979,37 +10490,43 @@
       "Warmog's Armor",
       "Crownguard"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "Smeech",
-     "cost": 5,
+     "cost": 7,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Smeech19.png"
     },
     {
      "name": "Galio",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png"
     },
     {
      "name": "K'Sante",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png"
     },
     {
      "name": "Swain",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     },
     {
      "name": "Viego",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Viego19.png"
     }
    ],
    "code": "0241241942d4114014003e942a439000TFTSet19"
@@ -10058,7 +10575,8 @@
       "Infinity Edge",
       "Last Whisper"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jinx19.png"
     },
     {
      "name": "Shyvana",
@@ -10068,7 +10586,8 @@
       "Spirit Visage",
       "Warmog's Armor"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Shyvana19.png"
     },
     {
      "name": "Gwen",
@@ -10078,7 +10597,8 @@
       "Hand of Justice",
       "Rabadon's Deathcap"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gwen19.png"
     },
     {
      "name": "Aurora",
@@ -10088,37 +10608,43 @@
       "Jeweled Gauntlet",
       "Morellonomicon"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Aurora19.png"
     },
     {
      "name": "Miss Fortune",
      "cost": 5,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_MissFortune19.png"
     },
     {
      "name": "Leona",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png"
     },
     {
      "name": "Tibbers",
      "cost": 3,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Tibbers19.png"
     },
     {
      "name": "Annie",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Annie19.png"
     },
     {
      "name": "Elise",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Elise19.png"
     }
    ],
    "code": "024044293f03fd4094333f341a412000TFTSet19"
@@ -10161,7 +10687,8 @@
       "Kraken's Fury",
       "Infinity Edge"
      ],
-     "priority": 1
+     "priority": 1,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vayne19.png"
     },
     {
      "name": "Pyke",
@@ -10171,7 +10698,8 @@
       "Hand of Justice",
       "Bloodthirster"
      ],
-     "priority": 2
+     "priority": 2,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Pyke19.png"
     },
     {
      "name": "Swain",
@@ -10181,7 +10709,8 @@
       "Spirit Visage",
       "Warmog's Armor"
      ],
-     "priority": 3
+     "priority": 3,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png"
     },
     {
      "name": "Locke",
@@ -10191,37 +10720,43 @@
       "Hand of Justice",
       "Edge of Night"
      ],
-     "priority": 4
+     "priority": 4,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Locke19.png"
     },
     {
      "name": "Yorick",
      "cost": 4,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Yorick19.png"
     },
     {
      "name": "Camille",
      "cost": 2,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Camille19.png"
     },
     {
      "name": "Gnar",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gnar19.png"
     },
     {
      "name": "Olaf",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png"
     },
     {
      "name": "Varus",
      "cost": 1,
      "items": [],
-     "priority": null
+     "priority": null,
+     "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Varus19.png"
     }
    ],
    "code": "0243742d4473f841443642043f402000TFTSet19"

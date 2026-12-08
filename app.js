@@ -11,7 +11,10 @@ const games = n => n == null ? '–' : n >= 1e6 ? (n/1e6).toFixed(1).replace('.'
 const avpCls = v => v == null ? '' : v <= 4.0 ? 'good' : v >= 4.6 ? 'bad' : '';
 const store = {get(k){try{return localStorage.getItem(k)}catch{return null}}, set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 
-let D = null, ICON = {}, COSTOF = {};
+let D = null, ICON = {}, COSTOF = {}, IMGOF = {};
+const portrait = (src, name) => src
+  ? `<img class="pt" src="${esc(src)}" alt="" loading="lazy" width="128" height="128">`
+  : `<span class="pt pt-x" aria-hidden="true">${esc((name||'?').slice(0,2))}</span>`;
 const itemImg = (name, cls='it') => ICON[name]
   ? `<img class="${cls}" src="${esc(ICON[name])}" alt="${esc(name)}" title="${esc(name)}" loading="lazy" width="32" height="32">`
   : `<span class="${cls === 'it' ? 'it' : 'ph'}" title="${esc(name)}"></span>`;
@@ -54,6 +57,7 @@ function compCard(c){
     </div>
     <div class="board">${units.map(u=>`<div class="unit${u.priority===1?' carry':''}" style="--c:${COST[COSTOF[u.name]??u.cost]||'var(--c1)'}">
       ${u.priority?`<span class="pr" title="Giv items i denne rækkefølge">${u.priority}</span>`:''}
+      ${portrait(u.img || IMGOF[u.name], u.name)}
       <span class="un">${esc(u.name)}</span>
       ${u.items.length?`<span class="its">${u.items.map(i=>itemImg(i)).join('')}</span>`:''}</div>`).join('')}</div>
     <div class="traits">${c.traits.filter(t=>t.count>1).map(t=>`<span class="tr"><b>${t.count}</b> ${esc(t.name)}</span>`).join('')}</div>
@@ -86,8 +90,10 @@ function champCard(c){
   const b = c.best, pop = c.builds?.[0];
   const popDiff = pop && b && pop.items.join() !== b.items.join();
   return `<article class="ch" style="--c:${COST[c.cost]||'var(--c1)'}">
-    <div class="ch-h"><div><h3>${esc(c.name)}</h3><div class="tt">${esc(c.traits.join(' · '))}${c.role?` · ${esc(c.role)}`:''}</div></div>
-      <span class="badge">${c.cost}</span></div>
+    <div class="ch-art${c.splash?'':' no-art'}">
+      ${c.splash?`<img src="${esc(c.splash)}" alt="" loading="lazy" width="256" height="152">`:''}
+      <div class="ch-h"><div><h3>${esc(c.name)}</h3><div class="tt">${esc(c.traits.join(' · '))}${c.role?` · ${esc(c.role)}`:''}</div></div>
+        <span class="badge">${c.cost}</span></div></div>
     ${c.unlock?`<div class="lock">Låses op: ${esc(c.unlock)}</div>`:''}
     ${b ? `<div class="items3">${b.items.map(i=>`<div class="item">${itemImg(i,'ii')}${esc(i)}</div>`).join('')}</div>
       <div class="ch-s"><span>Build avg <b class="${avpCls(b.avp)}">${fmt(b.avp)}</b></span><span>Top 4 <b>${pct(b.top4)}</b></span><span><b>${games(b.games)}</b> spil</span></div>`
@@ -128,7 +134,7 @@ async function boot(){
     return;
   }
   ICON = D.icons || {};
-  D.champions.forEach(c => COSTOF[c.name] = c.cost);
+  D.champions.forEach(c => { COSTOF[c.name] = c.cost; if (c.img) IMGOF[c.name] = c.img; });
   const upd = new Date(D.updated.replace('Z',':00Z'));
   const when = isNaN(upd) ? D.updated : upd.toLocaleString('da-DK',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
   $('#setline').textContent = `Set ${D.set}${D.setName?` · ${D.setName}`:''} · Patch ${D.patch||'?'}`;
