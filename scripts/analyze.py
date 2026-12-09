@@ -102,8 +102,8 @@ def lol_report(matches, champs, mastery):
             cid = by_key.get(ms.get("championId"))
             if not cid or cid in played:
                 continue
-            tags = set((champs.get(cid) or {}).get("tags", []))
-            if tags & ROLE_TAGS[role] and tags & want:
+            tl = (champs.get(cid) or {}).get("tags", [])
+            if tl and tl[0] in ROLE_TAGS[role] and set(tl) & want:
                 tries.append(dict(champ=cid, points=ms.get("championPoints"), level=ms.get("championLevel")))
             if len(tries) >= 3:
                 break
@@ -116,7 +116,8 @@ def lol_report(matches, champs, mastery):
         roles.append(dict(role=role, name=ROLE_DA[role], **ra, share=_r(len(rm) / len(rift), 3),
                           adj=_r(_adj(ra["wins"], ra["games"], base), 3),
                           champs=rows[:12], more=more, best=best, drop=drop, tries=tries,
-                          hard=sorted(mu, key=lambda x: x["wr"])[:3], easy=sorted(mu, key=lambda x: -x["wr"])[:3]))
+                          hard=sorted([x for x in mu if x["wr"] < 0.5], key=lambda x: x["wr"])[:3],
+                          easy=sorted([x for x in mu if x["wr"] > 0.5], key=lambda x: -x["wr"])[:3]))
         for t in tries:
             used.add(t["champ"])
         for x in mu:
