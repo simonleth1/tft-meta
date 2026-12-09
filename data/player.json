@@ -1,7 +1,7 @@
 {
  "riotId": "Noni Madueke#pik",
  "region": "EUW1",
- "updated": "2026-12-09T17:32Z",
+ "updated": "2026-12-09T17:35Z",
  "error": null,
  "lol": {
   "level": 562,
@@ -921,8 +921,8 @@
     53
    ],
    [
-    "Andet",
-    32
+    "Arena",
+    29
    ],
    [
     "Normal Draft",
@@ -931,6 +931,10 @@
    [
     "Ranked Flex",
     5
+   ],
+   [
+    "Swiftplay",
+    3
    ],
    [
     "ARAM",
@@ -1160,23 +1164,6 @@
       "adj": 0.661,
       "perf": 0.5,
       "score": 0.736
-     },
-     {
-      "games": 1,
-      "wins": 1,
-      "wr": 1.0,
-      "kda": 7.25,
-      "k": 15.0,
-      "d": 4.0,
-      "a": 14.0,
-      "csm": 7.3,
-      "dmg": 0.316,
-      "kp": 0.58,
-      "vision": 0.89,
-      "champ": "Ahri",
-      "adj": 0.604,
-      "perf": 0.5,
-      "score": 0.679
      },
      {
       "games": 2,
@@ -1507,40 +1494,6 @@
       "adj": 0.703,
       "perf": 0.5,
       "score": 0.778
-     },
-     {
-      "games": 1,
-      "wins": 1,
-      "wr": 1.0,
-      "kda": 6.0,
-      "k": 12.0,
-      "d": 5.0,
-      "a": 18.0,
-      "csm": 6.9,
-      "dmg": 0.31,
-      "kp": 0.638,
-      "vision": 0.84,
-      "champ": "JarvanIV",
-      "adj": 0.604,
-      "perf": 0.5,
-      "score": 0.679
-     },
-     {
-      "games": 1,
-      "wins": 1,
-      "wr": 1.0,
-      "kda": 8.0,
-      "k": 1.0,
-      "d": 1.0,
-      "a": 7.0,
-      "csm": 7.5,
-      "dmg": 0.207,
-      "kp": 0.348,
-      "vision": 1.19,
-      "champ": "Hecarim",
-      "adj": 0.604,
-      "perf": 0.5,
-      "score": 0.679
      }
     ],
     "best": [
@@ -1560,41 +1513,24 @@
       "adj": 0.703,
       "perf": 0.5,
       "score": 0.778
-     },
-     {
-      "games": 3,
-      "wins": 0,
-      "wr": 0.0,
-      "kda": 1.75,
-      "k": 8.7,
-      "d": 6.7,
-      "a": 3.0,
-      "csm": 6.7,
-      "dmg": 0.21,
-      "kp": 0.535,
-      "vision": 1.03,
-      "champ": "Viego",
-      "adj": 0.328,
-      "perf": -0.166,
-      "score": 0.303
      }
     ],
     "drop": [],
     "tries": [
      {
-      "champ": "MasterYi",
-      "points": 206654,
-      "level": 21
+      "champ": "Sion",
+      "points": 57635,
+      "level": 8
      },
      {
-      "champ": "Yasuo",
-      "points": 147680,
-      "level": 16
+      "champ": "Darius",
+      "points": 53772,
+      "level": 8
      },
      {
-      "champ": "Yone",
-      "points": 139285,
-      "level": 15
+      "champ": "Garen",
+      "points": 29069,
+      "level": 5
      }
     ],
     "hard": [
@@ -1839,55 +1775,21 @@
     ],
     "more": [
      {
-      "games": 1,
-      "wins": 1,
-      "wr": 1.0,
-      "kda": 2.0,
-      "k": 2.0,
-      "d": 0.0,
-      "a": 0.0,
-      "csm": 7.5,
-      "dmg": 0.233,
-      "kp": 0.667,
-      "vision": 0.68,
-      "champ": "Darius",
-      "adj": 0.604,
-      "perf": 0.139,
-      "score": 0.625
-     },
-     {
-      "games": 1,
-      "wins": 1,
-      "wr": 1.0,
-      "kda": 1.88,
-      "k": 8.0,
-      "d": 8.0,
-      "a": 7.0,
-      "csm": 7.2,
-      "dmg": 0.212,
-      "kp": 0.455,
-      "vision": 0.75,
-      "champ": "Kled",
-      "adj": 0.604,
-      "perf": -0.039,
-      "score": 0.598
-     },
-     {
-      "games": 1,
-      "wins": 1,
-      "wr": 1.0,
-      "kda": 2.2,
-      "k": 8.0,
-      "d": 5.0,
-      "a": 3.0,
-      "csm": 6.9,
-      "dmg": 0.202,
-      "kp": 0.268,
-      "vision": 1.08,
-      "champ": "Akali",
-      "adj": 0.604,
-      "perf": -0.106,
-      "score": 0.588
+      "games": 3,
+      "wins": 2,
+      "wr": 0.667,
+      "kda": 2.12,
+      "k": 5.3,
+      "d": 5.7,
+      "a": 6.7,
+      "csm": 7.4,
+      "dmg": 0.207,
+      "kp": 0.317,
+      "vision": 0.79,
+      "champ": "Jax",
+      "adj": 0.578,
+      "perf": -0.084,
+      "score": 0.565
      }
     ],
     "best": [
@@ -2048,7 +1950,8 @@
       "score": 0.456
      }
     ],
-    "more": [
+    "more": [],
+    "best": [
      {
       "games": 1,
       "wins": 1,
@@ -2082,25 +1985,6 @@
       "adj": 0.604,
       "perf": 0.051,
       "score": 0.612
-     }
-    ],
-    "best": [
-     {
-      "games": 3,
-      "wins": 1,
-      "wr": 0.333,
-      "kda": 2.15,
-      "k": 14.0,
-      "d": 8.7,
-      "a": 4.7,
-      "csm": 7.6,
-      "dmg": 0.334,
-      "kp": 0.512,
-      "vision": 0.65,
-      "champ": "Aphelios",
-      "adj": 0.453,
-      "perf": 0.022,
-      "score": 0.456
      }
     ],
     "drop": [],
@@ -2227,25 +2111,7 @@
       "score": 0.392
      }
     ],
-    "more": [
-     {
-      "games": 1,
-      "wins": 1,
-      "wr": 1.0,
-      "kda": 2.5,
-      "k": 1.0,
-      "d": 4.0,
-      "a": 9.0,
-      "csm": 1.1,
-      "dmg": 0.134,
-      "kp": 0.385,
-      "vision": 1.24,
-      "champ": "Zilean",
-      "adj": 0.604,
-      "perf": -0.068,
-      "score": 0.594
-     }
-    ],
+    "more": [],
     "best": [
      {
       "games": 1,
@@ -2263,23 +2129,6 @@
       "adj": 0.604,
       "perf": -0.068,
       "score": 0.594
-     },
-     {
-      "games": 1,
-      "wins": 0,
-      "wr": 0.0,
-      "kda": 4.6,
-      "k": 6.0,
-      "d": 5.0,
-      "a": 17.0,
-      "csm": 0.8,
-      "dmg": 0.156,
-      "kp": 0.742,
-      "vision": 2.33,
-      "champ": "Bard",
-      "adj": 0.438,
-      "perf": 0.5,
-      "score": 0.513
      }
     ],
     "drop": [],
@@ -2297,71 +2146,64 @@
   "bestRole": "TOP",
   "mainRole": "MIDDLE",
   "tips": [
+   "Jungle går dårligt for dig (35 % over 20 spil). Du vinder klart mere som Top (65 %).",
    "Mid: spil mere Irelia. 2-0 indtil videre og bedre end dit snit i rollen.",
    "Jungle: spil mere Cho'Gath. 3-0 indtil videre og bedre end dit snit i rollen.",
-   "Top: spil mere Darius. 1-0 indtil videre og bedre end dit snit i rollen."
+   "Top: spil mere Jax. 2-1 indtil videre og bedre end dit snit i rollen."
   ],
   "champInfo": {
-   "Warwick": {
-    "name": "Warwick",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Warwick.png",
+   "JarvanIV": {
+    "name": "Jarvan IV",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/JarvanIV.png",
     "tags": [
      "Fighter",
      "Tank"
     ]
    },
-   "Vladimir": {
-    "name": "Vladimir",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vladimir.png",
+   "Hecarim": {
+    "name": "Hecarim",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Hecarim.png",
     "tags": [
-     "Mage",
-     "Fighter"
+     "Fighter",
+     "Tank"
     ]
    },
-   "Akshan": {
-    "name": "Akshan",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akshan.png",
-    "tags": [
-     "Marksman",
-     "Assassin"
-    ]
-   },
-   "Jinx": {
-    "name": "Jinx",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jinx.png",
-    "tags": [
-     "Marksman"
-    ]
-   },
-   "Pyke": {
-    "name": "Pyke",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Pyke.png",
-    "tags": [
-     "Support",
-     "Assassin"
-    ]
-   },
-   "Chogath": {
-    "name": "Cho'Gath",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Chogath.png",
+   "Galio": {
+    "name": "Galio",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Galio.png",
     "tags": [
      "Tank",
      "Mage"
     ]
    },
-   "Kayn": {
-    "name": "Kayn",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kayn.png",
+   "Varus": {
+    "name": "Varus",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Varus.png",
     "tags": [
-     "Fighter",
-     "Assassin"
+     "Marksman",
+     "Mage"
     ]
    },
-   "Gangplank": {
-    "name": "Gangplank",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gangplank.png",
+   "Sett": {
+    "name": "Sett",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sett.png",
     "tags": [
-     "Fighter"
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Ryze": {
+    "name": "Ryze",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ryze.png",
+    "tags": [
+     "Mage"
+    ]
+   },
+   "Talon": {
+    "name": "Talon",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Talon.png",
+    "tags": [
+     "Assassin"
     ]
    },
    "MonkeyKing": {
@@ -2372,12 +2214,122 @@
      "Tank"
     ]
    },
-   "Tristana": {
-    "name": "Tristana",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Tristana.png",
+   "Jayce": {
+    "name": "Jayce",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jayce.png",
+    "tags": [
+     "Fighter",
+     "Marksman"
+    ]
+   },
+   "Heimerdinger": {
+    "name": "Heimerdinger",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Heimerdinger.png",
+    "tags": [
+     "Mage",
+     "Support"
+    ]
+   },
+   "KSante": {
+    "name": "K'Sante",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/KSante.png",
+    "tags": [
+     "Tank",
+     "Fighter"
+    ]
+   },
+   "Jinx": {
+    "name": "Jinx",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jinx.png",
+    "tags": [
+     "Marksman"
+    ]
+   },
+   "Nocturne": {
+    "name": "Nocturne",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nocturne.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Sylas": {
+    "name": "Sylas",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sylas.png",
+    "tags": [
+     "Mage",
+     "Assassin"
+    ]
+   },
+   "Vayne": {
+    "name": "Vayne",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vayne.png",
     "tags": [
      "Marksman",
      "Assassin"
+    ]
+   },
+   "XinZhao": {
+    "name": "Xin Zhao",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/XinZhao.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Zilean": {
+    "name": "Zilean",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zilean.png",
+    "tags": [
+     "Support",
+     "Mage"
+    ]
+   },
+   "Syndra": {
+    "name": "Syndra",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Syndra.png",
+    "tags": [
+     "Mage"
+    ]
+   },
+   "Akshan": {
+    "name": "Akshan",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akshan.png",
+    "tags": [
+     "Marksman",
+     "Assassin"
+    ]
+   },
+   "Vladimir": {
+    "name": "Vladimir",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vladimir.png",
+    "tags": [
+     "Mage",
+     "Fighter"
+    ]
+   },
+   "Ekko": {
+    "name": "Ekko",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png",
+    "tags": [
+     "Assassin",
+     "Mage"
+    ]
+   },
+   "Jhin": {
+    "name": "Jhin",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jhin.png",
+    "tags": [
+     "Marksman",
+     "Mage"
+    ]
+   },
+   "Warwick": {
+    "name": "Warwick",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Warwick.png",
+    "tags": [
+     "Fighter",
+     "Tank"
     ]
    },
    "Lissandra": {
@@ -2395,88 +2347,56 @@
      "Support"
     ]
    },
-   "Yone": {
-    "name": "Yone",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yone.png",
+   "Kayn": {
+    "name": "Kayn",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kayn.png",
     "tags": [
      "Fighter",
      "Assassin"
     ]
    },
-   "Galio": {
-    "name": "Galio",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Galio.png",
-    "tags": [
-     "Tank",
-     "Mage"
-    ]
-   },
-   "MasterYi": {
-    "name": "Master Yi",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MasterYi.png",
-    "tags": [
-     "Fighter",
-     "Assassin"
-    ]
-   },
-   "Bard": {
-    "name": "Bard",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Bard.png",
-    "tags": [
-     "Support",
-     "Mage"
-    ]
-   },
-   "Heimerdinger": {
-    "name": "Heimerdinger",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Heimerdinger.png",
-    "tags": [
-     "Mage",
-     "Support"
-    ]
-   },
-   "Viktor": {
-    "name": "Viktor",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Viktor.png",
-    "tags": [
-     "Mage"
-    ]
-   },
-   "Volibear": {
-    "name": "Volibear",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Volibear.png",
-    "tags": [
-     "Fighter",
-     "Tank"
-    ]
-   },
-   "Sett": {
-    "name": "Sett",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sett.png",
-    "tags": [
-     "Fighter",
-     "Tank"
-    ]
-   },
-   "Vayne": {
-    "name": "Vayne",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vayne.png",
+   "Ezreal": {
+    "name": "Ezreal",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ezreal.png",
     "tags": [
      "Marksman",
-     "Assassin"
+     "Mage"
     ]
    },
-   "Sylas": {
-    "name": "Sylas",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sylas.png",
+   "Pantheon": {
+    "name": "Pantheon",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Pantheon.png",
     "tags": [
-     "Mage",
+     "Fighter",
      "Assassin"
     ]
    },
-   "Zaahen": {
-    "name": "Zaahen",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zaahen.png",
+   "Gangplank": {
+    "name": "Gangplank",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gangplank.png",
+    "tags": [
+     "Fighter"
+    ]
+   },
+   "Yasuo": {
+    "name": "Yasuo",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yasuo.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Fiora": {
+    "name": "Fiora",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Fiora.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Jax": {
+    "name": "Jax",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jax.png",
     "tags": [
      "Fighter"
     ]
@@ -2489,83 +2409,104 @@
      "Support"
     ]
    },
-   "Ezreal": {
-    "name": "Ezreal",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ezreal.png",
+   "Zaahen": {
+    "name": "Zaahen",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zaahen.png",
     "tags": [
-     "Marksman",
+     "Fighter"
+    ]
+   },
+   "Leblanc": {
+    "name": "LeBlanc",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Leblanc.png",
+    "tags": [
+     "Assassin",
      "Mage"
     ]
    },
-   "Jhin": {
-    "name": "Jhin",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jhin.png",
-    "tags": [
-     "Marksman",
-     "Mage"
-    ]
-   },
-   "JarvanIV": {
-    "name": "Jarvan IV",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/JarvanIV.png",
+   "Irelia": {
+    "name": "Irelia",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Irelia.png",
     "tags": [
      "Fighter",
-     "Tank"
-    ]
-   },
-   "Talon": {
-    "name": "Talon",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Talon.png",
-    "tags": [
      "Assassin"
     ]
    },
-   "Garen": {
-    "name": "Garen",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Garen.png",
+   "Pyke": {
+    "name": "Pyke",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Pyke.png",
+    "tags": [
+     "Support",
+     "Assassin"
+    ]
+   },
+   "Kled": {
+    "name": "Kled",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kled.png",
+    "tags": [
+     "Fighter"
+    ]
+   },
+   "MasterYi": {
+    "name": "Master Yi",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MasterYi.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Tristana": {
+    "name": "Tristana",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Tristana.png",
+    "tags": [
+     "Marksman",
+     "Assassin"
+    ]
+   },
+   "Kindred": {
+    "name": "Kindred",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kindred.png",
+    "tags": [
+     "Marksman"
+    ]
+   },
+   "Ahri": {
+    "name": "Ahri",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ahri.png",
+    "tags": [
+     "Mage",
+     "Assassin"
+    ]
+   },
+   "Viego": {
+    "name": "Viego",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Viego.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Darius": {
+    "name": "Darius",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Darius.png",
     "tags": [
      "Fighter",
      "Tank"
     ]
    },
-   "Zilean": {
-    "name": "Zilean",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zilean.png",
+   "Aatrox": {
+    "name": "Aatrox",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aatrox.png",
+    "tags": [
+     "Fighter"
+    ]
+   },
+   "Bard": {
+    "name": "Bard",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Bard.png",
     "tags": [
      "Support",
      "Mage"
-    ]
-   },
-   "Fiora": {
-    "name": "Fiora",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Fiora.png",
-    "tags": [
-     "Fighter",
-     "Assassin"
-    ]
-   },
-   "Vi": {
-    "name": "Vi",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vi.png",
-    "tags": [
-     "Fighter",
-     "Assassin"
-    ]
-   },
-   "Varus": {
-    "name": "Varus",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Varus.png",
-    "tags": [
-     "Marksman",
-     "Mage"
-    ]
-   },
-   "Jayce": {
-    "name": "Jayce",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jayce.png",
-    "tags": [
-     "Fighter",
-     "Marksman"
     ]
    },
    "Sion": {
@@ -2576,11 +2517,19 @@
      "Fighter"
     ]
    },
-   "Ahri": {
-    "name": "Ahri",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ahri.png",
+   "Volibear": {
+    "name": "Volibear",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Volibear.png",
     "tags": [
-     "Mage",
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Vi": {
+    "name": "Vi",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vi.png",
+    "tags": [
+     "Fighter",
      "Assassin"
     ]
    },
@@ -2592,43 +2541,6 @@
      "Marksman"
     ]
    },
-   "Leblanc": {
-    "name": "LeBlanc",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Leblanc.png",
-    "tags": [
-     "Assassin",
-     "Mage"
-    ]
-   },
-   "KSante": {
-    "name": "K'Sante",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/KSante.png",
-    "tags": [
-     "Tank",
-     "Fighter"
-    ]
-   },
-   "Syndra": {
-    "name": "Syndra",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Syndra.png",
-    "tags": [
-     "Mage"
-    ]
-   },
-   "Kindred": {
-    "name": "Kindred",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kindred.png",
-    "tags": [
-     "Marksman"
-    ]
-   },
-   "Ryze": {
-    "name": "Ryze",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ryze.png",
-    "tags": [
-     "Mage"
-    ]
-   },
    "Kassadin": {
     "name": "Kassadin",
     "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kassadin.png",
@@ -2637,17 +2549,38 @@
      "Mage"
     ]
    },
-   "Darius": {
-    "name": "Darius",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Darius.png",
+   "Aphelios": {
+    "name": "Aphelios",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aphelios.png",
     "tags": [
-     "Fighter",
-     "Tank"
+     "Marksman"
     ]
    },
-   "Viego": {
-    "name": "Viego",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Viego.png",
+   "Akali": {
+    "name": "Akali",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akali.png",
+    "tags": [
+     "Assassin"
+    ]
+   },
+   "Chogath": {
+    "name": "Cho'Gath",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Chogath.png",
+    "tags": [
+     "Tank",
+     "Mage"
+    ]
+   },
+   "Viktor": {
+    "name": "Viktor",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Viktor.png",
+    "tags": [
+     "Mage"
+    ]
+   },
+   "Yone": {
+    "name": "Yone",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yone.png",
     "tags": [
      "Fighter",
      "Assassin"
@@ -2661,95 +2594,12 @@
      "Mage"
     ]
    },
-   "Akali": {
-    "name": "Akali",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akali.png",
-    "tags": [
-     "Assassin"
-    ]
-   },
-   "Nocturne": {
-    "name": "Nocturne",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nocturne.png",
-    "tags": [
-     "Fighter",
-     "Assassin"
-    ]
-   },
-   "Aphelios": {
-    "name": "Aphelios",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aphelios.png",
-    "tags": [
-     "Marksman"
-    ]
-   },
-   "Yasuo": {
-    "name": "Yasuo",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yasuo.png",
-    "tags": [
-     "Fighter",
-     "Assassin"
-    ]
-   },
-   "XinZhao": {
-    "name": "Xin Zhao",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/XinZhao.png",
+   "Garen": {
+    "name": "Garen",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Garen.png",
     "tags": [
      "Fighter",
      "Tank"
-    ]
-   },
-   "Pantheon": {
-    "name": "Pantheon",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Pantheon.png",
-    "tags": [
-     "Fighter",
-     "Assassin"
-    ]
-   },
-   "Jax": {
-    "name": "Jax",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jax.png",
-    "tags": [
-     "Fighter"
-    ]
-   },
-   "Kled": {
-    "name": "Kled",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kled.png",
-    "tags": [
-     "Fighter"
-    ]
-   },
-   "Hecarim": {
-    "name": "Hecarim",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Hecarim.png",
-    "tags": [
-     "Fighter",
-     "Tank"
-    ]
-   },
-   "Irelia": {
-    "name": "Irelia",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Irelia.png",
-    "tags": [
-     "Fighter",
-     "Assassin"
-    ]
-   },
-   "Ekko": {
-    "name": "Ekko",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png",
-    "tags": [
-     "Assassin",
-     "Mage"
-    ]
-   },
-   "Aatrox": {
-    "name": "Aatrox",
-    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aatrox.png",
-    "tags": [
-     "Fighter"
     ]
    }
   },
@@ -2858,7 +2708,7 @@
     "cs": 0,
     "dur": 1567,
     "t": 1796237363633,
-    "queue": "Andet",
+    "queue": "Arena",
     "opp": null
    },
    {
@@ -2910,7 +2760,7 @@
     "cs": 0,
     "dur": 1700,
     "t": 1796034729247,
-    "queue": "Andet",
+    "queue": "Arena",
     "opp": null
    },
    {
@@ -2923,7 +2773,7 @@
     "cs": 0,
     "dur": 1660,
     "t": 1796033113515,
-    "queue": "Andet",
+    "queue": "Arena",
     "opp": null
    },
    {
@@ -2936,7 +2786,7 @@
     "cs": 1,
     "dur": 1692,
     "t": 1795794493549,
-    "queue": "Andet",
+    "queue": "Arena",
     "opp": null
    },
    {
@@ -2949,7 +2799,7 @@
     "cs": 2,
     "dur": 1498,
     "t": 1795708532014,
-    "queue": "Andet",
+    "queue": "Arena",
     "opp": null
    },
    {
@@ -2962,7 +2812,7 @@
     "cs": 0,
     "dur": 1354,
     "t": 1795707012490,
-    "queue": "Andet",
+    "queue": "Arena",
     "opp": null
    },
    {
@@ -2975,7 +2825,7 @@
     "cs": 2,
     "dur": 1727,
     "t": 1795604671988,
-    "queue": "Andet",
+    "queue": "Arena",
     "opp": null
    },
    {
@@ -2988,7 +2838,7 @@
     "cs": 0,
     "dur": 1364,
     "t": 1795603308637,
-    "queue": "Andet",
+    "queue": "Arena",
     "opp": null
    },
    {
@@ -3111,61 +2961,179 @@
   "styles": [],
   "carries": [
    {
-    "name": "Lucian",
-    "games": 1,
-    "avg": 5.0,
-    "top4": 0.0,
-    "wins": 0,
-    "adj": 4.27
+    "name": "Nami",
+    "games": 3,
+    "avg": 1.67,
+    "top4": 1.0,
+    "wins": 1,
+    "adj": 3.2
    },
    {
-    "name": "Jinx",
-    "games": 1,
-    "avg": 5.0,
-    "top4": 0.0,
-    "wins": 0,
-    "adj": 4.27
+    "name": "Aatrox",
+    "games": 3,
+    "avg": 1.67,
+    "top4": 1.0,
+    "wins": 1,
+    "adj": 3.2
    },
    {
-    "name": "Vayne",
-    "games": 1,
-    "avg": 6.0,
-    "top4": 0.0,
+    "name": "Rell",
+    "games": 3,
+    "avg": 2.0,
+    "top4": 1.0,
     "wins": 0,
-    "adj": 4.43
+    "adj": 3.33
+   },
+   {
+    "name": "Xayah",
+    "games": 2,
+    "avg": 1.5,
+    "top4": 1.0,
+    "wins": 1,
+    "adj": 3.37
+   },
+   {
+    "name": "Xin Zhao",
+    "games": 4,
+    "avg": 2.5,
+    "top4": 1.0,
+    "wins": 1,
+    "adj": 3.4
+   },
+   {
+    "name": "Rhaast",
+    "games": 2,
+    "avg": 2.0,
+    "top4": 1.0,
+    "wins": 0,
+    "adj": 3.51
+   },
+   {
+    "name": "Viktor",
+    "games": 2,
+    "avg": 2.0,
+    "top4": 1.0,
+    "wins": 0,
+    "adj": 3.51
+   },
+   {
+    "name": "Hecarim",
+    "games": 1,
+    "avg": 1.0,
+    "top4": 1.0,
+    "wins": 1,
+    "adj": 3.6
+   },
+   {
+    "name": "Pyke",
+    "games": 1,
+    "avg": 1.0,
+    "top4": 1.0,
+    "wins": 1,
+    "adj": 3.6
+   },
+   {
+    "name": "Mordekaiser",
+    "games": 1,
+    "avg": 1.0,
+    "top4": 1.0,
+    "wins": 1,
+    "adj": 3.6
    }
   ],
   "traits": [
    {
-    "name": "DA Encore19",
-    "games": 1,
-    "avg": 5.0,
-    "top4": 0.0,
-    "wins": 0
+    "name": "Ionia",
+    "games": 9,
+    "avg": 3.89,
+    "top4": 0.556,
+    "wins": 2
    },
    {
-    "name": "DA Dr Mundo19 Unique Trait",
-    "games": 1,
-    "avg": 5.0,
-    "top4": 0.0,
-    "wins": 0
+    "name": "Blacksmith",
+    "games": 7,
+    "avg": 3.14,
+    "top4": 0.857,
+    "wins": 2
    },
    {
-    "name": "DA Demon Vision19",
-    "games": 1,
+    "name": "Void",
+    "games": 5,
+    "avg": 4.2,
+    "top4": 0.6,
+    "wins": 1
+   },
+   {
+    "name": "The Boss",
+    "games": 5,
+    "avg": 3.4,
+    "top4": 0.8,
+    "wins": 2
+   },
+   {
+    "name": "Primordian",
+    "games": 3,
     "avg": 6.0,
+    "top4": 0.333,
+    "wins": 0
+   },
+   {
+    "name": "Yordle",
+    "games": 3,
+    "avg": 5.67,
+    "top4": 0.333,
+    "wins": 1
+   },
+   {
+    "name": "Harvester",
+    "games": 3,
+    "avg": 4.0,
+    "top4": 0.667,
+    "wins": 0
+   },
+   {
+    "name": "Bilgewater",
+    "games": 3,
+    "avg": 5.67,
     "top4": 0.0,
     "wins": 0
    },
    {
-    "name": "DA Heartsteel19",
-    "games": 1,
-    "avg": 6.0,
-    "top4": 0.0,
+    "name": "Emperor",
+    "games": 3,
+    "avg": 3.33,
+    "top4": 1.0,
+    "wins": 0
+   },
+   {
+    "name": "Dark Child",
+    "games": 3,
+    "avg": 5.0,
+    "top4": 0.333,
     "wins": 0
    }
   ],
   "suggestions": [
+   {
+    "id": "r-b-sona",
+    "name": "R&B Sona",
+    "tier": "S",
+    "why": [
+     "bruger champions du allerede er god med"
+    ],
+    "difficulty": "Svær",
+    "style": "Fast 8 → 9"
+   },
+   {
+    "id": "vertical-hyperpop-teemo",
+    "name": "Vertical Hyperpop (Teemo)",
+    "tier": "S",
+    "why": [
+     "bruger champions du allerede er god med"
+    ],
+    "difficulty": "Mellem",
+    "style": "Fast 8"
+   },
    {
     "id": "renata-glasc-reroll",
     "name": "Renata Glasc Reroll",
@@ -3185,35 +3153,16 @@
     ],
     "difficulty": "Let",
     "style": "Reroll (level 5)"
-   },
-   {
-    "id": "evelynn-reroll",
-    "name": "Evelynn Reroll",
-    "tier": "S",
-    "why": [
-     "let at spille"
-    ],
-    "difficulty": "Let",
-    "style": "Reroll (level 7)"
-   },
-   {
-    "id": "renekton-reroll",
-    "name": "Renekton Reroll",
-    "tier": "S",
-    "why": [
-     "let at spille"
-    ],
-    "difficulty": "Let",
-    "style": "Reroll (level 6)"
    }
   ],
   "tips": [
-   "Over halvdelen af dine boards ligner ikke en meta-comp. At følge en kendt comp giver tit bedre placeringer."
+   "Du har kun 2 kampe i sæt 19. Comp-anbefalingerne bliver mere præcise, jo flere du spiller."
   ],
   "recent": [
    {
     "place": 5,
     "t": 1796650687972,
+    "set": 19,
     "queue": "Ranked",
     "level": 10,
     "comp": null,
@@ -3224,8 +3173,8 @@
       "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Neeko19.png",
       "cost": 1,
       "items": [
-       "DA Blue Buff",
-       "DA Adaptive Helm"
+       "Blue Buff",
+       "Adaptive Helm"
       ],
       "star": 2
      },
@@ -3234,9 +3183,9 @@
       "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lucian19.png",
       "cost": 2,
       "items": [
-       "DA Spear Of Shojin",
-       "DA Infinity Edge",
-       "DA Red Buff"
+       "Spear of Shojin",
+       "Infinity Edge",
+       "Red Buff"
       ],
       "star": 2
      },
@@ -3280,8 +3229,8 @@
       "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_DrMundo19.png",
       "cost": 5,
       "items": [
-       "DA Warmogs Armor",
-       "DA Gargoyle Stoneplate"
+       "Warmog's Armor",
+       "Gargoyle Stoneplate"
       ],
       "star": 1
      },
@@ -3290,7 +3239,7 @@
       "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png",
       "cost": 4,
       "items": [
-       "DA Ionic Spark"
+       "Ionic Spark"
       ],
       "star": 1
      },
@@ -3299,9 +3248,9 @@
       "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jinx19.png",
       "cost": 4,
       "items": [
-       "DA Infinity Edge",
-       "DA Guinsoos Rageblade",
-       "DA Component Recurve Bow"
+       "Infinity Edge",
+       "Guinsoo's Rageblade",
+       "Component Recurve Bow"
       ],
       "star": 2
      }
@@ -3310,6 +3259,7 @@
    {
     "place": 6,
     "t": 1796395768368,
+    "set": 19,
     "queue": "Ranked",
     "level": 8,
     "comp": null,
@@ -3320,8 +3270,8 @@
       "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png",
       "cost": 3,
       "items": [
-       "DA Warmogs Armor",
-       "DA Protectors Vow"
+       "Warmog's Armor",
+       "Protector's Vow"
       ],
       "star": 2
      },
@@ -3337,8 +3287,8 @@
       "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ezreal19.png",
       "cost": 2,
       "items": [
-       "DA Blue Buff",
-       "DA Component Sparring Gloves"
+       "Blue Buff",
+       "Component Sparring Gloves"
       ],
       "star": 2
      },
@@ -3368,8 +3318,8 @@
       "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Locke19.png",
       "cost": 4,
       "items": [
-       "DA Jeweled Gauntlet",
-       "DA Component Sparring Gloves"
+       "Jeweled Gauntlet",
+       "Component Sparring Gloves"
       ],
       "star": 2
      },
@@ -3378,10 +3328,1493 @@
       "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vayne19.png",
       "cost": 4,
       "items": [
-       "DA Krakens Fury",
-       "DA Guinsoos Rageblade",
-       "DA Component BFSword"
+       "Kraken's Fury",
+       "Guinsoo's Rageblade",
+       "Component BFSword"
       ],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 4,
+    "t": 1792159869882,
+    "set": 18,
+    "queue": "Ranked",
+    "level": 8,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Scuttlecrab",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Sunfire Cape",
+       "Component Giants Belt"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Cinderling",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Spear of Shojin",
+       "Blue Buff",
+       "Infinity Edge"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Sentry",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Adaptive Helm",
+       "Blue Buff",
+       "Jeweled Gauntlet"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Krug",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Thief's Gloves",
+       "Sterak's Gage",
+       "Red Buff"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Sentinel",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Warmog's Armor",
+       "Gargoyle Stoneplate",
+       "Spirit Visage"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Elder Dragon",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Bloodthirster"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Crimson Raptor",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     }
+    ]
+   },
+   {
+    "place": 1,
+    "t": 1791926802217,
+    "set": 18,
+    "queue": "Normal",
+    "level": 8,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Ornn",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Rakan",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rakan19.png",
+      "cost": 7,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Xayah",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Xayah19.png",
+      "cost": 4,
+      "items": [
+       "Guinsoo's Rageblade",
+       "Deathblade",
+       "Kraken's Fury"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Le Blanc",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Blue Buff",
+       "Adaptive Helm"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Hecarim",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Gargoyle Stoneplate",
+       "Steadfast Heart",
+       "Bramble Vest"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Crimson Raptor",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Deathblade",
+       "Component Recurve Bow"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Alistar",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Alistar19.png",
+      "cost": 4,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Ezreal",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ezreal19.png",
+      "cost": 2,
+      "items": [],
+      "star": 2
+     }
+    ]
+   },
+   {
+    "place": 8,
+    "t": 1787838361984,
+    "set": 18,
+    "queue": "Ranked",
+    "level": 8,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Ornn",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Evenshroud"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Elise",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Elise19.png",
+      "cost": 1,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Le Blanc",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Kayle",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kayle19.png",
+      "cost": 4,
+      "items": [
+       "Giant Slayer",
+       "Guinsoo's Rageblade",
+       "Component Needlessly Large Rod"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Rakan",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rakan19.png",
+      "cost": 7,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Sejuani",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Evenshroud"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Leona",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png",
+      "cost": 4,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Ezreal",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ezreal19.png",
+      "cost": 2,
+      "items": [],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 7,
+    "t": 1787836301359,
+    "set": 18,
+    "queue": "Ranked",
+    "level": 8,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Rakan",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Rakan19.png",
+      "cost": 7,
+      "items": [
+       "Protector's Vow",
+       "Gargoyle Stoneplate",
+       "Evenshroud"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Crimson Raptor",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Last Whisper"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Diana",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Hecarim",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Zyra",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Ivern",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Void Staff",
+       "Component Giants Belt"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Brambleback",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Edge of Night",
+       "Deathblade"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Aphelios",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Aphelios19.png",
+      "cost": 5,
+      "items": [
+       "Giant Slayer",
+       "Kraken's Fury",
+       "Guinsoo's Rageblade"
+      ],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 2,
+    "t": 1786741630271,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 9,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Aatrox",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Dragon's Claw"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Twisted Fate",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_TwistedFate19.png",
+      "cost": 5,
+      "items": [
+       "Spear of Shojin",
+       "Blue Buff"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Jax",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jax19.png",
+      "cost": 2,
+      "items": [
+       "Gargoyle Stoneplate",
+       "Bramble Vest"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Milio",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Spear of Shojin",
+       "Jeweled Gauntlet",
+       "Rabadon's Deathcap"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Pantheon",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Maokai",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Lulu",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lulu19.png",
+      "cost": 2,
+      "items": [
+       "Jeweled Gauntlet",
+       "Leviathan",
+       "Ekko Offering Anomaly Item"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Rhaast",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Unstable Concoction",
+       "Dragon's Claw",
+       "Warmog's Armor"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Shen",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     }
+    ]
+   },
+   {
+    "place": 6,
+    "t": 1786455085666,
+    "set": 16,
+    "queue": "Choncc's Treasure",
+    "level": 6,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Illaoi",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png",
+      "cost": 2,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Nautilus",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Jinx",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jinx19.png",
+      "cost": 4,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Vayne",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vayne19.png",
+      "cost": 4,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Dr. Mundo",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_DrMundo19.png",
+      "cost": 5,
+      "items": [
+       "Warmog's Armor"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Kindred",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Rapid Fire Cannon",
+       "Runaans Hurricane",
+       "Longshot Emblem Item"
+      ],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 2,
+    "t": 1786389011700,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 9,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Leona",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png",
+      "cost": 4,
+      "items": [
+       "Bramble Vest",
+       "Negatron Cloak",
+       "Redemption"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Zoe",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Zoe19.png",
+      "cost": 1,
+      "items": [
+       "Rabadon's Deathcap",
+       "Statikk Shiv",
+       "Jeweled Gauntlet"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Mordekaiser",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mordekaiser19.png",
+      "cost": 5,
+      "items": [
+       "Gargoyle Stoneplate"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Illaoi",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png",
+      "cost": 2,
+      "items": [
+       "Madreds Bloodrazor",
+       "Madreds Bloodrazor",
+       "Infinity Edge"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Viktor",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Statikk Shiv",
+       "Morellonomicon"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Aurelion Sol",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Archangel's Staff"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Aurelion Sol",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Nunu & Willump",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Nunu19.png",
+      "cost": 5,
+      "items": [],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 8,
+    "t": 1786376093938,
+    "set": 16,
+    "queue": "Choncc's Treasure",
+    "level": 5,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Illaoi",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png",
+      "cost": 2,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Shen",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Jhin",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jhin19.png",
+      "cost": 4,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Xin Zhao",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Miss Fortune",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_MissFortune19.png",
+      "cost": 5,
+      "items": [
+       "Deathblade",
+       "Guinsoo's Rageblade"
+      ],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 7,
+    "t": 1784305495059,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 9,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Poppy",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Gnar",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gnar19.png",
+      "cost": 1,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Milio",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Ivern Minion",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Fizz",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Rammus",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Gargoyle Stoneplate",
+       "Dragon's Claw"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Corki",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Blue Buff",
+       "Infinity Edge",
+       "Spear of Shojin"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Riven",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Guardian Angel",
+       "Madreds Bloodrazor",
+       "Titan's Resolve"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Bard",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Bard19.png",
+      "cost": 3,
+      "items": [
+       "Adaptive Helm",
+       "Archangel's Staff",
+       "Hextech Gunblade"
+      ],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 7,
+    "t": 1782908025359,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 9,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Rek Sai",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Belveth",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Gragas",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gragas19.png",
+      "cost": 2,
+      "items": [
+       "Psy Ops Grenade Mod"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Maokai",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Urgot",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Kindred",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Runaans Hurricane",
+       "Guinsoo's Rageblade",
+       "Madreds Bloodrazor"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Master Yi",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Guardian Angel",
+       "Madreds Bloodrazor",
+       "Titan's Resolve"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Fiora",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Shen",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Giant's Belt",
+       "Warmog's Armor",
+       "Ekko Offering Anomaly Item"
+      ],
+      "star": 2
+     }
+    ]
+   },
+   {
+    "place": 2,
+    "t": 1779700499680,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 9,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Lissandra",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Spear of Shojin",
+       "Statikk Shiv",
+       "Needlessly Large Rod"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Pyke",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Pyke19.png",
+      "cost": 5,
+      "items": [
+       "Psy Ops Grenade Mod"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Ivern Minion",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Mordekaiser",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mordekaiser19.png",
+      "cost": 5,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Illaoi",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png",
+      "cost": 2,
+      "items": [
+       "Redemption"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Viktor",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Adaptive Helm",
+       "Jeweled Gauntlet",
+       "Blue Buff"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Rhaast",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Titan's Resolve",
+       "Redemption"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Nami",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Blue Buff",
+       "Jeweled Gauntlet",
+       "Hextech Gunblade"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Blitzcrank",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Jeweled Gauntlet"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Summon",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 3,
+    "t": 1778165098900,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 9,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Akali",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Gragas",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gragas19.png",
+      "cost": 2,
+      "items": [
+       "Psy Ops Grenade Mod"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Maokai",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Urgot",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Kindred",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Guinsoo's Rageblade",
+       "Runaans Hurricane",
+       "Madreds Bloodrazor"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Master Yi",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Bloodthirster Radiant",
+       "Madreds Bloodrazor",
+       "Titan's Resolve"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Tahm Kench",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Red Buff",
+       "Giant's Belt"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Fiora",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Sterak's Gage",
+       "Madreds Bloodrazor"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Jhin",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jhin19.png",
+      "cost": 4,
+      "items": [
+       "Thief's Gloves",
+       "Adaptive Helm",
+       "Power Gauntlet"
+      ],
+      "star": 2
+     }
+    ]
+   },
+   {
+    "place": 7,
+    "t": 1778145034141,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 8,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Briar",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Briar19.png",
+      "cost": 3,
+      "items": [
+       "Sterak's Gage"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Briar",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Briar19.png",
+      "cost": 3,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Chogath",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Needlessly Large Rod"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Rek Sai",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Bramble Vest",
+       "Artifact Horizon Focus"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Belveth",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Madreds Bloodrazor",
+       "Guinsoo's Rageblade"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Akali",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Kai'Sa",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Kaisa19.png",
+      "cost": 3,
+      "items": [
+       "Power Gauntlet",
+       "Infinity Edge",
+       "Spear of Shojin"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Rhaast",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     }
+    ]
+   },
+   {
+    "place": 1,
+    "t": 1777373778390,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 8,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Lissandra",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Pyke",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Pyke19.png",
+      "cost": 5,
+      "items": [
+       "Infinity Edge",
+       "Madreds Bloodrazor",
+       "Psy Ops Chemical Capacitor Mod"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Pyke",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Pyke19.png",
+      "cost": 5,
+      "items": [
+       "Infinity Edge",
+       "Recurve Bow",
+       "Unstable Concoction"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Ivern Minion",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Force Of Nature"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Mordekaiser",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mordekaiser19.png",
+      "cost": 5,
+      "items": [
+       "Warmog's Armor",
+       "Gargoyle Stoneplate",
+       "Red Buff"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Illaoi",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png",
+      "cost": 2,
+      "items": [
+       "Frozen Heart Radiant"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Viktor",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Rabadon's Deathcap"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Rhaast",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Frozen Heart Radiant"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Nami",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Blue Buff",
+       "Rabadon's Deathcap",
+       "Adaptive Helm"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Summon",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 4,
+    "t": 1776704714150,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 9,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Poppy",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Night Harvester"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Gnar",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Gnar19.png",
+      "cost": 1,
+      "items": [
+       "Thief's Gloves",
+       "Frozen Heart",
+       "Blue Buff"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Milio",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Archangel's Staff",
+       "Morellonomicon",
+       "Statikk Shiv"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Ivern Minion",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Thief's Gloves",
+       "Crownguard",
+       "Rabadon's Deathcap"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Fizz",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Unstable Concoction",
+       "Needlessly Large Rod"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Rammus",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Frozen Heart",
+       "Warmog's Armor",
+       "Gargoyle Stoneplate"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Corki",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Last Whisper",
+       "Power Gauntlet",
+       "Deathblade"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Riven",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Quicksilver",
+       "Bloodthirster",
+       "Giant's Belt"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Morgana",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     }
+    ]
+   },
+   {
+    "place": 4,
+    "t": 1776679230952,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 8,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Briar",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Briar19.png",
+      "cost": 3,
+      "items": [
+       "Giant's Belt",
+       "Sterak's Gage"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Caitlyn",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Infinity Edge",
+       "Runaans Hurricane",
+       "Recurve Bow"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Aatrox",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Rek Sai",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 3
+     },
+     {
+      "name": "Belveth",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Bloodthirster",
+       "Sterak's Gage",
+       "Titan's Resolve"
+      ],
+      "star": 3
+     },
+     {
+      "name": "Akali",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Unstable Concoction"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Maokai",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Gargoyle Stoneplate"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Kindred",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Blue Buff"
+      ],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 2,
+    "t": 1776607809205,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 9,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Lissandra",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Pyke",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Pyke19.png",
+      "cost": 5,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Ivern Minion",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Mordekaiser",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Mordekaiser19.png",
+      "cost": 5,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Illaoi",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png",
+      "cost": 2,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Viktor",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Jeweled Gauntlet",
+       "Adaptive Helm",
+       "Blue Buff"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Rhaast",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Gargoyle Stoneplate",
+       "Warmog's Armor",
+       "Tear of the Goddess"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Nami",
+      "img": null,
+      "cost": null,
+      "items": [
+       "Artifact Blighting Jewel",
+       "Psy Ops Sympathetic Implant Mod",
+       "Rabadon's Deathcap"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Sona",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Sona19.png",
+      "cost": 7,
+      "items": [
+       "Jeweled Gauntlet",
+       "Adaptive Helm",
+       "Tear of the Goddess"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Summon",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 1
+     }
+    ]
+   },
+   {
+    "place": 8,
+    "t": 1776545807642,
+    "set": 17,
+    "queue": "Ranked",
+    "level": 5,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Teemo",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Teemo19.png",
+      "cost": 5,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Talon",
+      "img": null,
+      "cost": null,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Galio",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png",
+      "cost": 3,
+      "items": [],
       "star": 1
      }
     ]
@@ -3394,16 +4827,21 @@
    ],
    [
     "Andet",
-    21
+    17
+   ],
+   [
+    "Normal",
+    4
    ],
    [
     "Choncc's Treasure",
     3
    ],
    [
-    "Normal",
+    "Revival",
     3
    ]
-  ]
+  ],
+  "curSet": 19
  }
 }
