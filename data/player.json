@@ -1,0 +1,3409 @@
+{
+ "riotId": "Noni Madueke#pik",
+ "region": "EUW1",
+ "updated": "2026-12-09T17:32Z",
+ "error": null,
+ "lol": {
+  "level": 562,
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/741.png",
+  "ranks": [
+   {
+    "queueType": "RANKED_FLEX_SR",
+    "tier": "PLATINUM",
+    "rank": "IV",
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "leaguePoints": 81,
+    "wins": 19,
+    "losses": 18,
+    "veteran": false,
+    "inactive": false,
+    "freshBlood": false,
+    "hotStreak": false
+   },
+   {
+    "queueType": "RANKED_SOLO_5x5",
+    "tier": "PLATINUM",
+    "rank": "I",
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "leaguePoints": 53,
+    "wins": 86,
+    "losses": 86,
+    "veteran": false,
+    "inactive": false,
+    "freshBlood": false,
+    "hotStreak": false
+   }
+  ],
+  "mastery": [
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 11,
+    "championLevel": 21,
+    "championPoints": 206654,
+    "lastPlayTime": 1792746990000,
+    "championPointsSinceLastLevel": 10054,
+    "championPointsUntilNextLevel": 946,
+    "markRequiredForNextLevel": 2,
+    "tokensEarned": 8,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 141,
+    "championLevel": 17,
+    "championPoints": 161178,
+    "lastPlayTime": 1794999294000,
+    "championPointsSinceLastLevel": 8578,
+    "championPointsUntilNextLevel": 2422,
+    "markRequiredForNextLevel": 2,
+    "tokensEarned": 8,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 157,
+    "championLevel": 16,
+    "championPoints": 147680,
+    "lastPlayTime": 1796635073000,
+    "championPointsSinceLastLevel": 6080,
+    "championPointsUntilNextLevel": 4920,
+    "markRequiredForNextLevel": 2,
+    "tokensEarned": 6,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 777,
+    "championLevel": 15,
+    "championPoints": 139285,
+    "lastPlayTime": 1796807467000,
+    "championPointsSinceLastLevel": 8685,
+    "championPointsUntilNextLevel": 2315,
+    "markRequiredForNextLevel": 2,
+    "tokensEarned": 4,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "B+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 238,
+    "championLevel": 14,
+    "championPoints": 137462,
+    "lastPlayTime": 1768837814000,
+    "championPointsSinceLastLevel": 17862,
+    "championPointsUntilNextLevel": -6862,
+    "markRequiredForNextLevel": 2,
+    "tokensEarned": 1,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 555,
+    "championLevel": 12,
+    "championPoints": 102370,
+    "lastPlayTime": 1790249803000,
+    "championPointsSinceLastLevel": 4770,
+    "championPointsUntilNextLevel": 6230,
+    "markRequiredForNextLevel": 2,
+    "tokensEarned": 1,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 234,
+    "championLevel": 11,
+    "championPoints": 88294,
+    "lastPlayTime": 1795271488000,
+    "championPointsSinceLastLevel": 1694,
+    "championPointsUntilNextLevel": 9306,
+    "markRequiredForNextLevel": 2,
+    "tokensEarned": 18,
+    "championSeasonMilestone": 2,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "S-": 1
+     },
+     "rewardMarks": 2,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 64,
+    "championLevel": 10,
+    "championPoints": 84679,
+    "lastPlayTime": 1778232279000,
+    "championPointsSinceLastLevel": 9079,
+    "championPointsUntilNextLevel": 1921,
+    "markRequiredForNextLevel": 2,
+    "tokensEarned": 4,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 266,
+    "championLevel": 9,
+    "championPoints": 72484,
+    "lastPlayTime": 1796223189000,
+    "championPointsSinceLastLevel": 7884,
+    "championPointsUntilNextLevel": 3116,
+    "markRequiredForNextLevel": 2,
+    "tokensEarned": 11,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 14,
+    "championLevel": 8,
+    "championPoints": 57635,
+    "lastPlayTime": 1796305870000,
+    "championPointsSinceLastLevel": 4035,
+    "championPointsUntilNextLevel": 6965,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 19,
+    "championSeasonMilestone": 2,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "S-": 1
+     },
+     "rewardMarks": 2,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 523,
+    "championLevel": 8,
+    "championPoints": 56057,
+    "lastPlayTime": 1794941448000,
+    "championPointsSinceLastLevel": 2457,
+    "championPointsUntilNextLevel": 8543,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 11,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 122,
+    "championLevel": 8,
+    "championPoints": 53772,
+    "lastPlayTime": 1790269301000,
+    "championPointsSinceLastLevel": 172,
+    "championPointsUntilNextLevel": 10828,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 4,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 8,
+    "championLevel": 7,
+    "championPoints": 46341,
+    "lastPlayTime": 1796036431000,
+    "championPointsSinceLastLevel": 3741,
+    "championPointsUntilNextLevel": 7259,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 4,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 39,
+    "championLevel": 7,
+    "championPoints": 43848,
+    "lastPlayTime": 1791055129000,
+    "championPointsSinceLastLevel": 1248,
+    "championPointsUntilNextLevel": 9752,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 7,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 59,
+    "championLevel": 6,
+    "championPoints": 41494,
+    "lastPlayTime": 1795274016000,
+    "championPointsSinceLastLevel": 9894,
+    "championPointsUntilNextLevel": 1106,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 5,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 67,
+    "championLevel": 6,
+    "championPoints": 40140,
+    "lastPlayTime": 1789378082000,
+    "championPointsSinceLastLevel": 8540,
+    "championPointsUntilNextLevel": 2460,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 4,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 202,
+    "championLevel": 6,
+    "championPoints": 38358,
+    "lastPlayTime": 1792662365000,
+    "championPointsSinceLastLevel": 6758,
+    "championPointsUntilNextLevel": 4242,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 6,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "C+",
+     "B+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 127,
+    "championLevel": 6,
+    "championPoints": 38158,
+    "lastPlayTime": 1794997029000,
+    "championPointsSinceLastLevel": 6558,
+    "championPointsUntilNextLevel": 4442,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 12,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 81,
+    "championLevel": 7,
+    "championPoints": 37819,
+    "lastPlayTime": 1795796187000,
+    "championPointsSinceLastLevel": 0,
+    "championPointsUntilNextLevel": 15781,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 3,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 24,
+    "championLevel": 6,
+    "championPoints": 36753,
+    "lastPlayTime": 1796810468000,
+    "championPointsSinceLastLevel": 5153,
+    "championPointsUntilNextLevel": 5847,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 7,
+    "championSeasonMilestone": 2,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "S-": 1
+     },
+     "rewardMarks": 2,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 240,
+    "championLevel": 6,
+    "championPoints": 36665,
+    "lastPlayTime": 1795205319000,
+    "championPointsSinceLastLevel": 5065,
+    "championPointsUntilNextLevel": 5935,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 4,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "B+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 110,
+    "championLevel": 6,
+    "championPoints": 34363,
+    "lastPlayTime": 1796234651000,
+    "championPointsSinceLastLevel": 2763,
+    "championPointsUntilNextLevel": 8237,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 5,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 245,
+    "championLevel": 6,
+    "championPoints": 34276,
+    "lastPlayTime": 1795606400000,
+    "championPointsSinceLastLevel": 2676,
+    "championPointsUntilNextLevel": 8324,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 4,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "C+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 17,
+    "championLevel": 6,
+    "championPoints": 31593,
+    "lastPlayTime": 1772718971000,
+    "championPointsSinceLastLevel": 0,
+    "championPointsUntilNextLevel": 11007,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 1,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 79,
+    "championLevel": 5,
+    "championPoints": 31534,
+    "lastPlayTime": 1787681486000,
+    "championPointsSinceLastLevel": 9934,
+    "championPointsUntilNextLevel": 66,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 9,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 55,
+    "championLevel": 5,
+    "championPoints": 30679,
+    "lastPlayTime": 1792398457000,
+    "championPointsSinceLastLevel": 9079,
+    "championPointsUntilNextLevel": 921,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 9,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "C+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 86,
+    "championLevel": 5,
+    "championPoints": 29069,
+    "lastPlayTime": 1783070972000,
+    "championPointsSinceLastLevel": 7469,
+    "championPointsUntilNextLevel": 2531,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 2,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 114,
+    "championLevel": 5,
+    "championPoints": 28980,
+    "lastPlayTime": 1787828280000,
+    "championPointsSinceLastLevel": 7380,
+    "championPointsUntilNextLevel": 2620,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 2,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 18,
+    "championLevel": 5,
+    "championPoints": 28765,
+    "lastPlayTime": 1792400513000,
+    "championPointsSinceLastLevel": 7165,
+    "championPointsUntilNextLevel": 2835,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 2,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "C+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 254,
+    "championLevel": 5,
+    "championPoints": 28680,
+    "lastPlayTime": 1795203124000,
+    "championPointsSinceLastLevel": 7080,
+    "championPointsUntilNextLevel": 2920,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 3,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "B+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 82,
+    "championLevel": 5,
+    "championPoints": 27602,
+    "lastPlayTime": 1792750257000,
+    "championPointsSinceLastLevel": 6002,
+    "championPointsUntilNextLevel": 3998,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 3,
+    "championSeasonMilestone": 1,
+    "milestoneGrades": [],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 84,
+    "championLevel": 5,
+    "championPoints": 27371,
+    "lastPlayTime": 1794304231000,
+    "championPointsSinceLastLevel": 5771,
+    "championPointsUntilNextLevel": 4229,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 4,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "B+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 56,
+    "championLevel": 5,
+    "championPoints": 27045,
+    "lastPlayTime": 1789373542000,
+    "championPointsSinceLastLevel": 5445,
+    "championPointsUntilNextLevel": 4555,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 4,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 799,
+    "championLevel": 5,
+    "championPoints": 26811,
+    "lastPlayTime": 1780909871000,
+    "championPointsSinceLastLevel": 5211,
+    "championPointsUntilNextLevel": 4789,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 18,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 904,
+    "championLevel": 5,
+    "championPoints": 26698,
+    "lastPlayTime": 1795708368000,
+    "championPointsSinceLastLevel": 5098,
+    "championPointsUntilNextLevel": 4902,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 14,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "C+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 429,
+    "championLevel": 6,
+    "championPoints": 26685,
+    "lastPlayTime": 1769687410000,
+    "championPointsSinceLastLevel": 0,
+    "championPointsUntilNextLevel": 15915,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 0,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 19,
+    "championLevel": 5,
+    "championPoints": 26662,
+    "lastPlayTime": 1795206794000,
+    "championPointsSinceLastLevel": 5062,
+    "championPointsUntilNextLevel": 4938,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 2,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "B"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 6,
+    "championLevel": 5,
+    "championPoints": 25785,
+    "lastPlayTime": 1771943588000,
+    "championPointsSinceLastLevel": 4185,
+    "championPointsUntilNextLevel": 5815,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 3,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 517,
+    "championLevel": 4,
+    "championPoints": 25452,
+    "lastPlayTime": 1796643711000,
+    "championPointsSinceLastLevel": 12852,
+    "championPointsUntilNextLevel": -3852,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 0,
+    "championSeasonMilestone": 0,
+    "milestoneGrades": [
+     "C+"
+    ],
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   },
+   {
+    "puuid": "F94fwVJsGllDXkI5pS6hRNat-IEnkhNmwlIlNmQFthATCzDeZGHQ6uQRXcZ2ztZTDc_lOMGRN3-u7w",
+    "championId": 875,
+    "championLevel": 5,
+    "championPoints": 25244,
+    "lastPlayTime": 1761660030000,
+    "championPointsSinceLastLevel": 3644,
+    "championPointsUntilNextLevel": 6356,
+    "markRequiredForNextLevel": 1,
+    "tokensEarned": 1,
+    "championSeasonMilestone": 0,
+    "nextSeasonMilestone": {
+     "requireGradeCounts": {
+      "A-": 1
+     },
+     "rewardMarks": 1,
+     "bonus": false,
+     "totalGamesRequires": 1
+    }
+   }
+  ],
+  "games": 99,
+  "overall": {
+   "games": 99,
+   "wins": 52,
+   "wr": 0.525,
+   "kda": 2.71,
+   "k": 8.5,
+   "d": 6.0,
+   "a": 7.8,
+   "csm": 5.0,
+   "dmg": 0.202,
+   "kp": 0.419,
+   "vision": 0.69
+  },
+  "form": {
+   "games": 20,
+   "wins": 11,
+   "wr": 0.55,
+   "kda": 2.66,
+   "k": 8.0,
+   "d": 6.5,
+   "a": 9.4,
+   "csm": 4.4,
+   "dmg": 0.176,
+   "kp": 0.384,
+   "vision": 0.57
+  },
+  "streak": {
+   "n": 2,
+   "win": false
+  },
+  "queues": [
+   [
+    "Ranked Solo/Duo",
+    53
+   ],
+   [
+    "Andet",
+    32
+   ],
+   [
+    "Normal Draft",
+    8
+   ],
+   [
+    "Ranked Flex",
+    5
+   ],
+   [
+    "ARAM",
+    1
+   ]
+  ],
+  "roles": [
+   {
+    "role": "MIDDLE",
+    "name": "Mid",
+    "games": 22,
+    "wins": 14,
+    "wr": 0.636,
+    "kda": 2.9,
+    "k": 10.2,
+    "d": 6.0,
+    "a": 7.2,
+    "csm": 7.3,
+    "dmg": 0.264,
+    "kp": 0.464,
+    "vision": 0.91,
+    "share": 0.319,
+    "adj": 0.616,
+    "champs": [
+     {
+      "games": 2,
+      "wins": 2,
+      "wr": 1.0,
+      "kda": 6.38,
+      "k": 20.5,
+      "d": 4.0,
+      "a": 5.0,
+      "csm": 9.6,
+      "dmg": 0.385,
+      "kp": 0.651,
+      "vision": 0.69,
+      "champ": "Irelia",
+      "adj": 0.661,
+      "perf": 0.5,
+      "score": 0.736
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 7.25,
+      "k": 15.0,
+      "d": 4.0,
+      "a": 14.0,
+      "csm": 7.3,
+      "dmg": 0.316,
+      "kp": 0.58,
+      "vision": 0.89,
+      "champ": "Ahri",
+      "adj": 0.604,
+      "perf": 0.5,
+      "score": 0.679
+     },
+     {
+      "games": 2,
+      "wins": 2,
+      "wr": 1.0,
+      "kda": 3.0,
+      "k": 9.0,
+      "d": 5.0,
+      "a": 6.0,
+      "csm": 6.6,
+      "dmg": 0.217,
+      "kp": 0.391,
+      "vision": 1.07,
+      "champ": "Leblanc",
+      "adj": 0.661,
+      "perf": -0.089,
+      "score": 0.648
+     },
+     {
+      "games": 9,
+      "wins": 6,
+      "wr": 0.667,
+      "kda": 2.75,
+      "k": 11.3,
+      "d": 7.1,
+      "a": 8.2,
+      "csm": 7.5,
+      "dmg": 0.271,
+      "kp": 0.499,
+      "vision": 1.03,
+      "champ": "Lissandra",
+      "adj": 0.616,
+      "perf": 0.005,
+      "score": 0.617
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 3.5,
+      "k": 12.0,
+      "d": 4.0,
+      "a": 2.0,
+      "csm": 6.2,
+      "dmg": 0.217,
+      "kp": 0.333,
+      "vision": 1.09,
+      "champ": "Akali",
+      "adj": 0.604,
+      "perf": -0.045,
+      "score": 0.597
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 2.5,
+      "k": 5.0,
+      "d": 4.0,
+      "a": 5.0,
+      "csm": 7.3,
+      "dmg": 0.171,
+      "kp": 0.27,
+      "vision": 0.77,
+      "champ": "Syndra",
+      "adj": 0.604,
+      "perf": -0.28,
+      "score": 0.562
+     },
+     {
+      "games": 2,
+      "wins": 1,
+      "wr": 0.5,
+      "kda": 2.12,
+      "k": 9.0,
+      "d": 8.5,
+      "a": 9.0,
+      "csm": 7.4,
+      "dmg": 0.275,
+      "kp": 0.56,
+      "vision": 0.75,
+      "champ": "Yone",
+      "adj": 0.518,
+      "perf": -0.05,
+      "score": 0.511
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 4.75,
+      "k": 9.0,
+      "d": 4.0,
+      "a": 10.0,
+      "csm": 6.7,
+      "dmg": 0.247,
+      "kp": 0.463,
+      "vision": 0.77,
+      "champ": "TwistedFate",
+      "adj": 0.438,
+      "perf": 0.229,
+      "score": 0.472
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 1.43,
+      "k": 1.0,
+      "d": 7.0,
+      "a": 9.0,
+      "csm": 6.3,
+      "dmg": 0.166,
+      "kp": 0.385,
+      "vision": 0.58,
+      "champ": "Galio",
+      "adj": 0.438,
+      "perf": -0.385,
+      "score": 0.38
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 0.33,
+      "k": 0.0,
+      "d": 3.0,
+      "a": 1.0,
+      "csm": 7.8,
+      "dmg": 0.303,
+      "kp": 0.167,
+      "vision": 0.5,
+      "champ": "Viktor",
+      "adj": 0.438,
+      "perf": -0.423,
+      "score": 0.375
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 1.0,
+      "k": 3.0,
+      "d": 7.0,
+      "a": 4.0,
+      "csm": 6.9,
+      "dmg": 0.197,
+      "kp": 0.318,
+      "vision": 0.56,
+      "champ": "Akshan",
+      "adj": 0.438,
+      "perf": -0.427,
+      "score": 0.374
+     }
+    ],
+    "more": [
+     {
+      "games": 2,
+      "wins": 2,
+      "wr": 1.0,
+      "kda": 6.38,
+      "k": 20.5,
+      "d": 4.0,
+      "a": 5.0,
+      "csm": 9.6,
+      "dmg": 0.385,
+      "kp": 0.651,
+      "vision": 0.69,
+      "champ": "Irelia",
+      "adj": 0.661,
+      "perf": 0.5,
+      "score": 0.736
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 7.25,
+      "k": 15.0,
+      "d": 4.0,
+      "a": 14.0,
+      "csm": 7.3,
+      "dmg": 0.316,
+      "kp": 0.58,
+      "vision": 0.89,
+      "champ": "Ahri",
+      "adj": 0.604,
+      "perf": 0.5,
+      "score": 0.679
+     },
+     {
+      "games": 2,
+      "wins": 2,
+      "wr": 1.0,
+      "kda": 3.0,
+      "k": 9.0,
+      "d": 5.0,
+      "a": 6.0,
+      "csm": 6.6,
+      "dmg": 0.217,
+      "kp": 0.391,
+      "vision": 1.07,
+      "champ": "Leblanc",
+      "adj": 0.661,
+      "perf": -0.089,
+      "score": 0.648
+     }
+    ],
+    "best": [
+     {
+      "games": 9,
+      "wins": 6,
+      "wr": 0.667,
+      "kda": 2.75,
+      "k": 11.3,
+      "d": 7.1,
+      "a": 8.2,
+      "csm": 7.5,
+      "dmg": 0.271,
+      "kp": 0.499,
+      "vision": 1.03,
+      "champ": "Lissandra",
+      "adj": 0.616,
+      "perf": 0.005,
+      "score": 0.617
+     }
+    ],
+    "drop": [],
+    "tries": [
+     {
+      "champ": "Vladimir",
+      "points": 46341,
+      "level": 7
+     },
+     {
+      "champ": "Jhin",
+      "points": 38358,
+      "level": 6
+     },
+     {
+      "champ": "Ezreal",
+      "points": 37819,
+      "level": 7
+     }
+    ],
+    "hard": [
+     {
+      "champ": "Viktor",
+      "games": 2,
+      "wr": 0.0
+     },
+     {
+      "champ": "Yasuo",
+      "games": 2,
+      "wr": 0.5
+     },
+     {
+      "champ": "TwistedFate",
+      "games": 4,
+      "wr": 1.0
+     }
+    ],
+    "easy": [
+     {
+      "champ": "TwistedFate",
+      "games": 4,
+      "wr": 1.0
+     },
+     {
+      "champ": "Yasuo",
+      "games": 2,
+      "wr": 0.5
+     },
+     {
+      "champ": "Viktor",
+      "games": 2,
+      "wr": 0.0
+     }
+    ]
+   },
+   {
+    "role": "JUNGLE",
+    "name": "Jungle",
+    "games": 20,
+    "wins": 7,
+    "wr": 0.35,
+    "kda": 2.76,
+    "k": 7.8,
+    "d": 5.5,
+    "a": 7.4,
+    "csm": 6.9,
+    "dmg": 0.221,
+    "kp": 0.535,
+    "vision": 0.94,
+    "share": 0.29,
+    "adj": 0.385,
+    "champs": [
+     {
+      "games": 3,
+      "wins": 3,
+      "wr": 1.0,
+      "kda": 6.33,
+      "k": 10.0,
+      "d": 3.0,
+      "a": 9.0,
+      "csm": 7.3,
+      "dmg": 0.205,
+      "kp": 0.584,
+      "vision": 1.05,
+      "champ": "Chogath",
+      "adj": 0.703,
+      "perf": 0.5,
+      "score": 0.778
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 6.0,
+      "k": 12.0,
+      "d": 5.0,
+      "a": 18.0,
+      "csm": 6.9,
+      "dmg": 0.31,
+      "kp": 0.638,
+      "vision": 0.84,
+      "champ": "JarvanIV",
+      "adj": 0.604,
+      "perf": 0.5,
+      "score": 0.679
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 8.0,
+      "k": 1.0,
+      "d": 1.0,
+      "a": 7.0,
+      "csm": 7.5,
+      "dmg": 0.207,
+      "kp": 0.348,
+      "vision": 1.19,
+      "champ": "Hecarim",
+      "adj": 0.604,
+      "perf": 0.5,
+      "score": 0.679
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 19.0,
+      "k": 11.0,
+      "d": 1.0,
+      "a": 8.0,
+      "csm": 7.7,
+      "dmg": 0.291,
+      "kp": 0.528,
+      "vision": 0.9,
+      "champ": "XinZhao",
+      "adj": 0.604,
+      "perf": 0.5,
+      "score": 0.679
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 4.0,
+      "k": 5.0,
+      "d": 4.0,
+      "a": 11.0,
+      "csm": 7.3,
+      "dmg": 0.149,
+      "kp": 0.533,
+      "vision": 0.54,
+      "champ": "Sylas",
+      "adj": 0.604,
+      "perf": 0.049,
+      "score": 0.611
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 3.14,
+      "k": 11.0,
+      "d": 7.0,
+      "a": 11.0,
+      "csm": 7.2,
+      "dmg": 0.349,
+      "kp": 0.88,
+      "vision": 1.07,
+      "champ": "Kayn",
+      "adj": 0.438,
+      "perf": 0.416,
+      "score": 0.5
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 3.0,
+      "k": 10.0,
+      "d": 9.0,
+      "a": 17.0,
+      "csm": 6.8,
+      "dmg": 0.285,
+      "kp": 0.692,
+      "vision": 1.07,
+      "champ": "Jayce",
+      "adj": 0.438,
+      "perf": 0.209,
+      "score": 0.469
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 4.0,
+      "k": 14.0,
+      "d": 5.0,
+      "a": 6.0,
+      "csm": 7.2,
+      "dmg": 0.218,
+      "kp": 0.417,
+      "vision": 0.84,
+      "champ": "Leblanc",
+      "adj": 0.438,
+      "perf": 0.13,
+      "score": 0.458
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 2.0,
+      "k": 10.0,
+      "d": 8.0,
+      "a": 6.0,
+      "csm": 6.8,
+      "dmg": 0.254,
+      "kp": 0.667,
+      "vision": 0.88,
+      "champ": "Nocturne",
+      "adj": 0.438,
+      "perf": -0.001,
+      "score": 0.438
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 1.57,
+      "k": 6.0,
+      "d": 7.0,
+      "a": 5.0,
+      "csm": 6.6,
+      "dmg": 0.233,
+      "kp": 0.478,
+      "vision": 0.96,
+      "champ": "Talon",
+      "adj": 0.438,
+      "perf": -0.172,
+      "score": 0.412
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 1.83,
+      "k": 6.0,
+      "d": 6.0,
+      "a": 5.0,
+      "csm": 7.1,
+      "dmg": 0.191,
+      "kp": 0.44,
+      "vision": 0.97,
+      "champ": "Aatrox",
+      "adj": 0.438,
+      "perf": -0.225,
+      "score": 0.404
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 1.38,
+      "k": 5.0,
+      "d": 8.0,
+      "a": 6.0,
+      "csm": 6.0,
+      "dmg": 0.19,
+      "kp": 0.423,
+      "vision": 1.16,
+      "champ": "Ekko",
+      "adj": 0.438,
+      "perf": -0.298,
+      "score": 0.393
+     }
+    ],
+    "more": [
+     {
+      "games": 3,
+      "wins": 3,
+      "wr": 1.0,
+      "kda": 6.33,
+      "k": 10.0,
+      "d": 3.0,
+      "a": 9.0,
+      "csm": 7.3,
+      "dmg": 0.205,
+      "kp": 0.584,
+      "vision": 1.05,
+      "champ": "Chogath",
+      "adj": 0.703,
+      "perf": 0.5,
+      "score": 0.778
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 6.0,
+      "k": 12.0,
+      "d": 5.0,
+      "a": 18.0,
+      "csm": 6.9,
+      "dmg": 0.31,
+      "kp": 0.638,
+      "vision": 0.84,
+      "champ": "JarvanIV",
+      "adj": 0.604,
+      "perf": 0.5,
+      "score": 0.679
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 8.0,
+      "k": 1.0,
+      "d": 1.0,
+      "a": 7.0,
+      "csm": 7.5,
+      "dmg": 0.207,
+      "kp": 0.348,
+      "vision": 1.19,
+      "champ": "Hecarim",
+      "adj": 0.604,
+      "perf": 0.5,
+      "score": 0.679
+     }
+    ],
+    "best": [
+     {
+      "games": 3,
+      "wins": 3,
+      "wr": 1.0,
+      "kda": 6.33,
+      "k": 10.0,
+      "d": 3.0,
+      "a": 9.0,
+      "csm": 7.3,
+      "dmg": 0.205,
+      "kp": 0.584,
+      "vision": 1.05,
+      "champ": "Chogath",
+      "adj": 0.703,
+      "perf": 0.5,
+      "score": 0.778
+     },
+     {
+      "games": 3,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 1.75,
+      "k": 8.7,
+      "d": 6.7,
+      "a": 3.0,
+      "csm": 6.7,
+      "dmg": 0.21,
+      "kp": 0.535,
+      "vision": 1.03,
+      "champ": "Viego",
+      "adj": 0.328,
+      "perf": -0.166,
+      "score": 0.303
+     }
+    ],
+    "drop": [],
+    "tries": [
+     {
+      "champ": "MasterYi",
+      "points": 206654,
+      "level": 21
+     },
+     {
+      "champ": "Yasuo",
+      "points": 147680,
+      "level": 16
+     },
+     {
+      "champ": "Yone",
+      "points": 139285,
+      "level": 15
+     }
+    ],
+    "hard": [
+     {
+      "champ": "MonkeyKing",
+      "games": 2,
+      "wr": 0.0
+     },
+     {
+      "champ": "Hecarim",
+      "games": 2,
+      "wr": 0.0
+     },
+     {
+      "champ": "Kayn",
+      "games": 3,
+      "wr": 0.333
+     }
+    ],
+    "easy": [
+     {
+      "champ": "Kayn",
+      "games": 3,
+      "wr": 0.333
+     },
+     {
+      "champ": "MonkeyKing",
+      "games": 2,
+      "wr": 0.0
+     },
+     {
+      "champ": "Hecarim",
+      "games": 2,
+      "wr": 0.0
+     }
+    ]
+   },
+   {
+    "role": "TOP",
+    "name": "Top",
+    "games": 17,
+    "wins": 11,
+    "wr": 0.647,
+    "kda": 2.27,
+    "k": 7.3,
+    "d": 4.9,
+    "a": 3.8,
+    "csm": 7.5,
+    "dmg": 0.228,
+    "kp": 0.353,
+    "vision": 0.78,
+    "share": 0.246,
+    "adj": 0.619,
+    "champs": [
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 2.0,
+      "k": 2.0,
+      "d": 0.0,
+      "a": 0.0,
+      "csm": 7.5,
+      "dmg": 0.233,
+      "kp": 0.667,
+      "vision": 0.68,
+      "champ": "Darius",
+      "adj": 0.604,
+      "perf": 0.139,
+      "score": 0.625
+     },
+     {
+      "games": 5,
+      "wins": 3,
+      "wr": 0.6,
+      "kda": 3.7,
+      "k": 12.6,
+      "d": 4.6,
+      "a": 4.4,
+      "csm": 7.8,
+      "dmg": 0.275,
+      "kp": 0.449,
+      "vision": 0.7,
+      "champ": "Sion",
+      "adj": 0.562,
+      "perf": 0.389,
+      "score": 0.62
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 1.88,
+      "k": 8.0,
+      "d": 8.0,
+      "a": 7.0,
+      "csm": 7.2,
+      "dmg": 0.212,
+      "kp": 0.455,
+      "vision": 0.75,
+      "champ": "Kled",
+      "adj": 0.604,
+      "perf": -0.039,
+      "score": 0.598
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 2.2,
+      "k": 8.0,
+      "d": 5.0,
+      "a": 3.0,
+      "csm": 6.9,
+      "dmg": 0.202,
+      "kp": 0.268,
+      "vision": 1.08,
+      "champ": "Akali",
+      "adj": 0.604,
+      "perf": -0.106,
+      "score": 0.588
+     },
+     {
+      "games": 3,
+      "wins": 2,
+      "wr": 0.667,
+      "kda": 2.12,
+      "k": 5.3,
+      "d": 5.7,
+      "a": 6.7,
+      "csm": 7.4,
+      "dmg": 0.207,
+      "kp": 0.317,
+      "vision": 0.79,
+      "champ": "Jax",
+      "adj": 0.578,
+      "perf": -0.084,
+      "score": 0.565
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 1.6,
+      "k": 6.0,
+      "d": 5.0,
+      "a": 2.0,
+      "csm": 8.0,
+      "dmg": 0.161,
+      "kp": 0.2,
+      "vision": 0.85,
+      "champ": "Fiora",
+      "adj": 0.604,
+      "perf": -0.322,
+      "score": 0.556
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 1.0,
+      "k": 2.0,
+      "d": 2.0,
+      "a": 0.0,
+      "csm": 8.8,
+      "dmg": 0.188,
+      "kp": 0.091,
+      "vision": 0.72,
+      "champ": "Ryze",
+      "adj": 0.604,
+      "perf": -0.442,
+      "score": 0.538
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 0.75,
+      "k": 2.0,
+      "d": 4.0,
+      "a": 1.0,
+      "csm": 8.8,
+      "dmg": 0.141,
+      "kp": 0.088,
+      "vision": 0.52,
+      "champ": "Tristana",
+      "adj": 0.604,
+      "perf": -0.5,
+      "score": 0.529
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 2.0,
+      "k": 11.0,
+      "d": 7.0,
+      "a": 3.0,
+      "csm": 7.3,
+      "dmg": 0.385,
+      "kp": 0.636,
+      "vision": 0.71,
+      "champ": "Jayce",
+      "adj": 0.438,
+      "perf": 0.388,
+      "score": 0.496
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 1.5,
+      "k": 3.0,
+      "d": 6.0,
+      "a": 6.0,
+      "csm": 7.9,
+      "dmg": 0.129,
+      "kp": 0.214,
+      "vision": 1.01,
+      "champ": "KSante",
+      "adj": 0.438,
+      "perf": -0.388,
+      "score": 0.38
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 0.5,
+      "k": 3.0,
+      "d": 6.0,
+      "a": 0.0,
+      "csm": 5.2,
+      "dmg": 0.228,
+      "kp": 0.176,
+      "vision": 0.64,
+      "champ": "Volibear",
+      "adj": 0.438,
+      "perf": -0.412,
+      "score": 0.376
+     }
+    ],
+    "more": [
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 2.0,
+      "k": 2.0,
+      "d": 0.0,
+      "a": 0.0,
+      "csm": 7.5,
+      "dmg": 0.233,
+      "kp": 0.667,
+      "vision": 0.68,
+      "champ": "Darius",
+      "adj": 0.604,
+      "perf": 0.139,
+      "score": 0.625
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 1.88,
+      "k": 8.0,
+      "d": 8.0,
+      "a": 7.0,
+      "csm": 7.2,
+      "dmg": 0.212,
+      "kp": 0.455,
+      "vision": 0.75,
+      "champ": "Kled",
+      "adj": 0.604,
+      "perf": -0.039,
+      "score": 0.598
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 2.2,
+      "k": 8.0,
+      "d": 5.0,
+      "a": 3.0,
+      "csm": 6.9,
+      "dmg": 0.202,
+      "kp": 0.268,
+      "vision": 1.08,
+      "champ": "Akali",
+      "adj": 0.604,
+      "perf": -0.106,
+      "score": 0.588
+     }
+    ],
+    "best": [
+     {
+      "games": 5,
+      "wins": 3,
+      "wr": 0.6,
+      "kda": 3.7,
+      "k": 12.6,
+      "d": 4.6,
+      "a": 4.4,
+      "csm": 7.8,
+      "dmg": 0.275,
+      "kp": 0.449,
+      "vision": 0.7,
+      "champ": "Sion",
+      "adj": 0.562,
+      "perf": 0.389,
+      "score": 0.62
+     },
+     {
+      "games": 3,
+      "wins": 2,
+      "wr": 0.667,
+      "kda": 2.12,
+      "k": 5.3,
+      "d": 5.7,
+      "a": 6.7,
+      "csm": 7.4,
+      "dmg": 0.207,
+      "kp": 0.317,
+      "vision": 0.79,
+      "champ": "Jax",
+      "adj": 0.578,
+      "perf": -0.084,
+      "score": 0.565
+     }
+    ],
+    "drop": [],
+    "tries": [
+     {
+      "champ": "MasterYi",
+      "points": 206654,
+      "level": 21
+     },
+     {
+      "champ": "Kayn",
+      "points": 161178,
+      "level": 17
+     },
+     {
+      "champ": "Yasuo",
+      "points": 147680,
+      "level": 16
+     }
+    ],
+    "hard": [
+     {
+      "champ": "Sett",
+      "games": 2,
+      "wr": 0.0
+     },
+     {
+      "champ": "Garen",
+      "games": 2,
+      "wr": 0.5
+     },
+     {
+      "champ": "Gangplank",
+      "games": 2,
+      "wr": 1.0
+     }
+    ],
+    "easy": [
+     {
+      "champ": "Gangplank",
+      "games": 2,
+      "wr": 1.0
+     },
+     {
+      "champ": "Heimerdinger",
+      "games": 2,
+      "wr": 1.0
+     },
+     {
+      "champ": "Yone",
+      "games": 2,
+      "wr": 1.0
+     }
+    ]
+   },
+   {
+    "role": "BOTTOM",
+    "name": "ADC",
+    "games": 5,
+    "wins": 3,
+    "wr": 0.6,
+    "kda": 2.56,
+    "k": 12.0,
+    "d": 7.2,
+    "a": 6.4,
+    "csm": 7.4,
+    "dmg": 0.281,
+    "kp": 0.486,
+    "vision": 0.65,
+    "share": 0.072,
+    "adj": 0.562,
+    "champs": [
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 4.33,
+      "k": 5.0,
+      "d": 3.0,
+      "a": 8.0,
+      "csm": 9.4,
+      "dmg": 0.169,
+      "kp": 0.394,
+      "vision": 0.52,
+      "champ": "Jinx",
+      "adj": 0.604,
+      "perf": 0.079,
+      "score": 0.616
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 3.29,
+      "k": 13.0,
+      "d": 7.0,
+      "a": 10.0,
+      "csm": 5.5,
+      "dmg": 0.233,
+      "kp": 0.5,
+      "vision": 0.77,
+      "champ": "Pantheon",
+      "adj": 0.604,
+      "perf": 0.051,
+      "score": 0.612
+     },
+     {
+      "games": 3,
+      "wins": 1,
+      "wr": 0.333,
+      "kda": 2.15,
+      "k": 14.0,
+      "d": 8.7,
+      "a": 4.7,
+      "csm": 7.6,
+      "dmg": 0.334,
+      "kp": 0.512,
+      "vision": 0.65,
+      "champ": "Aphelios",
+      "adj": 0.453,
+      "perf": 0.022,
+      "score": 0.456
+     }
+    ],
+    "more": [
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 4.33,
+      "k": 5.0,
+      "d": 3.0,
+      "a": 8.0,
+      "csm": 9.4,
+      "dmg": 0.169,
+      "kp": 0.394,
+      "vision": 0.52,
+      "champ": "Jinx",
+      "adj": 0.604,
+      "perf": 0.079,
+      "score": 0.616
+     },
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 3.29,
+      "k": 13.0,
+      "d": 7.0,
+      "a": 10.0,
+      "csm": 5.5,
+      "dmg": 0.233,
+      "kp": 0.5,
+      "vision": 0.77,
+      "champ": "Pantheon",
+      "adj": 0.604,
+      "perf": 0.051,
+      "score": 0.612
+     }
+    ],
+    "best": [
+     {
+      "games": 3,
+      "wins": 1,
+      "wr": 0.333,
+      "kda": 2.15,
+      "k": 14.0,
+      "d": 8.7,
+      "a": 4.7,
+      "csm": 7.6,
+      "dmg": 0.334,
+      "kp": 0.512,
+      "vision": 0.65,
+      "champ": "Aphelios",
+      "adj": 0.453,
+      "perf": 0.022,
+      "score": 0.456
+     }
+    ],
+    "drop": [],
+    "tries": [
+     {
+      "champ": "Vayne",
+      "points": 40140,
+      "level": 6
+     },
+     {
+      "champ": "Jhin",
+      "points": 38358,
+      "level": 6
+     },
+     {
+      "champ": "Ezreal",
+      "points": 37819,
+      "level": 7
+     }
+    ],
+    "hard": [],
+    "easy": []
+   },
+   {
+    "role": "UTILITY",
+    "name": "Support",
+    "games": 5,
+    "wins": 1,
+    "wr": 0.2,
+    "kda": 1.95,
+    "k": 4.2,
+    "d": 8.0,
+    "a": 11.4,
+    "csm": 1.6,
+    "dmg": 0.186,
+    "kp": 0.589,
+    "vision": 1.95,
+    "share": 0.072,
+    "adj": 0.362,
+    "champs": [
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 2.5,
+      "k": 1.0,
+      "d": 4.0,
+      "a": 9.0,
+      "csm": 1.1,
+      "dmg": 0.134,
+      "kp": 0.385,
+      "vision": 1.24,
+      "champ": "Zilean",
+      "adj": 0.604,
+      "perf": -0.068,
+      "score": 0.594
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 4.6,
+      "k": 6.0,
+      "d": 5.0,
+      "a": 17.0,
+      "csm": 0.8,
+      "dmg": 0.156,
+      "kp": 0.742,
+      "vision": 2.33,
+      "champ": "Bard",
+      "adj": 0.438,
+      "perf": 0.5,
+      "score": 0.513
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 2.17,
+      "k": 3.0,
+      "d": 6.0,
+      "a": 10.0,
+      "csm": 3.1,
+      "dmg": 0.33,
+      "kp": 0.765,
+      "vision": 1.72,
+      "champ": "Varus",
+      "adj": 0.438,
+      "perf": 0.415,
+      "score": 0.5
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 1.21,
+      "k": 10.0,
+      "d": 14.0,
+      "a": 7.0,
+      "csm": 2.3,
+      "dmg": 0.207,
+      "kp": 0.5,
+      "vision": 1.75,
+      "champ": "Sion",
+      "adj": 0.438,
+      "perf": -0.137,
+      "score": 0.417
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 1.36,
+      "k": 1.0,
+      "d": 11.0,
+      "a": 14.0,
+      "csm": 1.3,
+      "dmg": 0.104,
+      "kp": 0.556,
+      "vision": 2.32,
+      "champ": "Blitzcrank",
+      "adj": 0.438,
+      "perf": -0.309,
+      "score": 0.392
+     }
+    ],
+    "more": [
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 2.5,
+      "k": 1.0,
+      "d": 4.0,
+      "a": 9.0,
+      "csm": 1.1,
+      "dmg": 0.134,
+      "kp": 0.385,
+      "vision": 1.24,
+      "champ": "Zilean",
+      "adj": 0.604,
+      "perf": -0.068,
+      "score": 0.594
+     }
+    ],
+    "best": [
+     {
+      "games": 1,
+      "wins": 1,
+      "wr": 1.0,
+      "kda": 2.5,
+      "k": 1.0,
+      "d": 4.0,
+      "a": 9.0,
+      "csm": 1.1,
+      "dmg": 0.134,
+      "kp": 0.385,
+      "vision": 1.24,
+      "champ": "Zilean",
+      "adj": 0.604,
+      "perf": -0.068,
+      "score": 0.594
+     },
+     {
+      "games": 1,
+      "wins": 0,
+      "wr": 0.0,
+      "kda": 4.6,
+      "k": 6.0,
+      "d": 5.0,
+      "a": 17.0,
+      "csm": 0.8,
+      "dmg": 0.156,
+      "kp": 0.742,
+      "vision": 2.33,
+      "champ": "Bard",
+      "adj": 0.438,
+      "perf": 0.5,
+      "score": 0.513
+     }
+    ],
+    "drop": [],
+    "tries": [
+     {
+      "champ": "Pyke",
+      "points": 102370,
+      "level": 12
+     }
+    ],
+    "hard": [],
+    "easy": []
+   }
+  ],
+  "bestRole": "TOP",
+  "mainRole": "MIDDLE",
+  "tips": [
+   "Mid: spil mere Irelia. 2-0 indtil videre og bedre end dit snit i rollen.",
+   "Jungle: spil mere Cho'Gath. 3-0 indtil videre og bedre end dit snit i rollen.",
+   "Top: spil mere Darius. 1-0 indtil videre og bedre end dit snit i rollen."
+  ],
+  "champInfo": {
+   "Warwick": {
+    "name": "Warwick",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Warwick.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Vladimir": {
+    "name": "Vladimir",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vladimir.png",
+    "tags": [
+     "Mage",
+     "Fighter"
+    ]
+   },
+   "Akshan": {
+    "name": "Akshan",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akshan.png",
+    "tags": [
+     "Marksman",
+     "Assassin"
+    ]
+   },
+   "Jinx": {
+    "name": "Jinx",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jinx.png",
+    "tags": [
+     "Marksman"
+    ]
+   },
+   "Pyke": {
+    "name": "Pyke",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Pyke.png",
+    "tags": [
+     "Support",
+     "Assassin"
+    ]
+   },
+   "Chogath": {
+    "name": "Cho'Gath",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Chogath.png",
+    "tags": [
+     "Tank",
+     "Mage"
+    ]
+   },
+   "Kayn": {
+    "name": "Kayn",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kayn.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Gangplank": {
+    "name": "Gangplank",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gangplank.png",
+    "tags": [
+     "Fighter"
+    ]
+   },
+   "MonkeyKing": {
+    "name": "Wukong",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MonkeyKing.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Tristana": {
+    "name": "Tristana",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Tristana.png",
+    "tags": [
+     "Marksman",
+     "Assassin"
+    ]
+   },
+   "Lissandra": {
+    "name": "Lissandra",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lissandra.png",
+    "tags": [
+     "Mage"
+    ]
+   },
+   "Blitzcrank": {
+    "name": "Blitzcrank",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Blitzcrank.png",
+    "tags": [
+     "Tank",
+     "Support"
+    ]
+   },
+   "Yone": {
+    "name": "Yone",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yone.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Galio": {
+    "name": "Galio",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Galio.png",
+    "tags": [
+     "Tank",
+     "Mage"
+    ]
+   },
+   "MasterYi": {
+    "name": "Master Yi",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MasterYi.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Bard": {
+    "name": "Bard",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Bard.png",
+    "tags": [
+     "Support",
+     "Mage"
+    ]
+   },
+   "Heimerdinger": {
+    "name": "Heimerdinger",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Heimerdinger.png",
+    "tags": [
+     "Mage",
+     "Support"
+    ]
+   },
+   "Viktor": {
+    "name": "Viktor",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Viktor.png",
+    "tags": [
+     "Mage"
+    ]
+   },
+   "Volibear": {
+    "name": "Volibear",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Volibear.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Sett": {
+    "name": "Sett",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sett.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Vayne": {
+    "name": "Vayne",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vayne.png",
+    "tags": [
+     "Marksman",
+     "Assassin"
+    ]
+   },
+   "Sylas": {
+    "name": "Sylas",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sylas.png",
+    "tags": [
+     "Mage",
+     "Assassin"
+    ]
+   },
+   "Zaahen": {
+    "name": "Zaahen",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zaahen.png",
+    "tags": [
+     "Fighter"
+    ]
+   },
+   "Taliyah": {
+    "name": "Taliyah",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Taliyah.png",
+    "tags": [
+     "Mage",
+     "Support"
+    ]
+   },
+   "Ezreal": {
+    "name": "Ezreal",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ezreal.png",
+    "tags": [
+     "Marksman",
+     "Mage"
+    ]
+   },
+   "Jhin": {
+    "name": "Jhin",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jhin.png",
+    "tags": [
+     "Marksman",
+     "Mage"
+    ]
+   },
+   "JarvanIV": {
+    "name": "Jarvan IV",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/JarvanIV.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Talon": {
+    "name": "Talon",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Talon.png",
+    "tags": [
+     "Assassin"
+    ]
+   },
+   "Garen": {
+    "name": "Garen",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Garen.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Zilean": {
+    "name": "Zilean",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zilean.png",
+    "tags": [
+     "Support",
+     "Mage"
+    ]
+   },
+   "Fiora": {
+    "name": "Fiora",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Fiora.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Vi": {
+    "name": "Vi",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vi.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Varus": {
+    "name": "Varus",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Varus.png",
+    "tags": [
+     "Marksman",
+     "Mage"
+    ]
+   },
+   "Jayce": {
+    "name": "Jayce",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jayce.png",
+    "tags": [
+     "Fighter",
+     "Marksman"
+    ]
+   },
+   "Sion": {
+    "name": "Sion",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sion.png",
+    "tags": [
+     "Tank",
+     "Fighter"
+    ]
+   },
+   "Ahri": {
+    "name": "Ahri",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ahri.png",
+    "tags": [
+     "Mage",
+     "Assassin"
+    ]
+   },
+   "TwistedFate": {
+    "name": "Twisted Fate",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/TwistedFate.png",
+    "tags": [
+     "Mage",
+     "Marksman"
+    ]
+   },
+   "Leblanc": {
+    "name": "LeBlanc",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Leblanc.png",
+    "tags": [
+     "Assassin",
+     "Mage"
+    ]
+   },
+   "KSante": {
+    "name": "K'Sante",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/KSante.png",
+    "tags": [
+     "Tank",
+     "Fighter"
+    ]
+   },
+   "Syndra": {
+    "name": "Syndra",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Syndra.png",
+    "tags": [
+     "Mage"
+    ]
+   },
+   "Kindred": {
+    "name": "Kindred",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kindred.png",
+    "tags": [
+     "Marksman"
+    ]
+   },
+   "Ryze": {
+    "name": "Ryze",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ryze.png",
+    "tags": [
+     "Mage"
+    ]
+   },
+   "Kassadin": {
+    "name": "Kassadin",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kassadin.png",
+    "tags": [
+     "Assassin",
+     "Mage"
+    ]
+   },
+   "Darius": {
+    "name": "Darius",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Darius.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Viego": {
+    "name": "Viego",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Viego.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Janna": {
+    "name": "Janna",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Janna.png",
+    "tags": [
+     "Support",
+     "Mage"
+    ]
+   },
+   "Akali": {
+    "name": "Akali",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akali.png",
+    "tags": [
+     "Assassin"
+    ]
+   },
+   "Nocturne": {
+    "name": "Nocturne",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nocturne.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Aphelios": {
+    "name": "Aphelios",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aphelios.png",
+    "tags": [
+     "Marksman"
+    ]
+   },
+   "Yasuo": {
+    "name": "Yasuo",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yasuo.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "XinZhao": {
+    "name": "Xin Zhao",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/XinZhao.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Pantheon": {
+    "name": "Pantheon",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Pantheon.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Jax": {
+    "name": "Jax",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jax.png",
+    "tags": [
+     "Fighter"
+    ]
+   },
+   "Kled": {
+    "name": "Kled",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kled.png",
+    "tags": [
+     "Fighter"
+    ]
+   },
+   "Hecarim": {
+    "name": "Hecarim",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Hecarim.png",
+    "tags": [
+     "Fighter",
+     "Tank"
+    ]
+   },
+   "Irelia": {
+    "name": "Irelia",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Irelia.png",
+    "tags": [
+     "Fighter",
+     "Assassin"
+    ]
+   },
+   "Ekko": {
+    "name": "Ekko",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png",
+    "tags": [
+     "Assassin",
+     "Mage"
+    ]
+   },
+   "Aatrox": {
+    "name": "Aatrox",
+    "img": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aatrox.png",
+    "tags": [
+     "Fighter"
+    ]
+   }
+  },
+  "masteryTop": [
+   {
+    "champ": "MasterYi",
+    "points": 206654,
+    "level": 21
+   },
+   {
+    "champ": "Kayn",
+    "points": 161178,
+    "level": 17
+   },
+   {
+    "champ": "Yasuo",
+    "points": 147680,
+    "level": 16
+   },
+   {
+    "champ": "Yone",
+    "points": 139285,
+    "level": 15
+   },
+   {
+    "champ": "Zed",
+    "points": 137462,
+    "level": 14
+   },
+   {
+    "champ": "Pyke",
+    "points": 102370,
+    "level": 12
+   },
+   {
+    "champ": "Viego",
+    "points": 88294,
+    "level": 11
+   },
+   {
+    "champ": "LeeSin",
+    "points": 84679,
+    "level": 10
+   }
+  ],
+  "recent": [
+   {
+    "champ": "Jax",
+    "role": "Top",
+    "win": false,
+    "k": 6,
+    "d": 6,
+    "a": 7,
+    "cs": 285,
+    "dur": 2251,
+    "t": 1796808215766,
+    "queue": "Ranked Solo/Duo",
+    "opp": "Sett"
+   },
+   {
+    "champ": "Yone",
+    "role": "Mid",
+    "win": false,
+    "k": 5,
+    "d": 10,
+    "a": 5,
+    "cs": 201,
+    "dur": 1687,
+    "t": 1796805779473,
+    "queue": "Ranked Solo/Duo",
+    "opp": "Kennen"
+   },
+   {
+    "champ": "Sylas",
+    "role": "Jungle",
+    "win": true,
+    "k": 5,
+    "d": 4,
+    "a": 11,
+    "cs": 243,
+    "dur": 2006,
+    "t": 1796641703745,
+    "queue": "Ranked Solo/Duo",
+    "opp": "JarvanIV"
+   },
+   {
+    "champ": "Sion",
+    "role": "Top",
+    "win": false,
+    "k": 16,
+    "d": 6,
+    "a": 6,
+    "cs": 230,
+    "dur": 1768,
+    "t": 1796304101303,
+    "queue": "Ranked Flex",
+    "opp": "Sett"
+   },
+   {
+    "champ": "Taliyah",
+    "role": "",
+    "win": true,
+    "k": 7,
+    "d": 9,
+    "a": 12,
+    "cs": 0,
+    "dur": 1567,
+    "t": 1796237363633,
+    "queue": "Andet",
+    "opp": null
+   },
+   {
+    "champ": "Jayce",
+    "role": "Jungle",
+    "win": false,
+    "k": 10,
+    "d": 9,
+    "a": 17,
+    "cs": 242,
+    "dur": 2126,
+    "t": 1796235061049,
+    "queue": "Ranked Flex",
+    "opp": "Shyvana"
+   },
+   {
+    "champ": "Varus",
+    "role": "Support",
+    "win": false,
+    "k": 3,
+    "d": 6,
+    "a": 10,
+    "cs": 66,
+    "dur": 1294,
+    "t": 1796233355689,
+    "queue": "Ranked Flex",
+    "opp": "Sett"
+   },
+   {
+    "champ": "Aatrox",
+    "role": "Jungle",
+    "win": false,
+    "k": 6,
+    "d": 6,
+    "a": 5,
+    "cs": 211,
+    "dur": 1790,
+    "t": 1796221397729,
+    "queue": "Ranked Solo/Duo",
+    "opp": "LeeSin"
+   },
+   {
+    "champ": "Vladimir",
+    "role": "",
+    "win": false,
+    "k": 8,
+    "d": 7,
+    "a": 9,
+    "cs": 0,
+    "dur": 1700,
+    "t": 1796034729247,
+    "queue": "Andet",
+    "opp": null
+   },
+   {
+    "champ": "Kassadin",
+    "role": "",
+    "win": false,
+    "k": 13,
+    "d": 7,
+    "a": 9,
+    "cs": 0,
+    "dur": 1660,
+    "t": 1796033113515,
+    "queue": "Andet",
+    "opp": null
+   },
+   {
+    "champ": "Ezreal",
+    "role": "",
+    "win": true,
+    "k": 22,
+    "d": 6,
+    "a": 4,
+    "cs": 1,
+    "dur": 1692,
+    "t": 1795794493549,
+    "queue": "Andet",
+    "opp": null
+   },
+   {
+    "champ": "Janna",
+    "role": "",
+    "win": true,
+    "k": 3,
+    "d": 7,
+    "a": 17,
+    "cs": 2,
+    "dur": 1498,
+    "t": 1795708532014,
+    "queue": "Andet",
+    "opp": null
+   },
+   {
+    "champ": "Zaahen",
+    "role": "",
+    "win": true,
+    "k": 7,
+    "d": 6,
+    "a": 10,
+    "cs": 0,
+    "dur": 1354,
+    "t": 1795707012490,
+    "queue": "Andet",
+    "opp": null
+   },
+   {
+    "champ": "Ekko",
+    "role": "",
+    "win": true,
+    "k": 6,
+    "d": 8,
+    "a": 15,
+    "cs": 2,
+    "dur": 1727,
+    "t": 1795604671988,
+    "queue": "Andet",
+    "opp": null
+   },
+   {
+    "champ": "Jax",
+    "role": "",
+    "win": true,
+    "k": 6,
+    "d": 7,
+    "a": 9,
+    "cs": 0,
+    "dur": 1364,
+    "t": 1795603308637,
+    "queue": "Andet",
+    "opp": null
+   },
+   {
+    "champ": "Jax",
+    "role": "Top",
+    "win": true,
+    "k": 5,
+    "d": 8,
+    "a": 12,
+    "cs": 204,
+    "dur": 1885,
+    "t": 1795601273857,
+    "queue": "Ranked Solo/Duo",
+    "opp": "Ryze"
+   },
+   {
+    "champ": "Jax",
+    "role": "Top",
+    "win": true,
+    "k": 5,
+    "d": 3,
+    "a": 1,
+    "cs": 135,
+    "dur": 940,
+    "t": 1795510576798,
+    "queue": "Ranked Solo/Duo",
+    "opp": "DrMundo"
+   },
+   {
+    "champ": "Leblanc",
+    "role": "Mid",
+    "win": true,
+    "k": 3,
+    "d": 5,
+    "a": 7,
+    "cs": 236,
+    "dur": 1965,
+    "t": 1795428445849,
+    "queue": "Ranked Solo/Duo",
+    "opp": "TwistedFate"
+   },
+   {
+    "champ": "JarvanIV",
+    "role": "Jungle",
+    "win": true,
+    "k": 12,
+    "d": 5,
+    "a": 18,
+    "cs": 253,
+    "dur": 2210,
+    "t": 1795271804333,
+    "queue": "Ranked Solo/Duo",
+    "opp": "Elise"
+   },
+   {
+    "champ": "Viego",
+    "role": "Jungle",
+    "win": false,
+    "k": 12,
+    "d": 6,
+    "a": 4,
+    "cs": 258,
+    "dur": 2293,
+    "t": 1795269194169,
+    "queue": "Ranked Solo/Duo",
+    "opp": "Khazix"
+   }
+  ]
+ },
+ "tft": {
+  "level": 562,
+  "ranks": [],
+  "games": 80,
+  "setGames": 2,
+  "overall": {
+   "games": 80,
+   "avg": 4.12,
+   "top4": 0.575,
+   "wins": 10
+  },
+  "form": {
+   "games": 20,
+   "avg": 4.7,
+   "top4": 0.5,
+   "wins": 2
+  },
+  "placements": [
+   5,
+   6,
+   4,
+   1,
+   8,
+   7,
+   2,
+   6,
+   2,
+   8,
+   7,
+   7,
+   2,
+   3,
+   7,
+   1,
+   4,
+   4,
+   2,
+   8,
+   1,
+   7,
+   3,
+   1,
+   5,
+   8,
+   5,
+   3,
+   5,
+   8
+  ],
+  "comps": [],
+  "styles": [],
+  "carries": [
+   {
+    "name": "Lucian",
+    "games": 1,
+    "avg": 5.0,
+    "top4": 0.0,
+    "wins": 0,
+    "adj": 4.27
+   },
+   {
+    "name": "Jinx",
+    "games": 1,
+    "avg": 5.0,
+    "top4": 0.0,
+    "wins": 0,
+    "adj": 4.27
+   },
+   {
+    "name": "Vayne",
+    "games": 1,
+    "avg": 6.0,
+    "top4": 0.0,
+    "wins": 0,
+    "adj": 4.43
+   }
+  ],
+  "traits": [
+   {
+    "name": "DA Encore19",
+    "games": 1,
+    "avg": 5.0,
+    "top4": 0.0,
+    "wins": 0
+   },
+   {
+    "name": "DA Dr Mundo19 Unique Trait",
+    "games": 1,
+    "avg": 5.0,
+    "top4": 0.0,
+    "wins": 0
+   },
+   {
+    "name": "DA Demon Vision19",
+    "games": 1,
+    "avg": 6.0,
+    "top4": 0.0,
+    "wins": 0
+   },
+   {
+    "name": "DA Heartsteel19",
+    "games": 1,
+    "avg": 6.0,
+    "top4": 0.0,
+    "wins": 0
+   }
+  ],
+  "suggestions": [
+   {
+    "id": "renata-glasc-reroll",
+    "name": "Renata Glasc Reroll",
+    "tier": "S",
+    "why": [
+     "let at spille"
+    ],
+    "difficulty": "Let",
+    "style": "Reroll (level 6)"
+   },
+   {
+    "id": "neeko-reroll",
+    "name": "Neeko Reroll",
+    "tier": "S",
+    "why": [
+     "let at spille"
+    ],
+    "difficulty": "Let",
+    "style": "Reroll (level 5)"
+   },
+   {
+    "id": "evelynn-reroll",
+    "name": "Evelynn Reroll",
+    "tier": "S",
+    "why": [
+     "let at spille"
+    ],
+    "difficulty": "Let",
+    "style": "Reroll (level 7)"
+   },
+   {
+    "id": "renekton-reroll",
+    "name": "Renekton Reroll",
+    "tier": "S",
+    "why": [
+     "let at spille"
+    ],
+    "difficulty": "Let",
+    "style": "Reroll (level 6)"
+   }
+  ],
+  "tips": [
+   "Over halvdelen af dine boards ligner ikke en meta-comp. At følge en kendt comp giver tit bedre placeringer."
+  ],
+  "recent": [
+   {
+    "place": 5,
+    "t": 1796650687972,
+    "queue": "Ranked",
+    "level": 10,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "Neeko",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Neeko19.png",
+      "cost": 1,
+      "items": [
+       "DA Blue Buff",
+       "DA Adaptive Helm"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Lucian",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Lucian19.png",
+      "cost": 2,
+      "items": [
+       "DA Spear Of Shojin",
+       "DA Infinity Edge",
+       "DA Red Buff"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Varus",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Varus19.png",
+      "cost": 1,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Illaoi",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Illaoi19.png",
+      "cost": 2,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Renekton",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Renekton19.png",
+      "cost": 2,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Ezreal",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ezreal19.png",
+      "cost": 2,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Galio",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Galio19.png",
+      "cost": 3,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Dr. Mundo",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_DrMundo19.png",
+      "cost": 5,
+      "items": [
+       "DA Warmogs Armor",
+       "DA Gargoyle Stoneplate"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Leona",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Leona19.png",
+      "cost": 4,
+      "items": [
+       "DA Ionic Spark"
+      ],
+      "star": 1
+     },
+     {
+      "name": "Jinx",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Jinx19.png",
+      "cost": 4,
+      "items": [
+       "DA Infinity Edge",
+       "DA Guinsoos Rageblade",
+       "DA Component Recurve Bow"
+      ],
+      "star": 2
+     }
+    ]
+   },
+   {
+    "place": 6,
+    "t": 1796395768368,
+    "queue": "Ranked",
+    "level": 8,
+    "comp": null,
+    "compId": null,
+    "units": [
+     {
+      "name": "K'Sante",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_KSante19.png",
+      "cost": 3,
+      "items": [
+       "DA Warmogs Armor",
+       "DA Protectors Vow"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Sett",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Sett19.png",
+      "cost": 1,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Ezreal",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Ezreal19.png",
+      "cost": 2,
+      "items": [
+       "DA Blue Buff",
+       "DA Component Sparring Gloves"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Swain",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Swain19.png",
+      "cost": 3,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Olaf",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Olaf19.png",
+      "cost": 1,
+      "items": [],
+      "star": 1
+     },
+     {
+      "name": "Annie",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Annie19.png",
+      "cost": 2,
+      "items": [],
+      "star": 2
+     },
+     {
+      "name": "Locke",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Locke19.png",
+      "cost": 4,
+      "items": [
+       "DA Jeweled Gauntlet",
+       "DA Component Sparring Gloves"
+      ],
+      "star": 2
+     },
+     {
+      "name": "Vayne",
+      "img": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/tft-champion/DA_Vayne19.png",
+      "cost": 4,
+      "items": [
+       "DA Krakens Fury",
+       "DA Guinsoos Rageblade",
+       "DA Component BFSword"
+      ],
+      "star": 1
+     }
+    ]
+   }
+  ],
+  "queues": [
+   [
+    "Ranked",
+    53
+   ],
+   [
+    "Andet",
+    21
+   ],
+   [
+    "Choncc's Treasure",
+    3
+   ],
+   [
+    "Normal",
+    3
+   ]
+  ]
+ }
+}
