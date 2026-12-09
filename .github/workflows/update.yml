@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "15 4 * * *"   # hver nat kl. 04:15 UTC (05:15 dansk vintertid)
   workflow_dispatch:        # kan også køres manuelt fra Actions-fanen
+    inputs:
+      kun_profil:
+        description: "Opdatér kun Min profil (hurtigt, springer meta-data over)"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -21,25 +26,35 @@ jobs:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env:
+      HAS_RIOT_KEY: ${{ secrets.RIOT_API_KEY != '' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Hent nyeste data fra tft.ninja
+        if: ${{ !inputs.kun_profil }}
         run: python scripts/update.py
+      - name: Hent din Riot-profil (LoL + TFT)
+        if: ${{ always() && env.HAS_RIOT_KEY == 'true' }}
+        continue-on-error: true
+        env:
+          RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+        run: python scripts/player.py
       - name: Gem ændringer
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/meta.json
+          git add -A data
           git diff --cached --quiet || git commit -m "Opdatér meta-data $(date -u +%Y-%m-%d)"
           git pull --rebase origin main
           git push
 
   deploy:
     needs: update
-    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    if: always() && needs.update.result != 'cancelled'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

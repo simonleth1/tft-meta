@@ -189,15 +189,16 @@ function champCard(c){
 }
 
 /* ---------- routing & boot ---------- */
-const VIEWS = ['comps','champions','guide','comp'];
+const VIEWS = ['comps','champions','guide','comp','profil'];
 function route(){
   const h = location.hash.slice(1);
   const v = h.startsWith('comp-') ? 'comp' : VIEWS.includes(h) ? h : 'comps';
   VIEWS.forEach(x => $('#view-'+x).hidden = x !== v);
-  document.querySelector('.hero').hidden = v === 'comp';
+  document.querySelector('.hero').hidden = v === 'comp' || v === 'profil';
   const nv = v === 'comp' ? 'comps' : v;
   document.querySelectorAll('.nav a').forEach(a => a.dataset.v === nv ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
   if (v === 'comp' && D) { renderGuide(h.slice(5)); return; }
+  if (v === 'profil') { document.title = 'Min profil · TFT Meta Tour'; window.renderProfile?.(); return; }
   document.title = 'TFT Meta Tour';
   const t = {comps:'Hvad skal jeg spille i dag?', champions:'Bedste items til hver champion', guide:'Sådan læses siden'}[v];
   $('#title').textContent = t;
@@ -223,6 +224,7 @@ async function boot(){
     return;
   }
   ICON = D.icons || {};
+  window.TFTMETA = D;
   D.champions.forEach(c => { COSTOF[c.name] = c.cost; if (c.img) IMGOF[c.name] = c.img; });
   const upd = new Date(D.updated.replace('Z',':00Z'));
   const when = isNaN(upd) ? D.updated : upd.toLocaleString('da-DK',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});

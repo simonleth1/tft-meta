@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 30 16 16 30 2 16Z' fill='%23ffcf4a'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -21,6 +21,7 @@
     <nav class="nav" aria-label="Sider">
       <a href="#comps" data-v="comps">Tier list</a>
       <a href="#champions" data-v="champions">Champions &amp; items</a>
+      <a href="#profil" data-v="profil">Min profil</a>
       <a href="#guide" data-v="guide">Sådan læses siden</a>
     </nav>
   </div>
@@ -71,6 +72,10 @@
     <div class="wrap" id="compguide"></div>
   </section>
 
+  <section class="view" id="view-profil" hidden>
+    <div class="wrap" id="profile"><p class="sub">Henter din profil…</p></div>
+  </section>
+
   <section class="view" id="view-guide" hidden>
     <div class="wrap prose">
       <h2>Sådan læses siden</h2>
@@ -84,6 +89,7 @@
         <dt>Item-rækkefølge (1, 2, 3…)</dt><dd>I comps viser tallet hvilken champion, du skal give items først.</dd>
         <dt>Sværhedsgrad</dt><dd>Vores egen vurdering ud fra data: reroll er lettest, Fast 8 → 9 sværest. Det trækker op, hvis comp'en kræver mange units der skal låses op, en 7-cost, er meget populær, afhænger af ét bestemt item eller tit ender på 8. pladsen. Guiden viser altid begrundelserne.</dd>
         <dt>Guide</dt><dd>Klik "Se guide" på en comp for at se boardet på hvert level, hvilke komponenter du skal samle, hvilket item du bygger først, tips, varianter og hvilke comps du kan skifte til.</dd>
+        <dt>Min profil</dt><dd>Din egen match history fra Riot, opdateret hver nat. "Spil mere" er champions, du vinder mere med end dit snit, men sjældent spiller. Winrates justeres mod dit gennemsnit, så 2-0 ikke tæller som 100 %. "Prøv noget nyt" er champions af samme type som dine bedste, hvor du allerede har mastery.</dd>
         <dt>Kopiér kode</dt><dd>Kopierer comp'en, så du kan sætte den ind i Team Planner i spillet.</dd>
       </dl>
       <p>Data hentes hver nat fra <a href="https://tft.ninja" target="_blank" rel="noopener">tft.ninja</a> (alle ranks, nyeste patch). Siden skifter automatisk til et nyt set, når det udkommer. Fan-lavet side, ikke tilknyttet Riot Games.</p>
@@ -93,6 +99,7 @@
 
 <footer class="foot"><div class="wrap" id="foot">Data: tft.ninja · Opdateres hver nat</div></footer>
 <div class="toast" id="toast" role="status" hidden></div>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=5"></script>
+<script src="profile.js?v=5"></script>
 </body>
 </html>
