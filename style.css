@@ -310,8 +310,8 @@ details.more summary:hover{color:var(--ink)}
 .ptable .tb{min-width:22px;height:22px;font-size:14px;margin-left:4px}
 .bars{display:grid;gap:8px}
 .bar-row{display:grid;grid-template-columns:minmax(0,110px) minmax(0,1fr) auto auto;gap:10px;align-items:center;font-size:14px}
-.bar{height:12px;background:var(--bg2);border-radius:6px;overflow:hidden}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--c4),var(--gold));border-radius:6px}
+.sbar{height:12px;background:var(--bg2);border-radius:6px;overflow:hidden}
+.sbar i{display:block;height:100%;background:linear-gradient(90deg,var(--c4),var(--gold));border-radius:6px}
 .bar-row small{color:var(--dim)}
 .tlist li{display:grid;grid-template-columns:auto minmax(0,200px) minmax(0,1fr);gap:12px;align-items:center;background:var(--bg2);border-radius:12px;padding:8px 12px}
 .place{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font:900 24px var(--display);color:#130d24;background:var(--bad)}

@@ -121,7 +121,7 @@ function tftView(T){
       </tbody></table></div>` : '<p class="sub">Ingen af dine boards ligner en af dagens meta-comps endnu.</p>'}
     </section>
     <section class="panel"><h3>Din spillestil</h3><p class="sub">Hvor godt du klarer dig med hver type comp. Lavere snit er bedre.</p>
-      ${T.styles?.length ? `<div class="bars">${T.styles.map(s => `<div class="bar-row"><span>${esc(s.style)}</span><div class="bar"><i style="width:${Math.max(6, (8 - s.avg) / 7 * 100)}%"></i></div><b class="${avgCls(s.avg)}">${dec(s.avg)}</b><small>${s.games} spil</small></div>`).join('')}</div>` : '<p class="sub">For få kampe endnu.</p>'}
+      ${T.styles?.length ? `<div class="bars">${T.styles.map(s => `<div class="bar-row"><span>${esc(s.style)}</span><div class="sbar"><i style="width:${Math.max(6, (8 - s.avg) / 7 * 100)}%"></i></div><b class="${avgCls(s.avg)}">${dec(s.avg)}</b><small>${s.games} spil</small></div>`).join('')}</div>` : '<p class="sub">For få kampe endnu.</p>'}
       ${T.carries?.length ? `<h4>Dine carries (3 items, alle sæt)</h4><div class="row">${T.carries.slice(0,8).map(c => `<span class="mchip"><b>${esc(c.name)}</b> <b class="${avgCls(c.avg)}">${dec(c.avg)}</b> <small>${c.games} spil</small></span>`).join('')}</div>` : ''}
       ${T.traits?.length ? `<h4>Mest spillede traits</h4><div class="row">${T.traits.slice(0,8).map(t => `<span class="mchip">${esc(t.name)} <small>${t.games} spil · ${dec(t.avg)}</small></span>`).join('')}</div>` : ''}
     </section>
