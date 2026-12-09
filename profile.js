@@ -115,21 +115,21 @@ function tftView(T){
     <div class="sugg">${T.suggestions.map(s => `<a class="sg" href="#comp-${esc(s.id)}"><span class="tb t${esc(s.tier)}">${esc(s.tier)}</span><div><b>${esc(s.name)}</b><span>${s.why.map(esc).join(' · ')}</span><small>${esc(s.style || '')}${s.difficulty ? ' · ' + esc(s.difficulty) : ''}</small></div><em>Se guide →</em></a>`).join('')}</div></section>` : ''}
 
   <div class="g-grid">
-    <section class="panel"><h3>Dine comps</h3><p class="sub">Dine boards matchet med dagens meta-comps (sæt ${T.setGames} kampe).</p>
+    <section class="panel"><h3>Dine comps</h3><p class="sub">Dine boards i sæt ${T.curSet ?? ''} matchet med dagens meta-comps (${T.setGames} kampe i sættet).</p>
       ${T.comps?.length ? `<div class="scroll"><table class="ptable"><thead><tr><th>Comp</th><th>Spil</th><th>Dit snit</th><th>Top 4</th><th>Meta</th></tr></thead><tbody>
       ${T.comps.map(c => `<tr><td><a href="#comp-${esc(c.id)}">${esc(c.name)}</a> <span class="tb t${esc(c.tier)}">${esc(c.tier)}</span></td><td>${c.games}</td><td class="${avgCls(c.avg)}">${dec(c.avg)}</td><td>${pc(c.top4)}</td><td>${dec(c.metaAvg)}</td></tr>`).join('')}
       </tbody></table></div>` : '<p class="sub">Ingen af dine boards ligner en af dagens meta-comps endnu.</p>'}
     </section>
     <section class="panel"><h3>Din spillestil</h3><p class="sub">Hvor godt du klarer dig med hver type comp. Lavere snit er bedre.</p>
       ${T.styles?.length ? `<div class="bars">${T.styles.map(s => `<div class="bar-row"><span>${esc(s.style)}</span><div class="bar"><i style="width:${Math.max(6, (8 - s.avg) / 7 * 100)}%"></i></div><b class="${avgCls(s.avg)}">${dec(s.avg)}</b><small>${s.games} spil</small></div>`).join('')}</div>` : '<p class="sub">For få kampe endnu.</p>'}
-      ${T.carries?.length ? `<h4>Dine carries (3 items)</h4><div class="row">${T.carries.slice(0,8).map(c => `<span class="mchip"><b>${esc(c.name)}</b> <b class="${avgCls(c.avg)}">${dec(c.avg)}</b> <small>${c.games} spil</small></span>`).join('')}</div>` : ''}
+      ${T.carries?.length ? `<h4>Dine carries (3 items, alle sæt)</h4><div class="row">${T.carries.slice(0,8).map(c => `<span class="mchip"><b>${esc(c.name)}</b> <b class="${avgCls(c.avg)}">${dec(c.avg)}</b> <small>${c.games} spil</small></span>`).join('')}</div>` : ''}
       ${T.traits?.length ? `<h4>Mest spillede traits</h4><div class="row">${T.traits.slice(0,8).map(t => `<span class="mchip">${esc(t.name)} <small>${t.games} spil · ${dec(t.avg)}</small></span>`).join('')}</div>` : ''}
     </section>
   </div>
 
   <section class="panel"><h3>Seneste kampe</h3>
     <ul class="tlist">${T.recent.map(m => `<li><span class="place ${placeCls(m.place)}">${m.place}</span>
-      <div class="tl-info"><b>${m.compId ? `<a href="#comp-${esc(m.compId)}">${esc(m.comp)}</a>` : 'Eget board'}</b><small>${esc(m.queue)} · level ${m.level} · ${ago(m.t)}</small></div>
+      <div class="tl-info"><b>${m.compId ? `<a href="#comp-${esc(m.compId)}">${esc(m.comp)}</a>` : 'Eget board'}</b><small>${m.set && m.set !== T.curSet ? `Sæt ${m.set} · ` : ''}${esc(m.queue)} · level ${m.level} · ${ago(m.t)}</small></div>
       <div class="tl-units">${m.units.map(u => `<span class="tu" style="--c:${COST[u.cost] || 'var(--c1)'}" title="${esc(u.name)}${u.star ? ' ' + '★'.repeat(u.star) : ''}">${u.img ? `<img src="${esc(u.img)}" alt="${esc(u.name)}" loading="lazy" width="40" height="40">` : `<i>${esc(u.name.slice(0,2))}</i>`}${u.star >= 2 ? `<em>${'★'.repeat(u.star)}</em>` : ''}<span class="its">${u.items.map(item).join('')}</span></span>`).join('')}</div></li>`).join('')}</ul>
   </section>`;
 }

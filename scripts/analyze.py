@@ -11,9 +11,9 @@ ROLE_DA = {"TOP": "Top", "JUNGLE": "Jungle", "MIDDLE": "Mid", "BOTTOM": "ADC", "
 # champion classes that usually fit a role (used only for "try something new")
 ROLE_TAGS = {"TOP": {"Fighter", "Tank"}, "JUNGLE": {"Fighter", "Assassin", "Tank"},
              "MIDDLE": {"Mage", "Assassin"}, "BOTTOM": {"Marksman"}, "UTILITY": {"Support", "Mage", "Tank"}}
-LOL_QUEUES = {420: "Ranked Solo/Duo", 440: "Ranked Flex", 400: "Normal Draft", 430: "Normal Blind",
+LOL_QUEUES = {1700: "Arena", 1710: "Arena", 1740: "Arena", 1750: "Arena", 480: "Swiftplay", 420: "Ranked Solo/Duo", 440: "Ranked Flex", 400: "Normal Draft", 430: "Normal Blind",
               490: "Quickplay", 450: "ARAM", 1700: "Arena", 1900: "URF", 900: "ARURF", 1300: "Nexus Blitz"}
-TFT_QUEUES = {1100: "Ranked", 1090: "Normal", 1160: "Double Up", 1130: "Hyper Roll", 1210: "Choncc's Treasure"}
+TFT_QUEUES = {6100: "Revival", 1220: "Normal", 1100: "Ranked", 1090: "Normal", 1160: "Double Up", 1130: "Hyper Roll", 1210: "Choncc's Treasure"}
 PRIOR = 5  # games of "average" form added to every champion, so 2-0 is not treated as 100 %
 
 
@@ -89,8 +89,8 @@ def lol_report(matches, champs, mastery):
             used.add(ch)
         rows.sort(key=lambda r: (-r["score"], -r["games"]))
 
-        more = [r for r in rows if r["score"] > base + 0.02 and r["games"] <= max(3, ra["games"] * 0.25)][:3]
-        best = [r for r in rows if r["games"] >= 3][:3] or rows[:2]
+        more = [r for r in rows if r["score"] > base + 0.02 and r["games"] >= 2 and r["games"] <= max(4, ra["games"] * 0.25)][:3]
+        best = [r for r in rows if r["games"] >= 3 and r["score"] >= base - 0.02][:3] or [r for r in rows if r["wr"] >= 0.5][:2]
         drop = [r for r in rows if r["games"] >= 4 and r["adj"] < base - 0.05][-3:]
 
         # try something new: same class as your best champions in this role, ranked by your mastery
@@ -140,6 +140,10 @@ def lol_report(matches, champs, mastery):
     if best_role and main_role and best_role["role"] != main_role["role"] and best_role["adj"] > main_role["adj"] + 0.04:
         tips.append(f"Du vinder mest som {best_role['name']} ({round(best_role['wr']*100)} % over {best_role['games']} spil), "
                     f"men spiller mest {main_role['name']}. Overvej at køe {best_role['name']} oftere.")
+    for r in roles:
+        if r["games"] >= 10 and r["wr"] < 0.45 and best_role and r["role"] != best_role["role"]:
+            tips.append(f"{r['name']} går dårligt for dig ({round(r['wr']*100)} % over {r['games']} spil). "
+                        f"Du vinder klart mere som {best_role['name']} ({round(best_role['wr']*100)} %).")
     for r in roles[:3]:
         if r["more"]:
             c = r["more"][0]
@@ -177,7 +181,8 @@ def _unit_key(cid):
 
 
 def _pretty(raw):
-    s = re.sub(r"^(TFT\d*_Item_|TFT\d+_|TFT_Item_|TFT_|Set\d+_)", "", raw or "")
+    s = re.sub(r"^(DA_(\d+_)?|TFT\d*_Item_|TFT\d+_|TFT_Item_|TFT_|Set\d+_)", "", raw or "")
+    s = re.sub(r"\d+(?=_|$)", "", s)
     s = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", s)
     return s.replace("_", " ").strip()
 
@@ -196,7 +201,7 @@ def tft_report(matches, meta):
         return lookup.get(k) or next((c for kk, c in lookup.items() if kk and (k.startswith(kk) or kk.startswith(k))), None)
 
     def item(raw):
-        k = _norm(re.sub(r"^(TFT\d*_Item_|TFT_Item_|TFT\d+_)", "", raw or ""))
+        k = _norm(re.sub(r"^(DA_(\d+_)?|TFT\d*_Item_|TFT_Item_|TFT\d+_)", "", raw or ""))
         return item_names.get(k) or _pretty(raw)
 
     cur_set = meta.get("set")
@@ -217,11 +222,12 @@ def tft_report(matches, meta):
     comps = meta.get("comps", [])
     comp_units = {c["id"]: {_norm(u["name"]) for u in c["units"]} for c in comps}
     rows = []
-    for m in cur:
+    for m in games:
         names = []
         carries = []
+        now = m.get("set") == cur_set
         for u in m["units"]:
-            ch = unit(u["id"])
+            ch = unit(u["id"]) if now else lookup.get(_unit_key(u["id"]))
             nm = ch["name"] if ch else _pretty(u["id"])
             names.append(nm)
             if len(u.get("items") or []) >= 3:
@@ -232,7 +238,7 @@ def tft_report(matches, meta):
             o = len(nset & us)
             if o > ov:
                 best, ov = cid, o
-        rows.append(dict(m=m, names=names, carries=carries, comp=best if ov >= 5 else None))
+        rows.append(dict(m=m, names=names, carries=carries, comp=best if now and ov >= 5 else None, now=now))
 
     def adj_avg(ms):  # shrink toward your overall average so 1 game does not dominate
         return (sum(x["place"] for x in ms) + PRIOR * base) / (len(ms) + PRIOR)
@@ -269,8 +275,10 @@ def tft_report(matches, meta):
     carries = sorted([dict(name=n, **agg(ms), adj=_r(adj_avg(ms))) for n, ms in carry_ms.items()],
                      key=lambda x: (x["adj"], -x["games"]))
     trait_ms = defaultdict(list)
-    for m in cur:
+    for m in games[:60]:
         for t in m["traits"]:
+            if "Unique" in t["n"]:
+                continue
             if t.get("s", 0) >= 2 or t.get("tier", 0) >= 2:
                 trait_ms[_pretty(t["n"])].append(m)
     traits = sorted([dict(name=n, **agg(ms)) for n, ms in trait_ms.items()], key=lambda x: -x["games"])[:10]
@@ -306,28 +314,31 @@ def tft_report(matches, meta):
         tips.append(f"{bad[0]['name']} går dårligt for dig (snit {_da(bad[0]['avg'])}). Vælg en anden comp, når du ikke rammer den tidligt.")
     if best_style:
         tips.append(f"Du klarer dig bedst med {best_style['style']}-comps (snit {_da(best_style['avg'])}).")
-    eight = sum(m["place"] == 8 for m in cur[:20])
+    eight = sum(m["place"] == 8 for m in games[:20])
     if eight >= 4:
         tips.append(f"Du er endt 8'er {eight} gange i dine seneste 20 spil. Spil mere sikkert: tag top 4 i stedet for at gå efter sejren hver gang.")
-    levels = [m["level"] for m in cur if m.get("level")]
+    levels = [m["level"] for m in games[:30] if m.get("level")]
     if levels and sum(levels) / len(levels) < 7.8:
         tips.append(f"Du ender i snit på level {_da(round(sum(levels)/len(levels), 1))}. De fleste stærke comps vil til level 8 eller højere.")
-    unmatched = sum(1 for r in rows if not r["comp"])
-    if rows and unmatched / len(rows) > 0.5:
+    now_rows = [r for r in rows if r["now"]]
+    if len(now_rows) < 5:
+        tips.append(f"Du har kun {len(now_rows)} kampe i sæt {cur_set}. Comp-anbefalingerne bliver mere præcise, jo flere du spiller.")
+    unmatched = sum(1 for r in now_rows if not r["comp"])
+    if len(now_rows) >= 5 and unmatched / len(now_rows) > 0.5:
         tips.append("Over halvdelen af dine boards ligner ikke en meta-comp. At følge en kendt comp giver tit bedre placeringer.")
 
     recent = []
     for r in rows[:20]:
         m = r["m"]
         c = next((x for x in comps if x["id"] == r["comp"]), None)
-        recent.append(dict(place=m["place"], t=m["t"], queue=TFT_QUEUES.get(m["queue"], "Andet"), level=m["level"],
+        recent.append(dict(place=m["place"], t=m["t"], set=m.get("set"), queue=TFT_QUEUES.get(m["queue"], "Andet"), level=m["level"],
                            comp=c["name"] if c else None, compId=r["comp"],
                            units=[dict(name=n, img=(lookup.get(_norm(n)) or {}).get("img"),
                                        cost=(lookup.get(_norm(n)) or {}).get("cost"),
                                        items=[item(i) for i in (u.get("items") or [])], star=u.get("star"))
                                   for n, u in zip(r["names"], m["units"])]))
 
-    return dict(games=len(games), setGames=len(cur), overall=overall, form=agg(games[:20]),
+    return dict(games=len(games), setGames=sum(1 for m in games if m.get("set") == cur_set), curSet=cur_set, overall=overall, form=agg(games[:20]),
                 placements=[m["place"] for m in games[:30]], comps=comp_stats[:12], styles=styles,
                 carries=carries[:10], traits=traits, suggestions=suggestions, tips=tips, recent=recent,
                 queues=Counter(TFT_QUEUES.get(m["queue"], "Andet") for m in games).most_common())
