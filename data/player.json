@@ -2,7 +2,7 @@
  "riotId": "Noni Madueke#pik",
  "region": "EUW1",
  "updated": "2026-12-09T18:02Z",
- "error": null,
+ "error": "API-nøglen er udløbet eller ugyldig",
  "lol": {
   "level": 562,
   "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/741.png",
